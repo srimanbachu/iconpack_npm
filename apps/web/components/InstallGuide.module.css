@@ -1,0 +1,110 @@
+.section {
+  display: grid;
+  justify-items: start;
+  gap: var(--s-5);
+  padding-block: var(--s-8);
+  border-top: 1px solid var(--line);
+  margin-top: var(--s-8);
+}
+
+.intro {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.heading {
+  font-size: var(--fs-xl);
+  font-weight: 600;
+}
+
+.lede {
+  color: var(--text-muted);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: var(--s-5);
+  width: 100%;
+  align-items: start;
+}
+
+.step,
+.props {
+  display: grid;
+  gap: var(--s-3);
+  min-width: 0;
+  width: 100%;
+}
+
+.stepTitle {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-2);
+  font-size: var(--fs-md);
+  font-weight: 600;
+}
+
+.file {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: 400;
+}
+
+.note {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+}
+
+.table th,
+.table td {
+  padding: var(--s-3) var(--s-4);
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+.table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.table thead th {
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  background: var(--surface-1);
+}
+
+.table tbody th {
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.table code {
+  color: var(--text-strong);
+  white-space: nowrap;
+}
+
+.table td:last-child {
+  color: var(--text);
+  min-width: 220px;
+}
+
+@media (max-width: 900px) {
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
