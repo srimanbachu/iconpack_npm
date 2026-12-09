@@ -19,13 +19,19 @@ export interface ResolvedIcon {
  * Turn options into concrete attributes. Every framework binding renders
  * from this so they all behave identically.
  *
- * Without `color` the icon keeps its character colours; with `color` it is
- * drawn in that one colour.
+ * Without `color` the icon keeps its character colours, in the shades `mode`
+ * picks (by default both, via CSS `light-dark()`, so the page's
+ * `color-scheme` decides); with `color` it is drawn in that one colour.
  */
 export function resolveIcon(icon: IconData, options: IconOptions = {}): ResolvedIcon {
   const size = options.size ?? DEFAULT_SIZE;
   const mono = options.color !== undefined && options.color !== null && options.color !== '';
-  const palette = icon.palette;
+  const mode = options.mode ?? 'auto';
+  const palette = icon.palette.map((light, i) => {
+    const dark = icon.dark?.[i] ?? light;
+    if (mode === 'light' || dark === light) return light;
+    return mode === 'dark' ? dark : `light-dark(${light}, ${dark})`;
+  });
   const main = mono ? (options.color as string) : (palette[0] ?? 'currentColor');
   const rawStroke = Number(options.strokeWidth ?? DEFAULT_STROKE_WIDTH);
   const strokeWidth = options.absoluteStrokeWidth ? (rawStroke * 24) / Number(size) : rawStroke;
