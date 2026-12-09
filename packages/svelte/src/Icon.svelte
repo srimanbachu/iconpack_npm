@@ -15,14 +15,10 @@
   /** @type {number | string | undefined} */
   export let strokeWidth = undefined;
   export let absoluteStrokeWidth = false;
-  /** @type {string | undefined} */
-  export let fillColor = undefined;
-  /** @type {number | string | undefined} */
-  export let fillOpacity = undefined;
   let className = '';
   export { className as class };
 
-  $: r = resolveIcon(icon, { size, color, strokeWidth, absoluteStrokeWidth, fillColor, fillOpacity });
+  $: r = resolveIcon(icon, { size, color, strokeWidth, absoluteStrokeWidth });
   $: labelled = 'aria-label' in $$restProps || 'aria-labelledby' in $$restProps || 'role' in $$restProps;
 </script>
 
