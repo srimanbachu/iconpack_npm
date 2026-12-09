@@ -1,32 +1,30 @@
-import { brand } from '@/lib/generated/packages';
-import { UiIcon } from './UiIcon';
+import Link from 'next/link';
+import { brand, Icon, icons } from '@/lib/generated/packages';
+import { ThemeToggle } from './ThemeToggle';
 import styles from './Header.module.css';
 
-export function Header() {
+const LINKS = [
+  { id: 'icons', href: '/', label: 'Icons' },
+  { id: 'guide', href: '/guide', label: 'Guide' },
+] as const;
+
+export function Header({ current }: { current: (typeof LINKS)[number]['id'] }) {
   return (
     <header className={styles.header}>
       <div className={`page ${styles.inner}`}>
-        <a href="#top" className={styles.brand}>
-          <UiIcon name="ChefHat" size={22} className={styles.mark} />
+        <Link href="/" className={styles.brand}>
+          {/* The brand mark keeps its character colours. */}
+          <Icon icon={icons.ChefHat} size={24} />
           <span>{brand.displayName}</span>
-          <span className={styles.version}>v{brand.version}</span>
-        </a>
+        </Link>
         <nav aria-label="Main" className={styles.nav}>
-          <a href="#icons">Icons</a>
-          <a href="#install">Install</a>
-          <a href={`https://www.npmjs.com/package/${brand.packages.react}`} target="_blank" rel="noreferrer">
-            npm
-            <UiIcon name="ArrowUpRight" size={14} />
-            <span className="visually-hidden">(opens in a new tab)</span>
-          </a>
-          {brand.repository && (
-            <a href={brand.repository} target="_blank" rel="noreferrer">
-              Source
-              <UiIcon name="ArrowUpRight" size={14} />
-              <span className="visually-hidden">(opens in a new tab)</span>
-            </a>
-          )}
+          {LINKS.map((l) => (
+            <Link key={l.id} href={l.href} className={styles.link} aria-current={l.id === current ? 'page' : undefined}>
+              {l.label}
+            </Link>
+          ))}
         </nav>
+        <ThemeToggle />
       </div>
     </header>
   );
