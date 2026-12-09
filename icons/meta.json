@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 1510,
+  "count": 1591,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -33709,6 +33709,1595 @@
       "component": "Quote",
       "tags": [
         "quotation"
+      ]
+    },
+    "rabbit": {
+      "component": "Rabbit",
+      "tags": [
+        "animal",
+        "rodent",
+        "pet",
+        "pest",
+        "bunny",
+        "hare",
+        "fast",
+        "speed",
+        "hop"
+      ]
+    },
+    "radar": {
+      "component": "Radar",
+      "tags": [
+        "scan",
+        "sonar",
+        "detect",
+        "find",
+        "locate"
+      ]
+    },
+    "radiation": {
+      "component": "Radiation",
+      "tags": [
+        "radioactive",
+        "nuclear",
+        "fallout",
+        "waste",
+        "atomic",
+        "physics",
+        "particle",
+        "element",
+        "molecule"
+      ]
+    },
+    "radical": {
+      "component": "Radical",
+      "tags": [
+        "calculate",
+        "formula",
+        "math",
+        "operator",
+        "root",
+        "square",
+        "symbol"
+      ]
+    },
+    "radio": {
+      "component": "Radio",
+      "tags": [
+        "signal",
+        "broadcast",
+        "connectivity",
+        "live",
+        "frequency"
+      ]
+    },
+    "radio-off": {
+      "component": "RadioOff",
+      "tags": [
+        "signal",
+        "broadcast",
+        "connectivity",
+        "live",
+        "frequency",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "radio-receiver": {
+      "component": "RadioReceiver",
+      "tags": [
+        "device",
+        "music",
+        "connect"
+      ]
+    },
+    "radio-tower": {
+      "component": "RadioTower",
+      "tags": [
+        "signal",
+        "broadcast",
+        "connectivity",
+        "live",
+        "frequency"
+      ]
+    },
+    "radius": {
+      "component": "Radius",
+      "tags": [
+        "shape",
+        "circle",
+        "geometry",
+        "trigonometry",
+        "radii",
+        "calculate",
+        "measure",
+        "size"
+      ]
+    },
+    "rainbow": {
+      "component": "Rainbow",
+      "tags": [
+        "colors",
+        "colours",
+        "spectrum",
+        "light",
+        "prism",
+        "arc",
+        "clear",
+        "sunshine"
+      ]
+    },
+    "rat": {
+      "component": "Rat",
+      "tags": [
+        "mouse",
+        "mice",
+        "gerbil",
+        "rodent",
+        "pet",
+        "pest",
+        "plague",
+        "disease"
+      ]
+    },
+    "ratio": {
+      "component": "Ratio",
+      "tags": [
+        "screens",
+        "sizes",
+        "rotate",
+        "rotation",
+        "adjust",
+        "aspect ratio",
+        "proportions",
+        "16:9",
+        "widescreen",
+        "4:3",
+        "resolution",
+        "responsive",
+        "mobile",
+        "desktop",
+        "dimensions",
+        "monitor",
+        "orientation",
+        "portrait",
+        "landscape"
+      ]
+    },
+    "receipt": {
+      "component": "Receipt",
+      "tags": [
+        "bill",
+        "voucher",
+        "slip",
+        "check",
+        "counterfoil",
+        "currency",
+        "dollar",
+        "usd",
+        "$",
+        "cashier"
+      ]
+    },
+    "receipt-cent": {
+      "component": "ReceiptCent",
+      "tags": [
+        "bill",
+        "voucher",
+        "slip",
+        "check",
+        "counterfoil",
+        "currency",
+        "dollar",
+        "usd",
+        "$",
+        "cashier",
+        "cents",
+        "¢"
+      ]
+    },
+    "receipt-euro": {
+      "component": "ReceiptEuro",
+      "tags": [
+        "bill",
+        "voucher",
+        "slip",
+        "check",
+        "counterfoil",
+        "currency",
+        "dollar",
+        "usd",
+        "$",
+        "cashier",
+        "€"
+      ]
+    },
+    "receipt-indian-rupee": {
+      "component": "ReceiptIndianRupee",
+      "tags": [
+        "bill",
+        "voucher",
+        "slip",
+        "check",
+        "counterfoil",
+        "currency",
+        "dollar",
+        "usd",
+        "$",
+        "cashier",
+        "inr",
+        "₹"
+      ]
+    },
+    "receipt-japanese-yen": {
+      "component": "ReceiptJapaneseYen",
+      "tags": [
+        "bill",
+        "voucher",
+        "slip",
+        "check",
+        "counterfoil",
+        "currency",
+        "dollar",
+        "usd",
+        "$",
+        "cashier",
+        "jpy",
+        "¥"
+      ]
+    },
+    "receipt-pound-sterling": {
+      "component": "ReceiptPoundSterling",
+      "tags": [
+        "bill",
+        "voucher",
+        "slip",
+        "check",
+        "counterfoil",
+        "currency",
+        "dollar",
+        "usd",
+        "$",
+        "cashier",
+        "money",
+        "cash",
+        "banknote",
+        "funds",
+        "finance",
+        "payment",
+        "balance",
+        "transaction",
+        "invoice",
+        "receipt",
+        "fee",
+        "subscription",
+        "price",
+        "cost",
+        "amount",
+        "revenue",
+        "income",
+        "expense",
+        "banking",
+        "exchange",
+        "financial",
+        "economy",
+        "pricing",
+        "prices",
+        "monetization",
+        "british",
+        "gbp",
+        "£"
+      ]
+    },
+    "receipt-russian-ruble": {
+      "component": "ReceiptRussianRuble",
+      "tags": [
+        "bill",
+        "voucher",
+        "slip",
+        "check",
+        "counterfoil",
+        "currency",
+        "dollar",
+        "usd",
+        "$",
+        "cashier",
+        "rub",
+        "₽"
+      ]
+    },
+    "receipt-swiss-franc": {
+      "component": "ReceiptSwissFranc",
+      "tags": [
+        "bill",
+        "voucher",
+        "slip",
+        "check",
+        "counterfoil",
+        "currency",
+        "dollar",
+        "usd",
+        "$",
+        "cashier",
+        "chf",
+        "₣"
+      ]
+    },
+    "receipt-text": {
+      "component": "ReceiptText",
+      "tags": [
+        "bill",
+        "voucher",
+        "slip",
+        "check",
+        "counterfoil",
+        "currency",
+        "dollar",
+        "usd",
+        "$",
+        "cashier",
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "details",
+        "small print",
+        "terms",
+        "conditions",
+        "contract"
+      ]
+    },
+    "receipt-turkish-lira": {
+      "component": "ReceiptTurkishLira",
+      "tags": [
+        "bill",
+        "voucher",
+        "slip",
+        "check",
+        "counterfoil",
+        "currency",
+        "dollar",
+        "usd",
+        "$",
+        "cashier",
+        "try",
+        "₺"
+      ]
+    },
+    "rectangle-circle": {
+      "component": "RectangleCircle",
+      "tags": [
+        "compose",
+        "keyboard",
+        "key",
+        "button"
+      ]
+    },
+    "rectangle-ellipsis": {
+      "component": "RectangleEllipsis",
+      "tags": [
+        "login",
+        "password",
+        "authenticate",
+        "2fa",
+        "field",
+        "fill",
+        "ellipsis",
+        "et cetera",
+        "etc",
+        "loader",
+        "loading",
+        "progress",
+        "pending",
+        "throbber",
+        "menu",
+        "options",
+        "operator",
+        "code",
+        "spread",
+        "rest",
+        "more",
+        "further",
+        "extra",
+        "overflow",
+        "dots",
+        "…",
+        "..."
+      ],
+      "aliases": [
+        "form-input"
+      ]
+    },
+    "rectangle-goggles": {
+      "component": "RectangleGoggles",
+      "tags": [
+        "vr",
+        "virtual",
+        "augmented",
+        "reality",
+        "headset",
+        "goggles"
+      ]
+    },
+    "rectangle-horizontal": {
+      "component": "RectangleHorizontal",
+      "tags": [
+        "rectangle",
+        "aspect ratio",
+        "16:9",
+        "horizontal",
+        "shape",
+        "widget",
+        "card",
+        "panel",
+        "banner",
+        "block",
+        "frame",
+        "artboard",
+        "slide",
+        "landscape"
+      ]
+    },
+    "rectangle-horizontal-play": {
+      "component": "RectangleHorizontalPlay",
+      "tags": [
+        "music",
+        "video",
+        "start",
+        "movie"
+      ],
+      "aliases": [
+        "rectangle-landscape-play"
+      ]
+    },
+    "rectangle-horizontal-plus": {
+      "component": "RectangleHorizontalPlus",
+      "tags": [
+        "rectangle",
+        "aspect ratio",
+        "16:9",
+        "horizontal",
+        "shape",
+        "widget",
+        "card",
+        "panel",
+        "banner",
+        "block",
+        "frame",
+        "artboard",
+        "slide",
+        "landscape",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "positive",
+        "button"
+      ]
+    },
+    "rectangle-vertical": {
+      "component": "RectangleVertical",
+      "tags": [
+        "rectangle",
+        "aspect ratio",
+        "9:16",
+        "vertical",
+        "shape"
+      ]
+    },
+    "rectangle-vertical-arrow-down": {
+      "component": "RectangleVerticalArrowDown",
+      "tags": [
+        "import",
+        "export",
+        "save",
+        "pull",
+        "install",
+        "installation",
+        "rectangle",
+        "aspect ratio",
+        "9:16",
+        "vertical",
+        "shape",
+        "direction",
+        "movement",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "smartphone",
+        "cellphone",
+        "mobile",
+        "iphone",
+        "app",
+        "file",
+        "application"
+      ]
+    },
+    "recycle": {
+      "component": "Recycle",
+      "tags": [
+        "sustainability",
+        "salvage",
+        "arrows"
+      ]
+    },
+    "redo": {
+      "component": "Redo",
+      "tags": [
+        "undo",
+        "rerun",
+        "history"
+      ]
+    },
+    "redo-2": {
+      "component": "Redo2",
+      "tags": [
+        "undo",
+        "rerun",
+        "history"
+      ]
+    },
+    "redo-dot": {
+      "component": "RedoDot",
+      "tags": [
+        "undo",
+        "rerun",
+        "history",
+        "redo",
+        "step",
+        "over",
+        "forward"
+      ]
+    },
+    "refresh-ccw": {
+      "component": "RefreshCcw",
+      "tags": [
+        "synchronize",
+        "synchronise",
+        "refresh",
+        "reload",
+        "update",
+        "reconnect",
+        "retry",
+        "renew",
+        "rerun",
+        "repeat",
+        "cycle",
+        "arrows",
+        "rotate",
+        "circular"
+      ]
+    },
+    "refresh-ccw-dot": {
+      "component": "RefreshCcwDot",
+      "tags": [
+        "synchronize",
+        "synchronise",
+        "refresh",
+        "reload",
+        "update",
+        "reconnect",
+        "retry",
+        "renew",
+        "rerun",
+        "repeat",
+        "cycle",
+        "arrows",
+        "rotate",
+        "circular",
+        "issue",
+        "code",
+        "coding",
+        "version control"
+      ]
+    },
+    "refresh-cw": {
+      "component": "RefreshCw",
+      "tags": [
+        "synchronize",
+        "synchronise",
+        "refresh",
+        "reload",
+        "update",
+        "reconnect",
+        "retry",
+        "renew",
+        "rerun",
+        "repeat",
+        "cycle",
+        "rotate",
+        "arrows",
+        "circular"
+      ]
+    },
+    "refresh-cw-off": {
+      "component": "RefreshCwOff",
+      "tags": [
+        "synchronize",
+        "synchronise",
+        "refresh",
+        "reload",
+        "update",
+        "reconnect",
+        "retry",
+        "renew",
+        "rerun",
+        "repeat",
+        "cycle",
+        "rotate",
+        "arrows",
+        "circular",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "no",
+        "stop",
+        "error",
+        "disconnect",
+        "ignore"
+      ]
+    },
+    "refrigerator": {
+      "component": "Refrigerator",
+      "tags": [
+        "fridge",
+        "freezer",
+        "cooler",
+        "icebox",
+        "chiller",
+        "cold storage"
+      ]
+    },
+    "regex": {
+      "component": "Regex",
+      "tags": [
+        "search",
+        "text",
+        "code"
+      ]
+    },
+    "remove-formatting": {
+      "component": "RemoveFormatting",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "format",
+        "x",
+        "times"
+      ]
+    },
+    "repeat": {
+      "component": "Repeat",
+      "tags": [
+        "loop",
+        "arrows"
+      ]
+    },
+    "repeat-1": {
+      "component": "Repeat1",
+      "tags": [
+        "digit",
+        "number",
+        "numeral",
+        "numeric",
+        "numerical",
+        "replay"
+      ]
+    },
+    "repeat-2": {
+      "component": "Repeat2",
+      "tags": [
+        "loop",
+        "arrows",
+        "retweet",
+        "repost",
+        "share",
+        "repeat"
+      ]
+    },
+    "repeat-off": {
+      "component": "RepeatOff",
+      "tags": [
+        "loop",
+        "arrows",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "recurring",
+        "again"
+      ]
+    },
+    "replace": {
+      "component": "Replace",
+      "tags": [
+        "search",
+        "substitute",
+        "swap",
+        "change"
+      ]
+    },
+    "replace-all": {
+      "component": "ReplaceAll",
+      "tags": [
+        "search",
+        "substitute",
+        "swap",
+        "change"
+      ]
+    },
+    "reply": {
+      "component": "Reply",
+      "tags": [
+        "email"
+      ]
+    },
+    "reply-all": {
+      "component": "ReplyAll",
+      "tags": [
+        "email"
+      ]
+    },
+    "rewind": {
+      "component": "Rewind",
+      "tags": [
+        "music"
+      ]
+    },
+    "ribbon": {
+      "component": "Ribbon",
+      "tags": [
+        "awareness",
+        "strip",
+        "band",
+        "tape",
+        "strap",
+        "cordon"
+      ]
+    },
+    "road": {
+      "component": "Road",
+      "tags": [
+        "road",
+        "street",
+        "highway",
+        "route",
+        "path",
+        "transport",
+        "traffic",
+        "drive",
+        "map"
+      ]
+    },
+    "robot-arm": {
+      "component": "RobotArm",
+      "tags": [
+        "mechanical",
+        "automation",
+        "factory",
+        "manufacture",
+        "technology",
+        "cyborg",
+        "industrial",
+        "hardware",
+        "machinery"
+      ]
+    },
+    "robot-vacuum": {
+      "component": "RobotVacuum",
+      "tags": [
+        "appliance",
+        "cleaning",
+        "household",
+        "housekeeping",
+        "tool",
+        "maintenance",
+        "sweeping",
+        "hygiene",
+        "chores",
+        "automation",
+        "smart home",
+        "device",
+        "floor",
+        "dust",
+        "debris",
+        "navigation",
+        "sensor"
+      ]
+    },
+    "rocket": {
+      "component": "Rocket",
+      "tags": [
+        "release",
+        "boost",
+        "launch",
+        "space",
+        "version",
+        "deploy",
+        "deployment"
+      ]
+    },
+    "rocking-chair": {
+      "component": "RockingChair",
+      "tags": [
+        "chair",
+        "furniture",
+        "seat",
+        "comfort",
+        "relax"
+      ]
+    },
+    "roller-coaster": {
+      "component": "RollerCoaster",
+      "tags": [
+        "attraction",
+        "entertainment",
+        "amusement park",
+        "theme park",
+        "funfair"
+      ]
+    },
+    "rose": {
+      "component": "Rose",
+      "tags": [
+        "roses",
+        "thorns",
+        "petals",
+        "plant",
+        "stem",
+        "leaves",
+        "spring",
+        "bloom",
+        "blossom",
+        "gardening",
+        "botanical",
+        "flora",
+        "florist",
+        "bouquet",
+        "bunch",
+        "gift",
+        "date",
+        "romance",
+        "romantic",
+        "valentines day",
+        "special occasion"
+      ]
+    },
+    "rotate-3d": {
+      "component": "Rotate3d",
+      "tags": [
+        "gizmo",
+        "transform",
+        "orientation",
+        "orbit",
+        "axis"
+      ],
+      "aliases": [
+        "rotate-3-d"
+      ]
+    },
+    "rotate-ccw": {
+      "component": "RotateCcw",
+      "tags": [
+        "arrow",
+        "left",
+        "counter-clockwise",
+        "restart",
+        "reload",
+        "rerun",
+        "refresh",
+        "backup",
+        "undo",
+        "replay",
+        "redo",
+        "retry",
+        "rewind",
+        "reverse"
+      ]
+    },
+    "rotate-ccw-clock": {
+      "component": "RotateCcwClock",
+      "tags": [
+        "arrow",
+        "left",
+        "counter-clockwise",
+        "restart",
+        "reload",
+        "rerun",
+        "refresh",
+        "backup",
+        "undo",
+        "replay",
+        "redo",
+        "retry",
+        "rewind",
+        "reverse",
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "timeline",
+        "version",
+        "time machine",
+        "ccw",
+        "changelog",
+        "release notes"
+      ],
+      "aliases": [
+        "history"
+      ]
+    },
+    "rotate-ccw-key": {
+      "component": "RotateCcwKey",
+      "tags": [
+        "arrow",
+        "left",
+        "counter-clockwise",
+        "restart",
+        "reload",
+        "rerun",
+        "refresh",
+        "backup",
+        "undo",
+        "replay",
+        "redo",
+        "retry",
+        "rewind",
+        "reverse",
+        "key",
+        "password",
+        "security",
+        "secure",
+        "keychain",
+        "key ring",
+        "access",
+        "credentials",
+        "unlocked",
+        "permission",
+        "authentication",
+        "authorization",
+        "passkey",
+        "secret",
+        "token",
+        "API key",
+        "encryption",
+        "protection",
+        "protected",
+        "privacy",
+        "private",
+        "public",
+        "license",
+        "ownership",
+        "change"
+      ]
+    },
+    "rotate-ccw-square": {
+      "component": "RotateCcwSquare",
+      "tags": [
+        "arrow",
+        "left",
+        "counter-clockwise",
+        "restart",
+        "reload",
+        "rerun",
+        "refresh",
+        "backup",
+        "undo",
+        "replay",
+        "redo",
+        "retry",
+        "rewind",
+        "reverse",
+        "rotate",
+        "image",
+        "90",
+        "45",
+        "degrees",
+        "°"
+      ]
+    },
+    "rotate-cw": {
+      "component": "RotateCw",
+      "tags": [
+        "arrow",
+        "right",
+        "clockwise",
+        "refresh",
+        "reload",
+        "rerun",
+        "redo"
+      ]
+    },
+    "rotate-cw-clock": {
+      "component": "RotateCwClock",
+      "tags": [
+        "arrow",
+        "right",
+        "clockwise",
+        "refresh",
+        "reload",
+        "rerun",
+        "redo",
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "modify",
+        "edit",
+        "sync",
+        "renew",
+        "revision",
+        "settings",
+        "adjust",
+        "upgrade",
+        "timeline",
+        "version",
+        "time machine",
+        "backup",
+        "synchronize",
+        "circular",
+        "cycle",
+        "update"
+      ]
+    },
+    "rotate-cw-fading-clock": {
+      "component": "RotateCwFadingClock",
+      "tags": [
+        "arrow",
+        "right",
+        "clockwise",
+        "refresh",
+        "reload",
+        "rerun",
+        "redo",
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "waiting",
+        "hourglass",
+        "loading",
+        "pause"
+      ]
+    },
+    "rotate-cw-square": {
+      "component": "RotateCwSquare",
+      "tags": [
+        "arrow",
+        "right",
+        "clockwise",
+        "refresh",
+        "reload",
+        "rerun",
+        "redo",
+        "rotate",
+        "image",
+        "90",
+        "45",
+        "degrees",
+        "°"
+      ]
+    },
+    "route": {
+      "component": "Route",
+      "tags": [
+        "path",
+        "journey",
+        "planner",
+        "points",
+        "stops",
+        "stations",
+        "direction",
+        "right",
+        "flow",
+        "reroute",
+        "detour",
+        "navigate",
+        "forward",
+        "auto",
+        "map",
+        "waypoint",
+        "gps",
+        "turn",
+        "location",
+        "directional"
+      ]
+    },
+    "route-arrow-right": {
+      "component": "RouteArrowRight",
+      "tags": [
+        "path",
+        "journey",
+        "planner",
+        "points",
+        "stops",
+        "stations",
+        "direction",
+        "right",
+        "flow",
+        "reroute",
+        "detour",
+        "navigate",
+        "forward",
+        "auto",
+        "map",
+        "waypoint",
+        "gps",
+        "turn",
+        "location",
+        "directional",
+        "movement",
+        "horizontal",
+        "rightward",
+        "rightwards",
+        "east",
+        "one-way",
+        "arrow"
+      ]
+    },
+    "route-off": {
+      "component": "RouteOff",
+      "tags": [
+        "path",
+        "journey",
+        "planner",
+        "points",
+        "stops",
+        "stations",
+        "direction",
+        "right",
+        "flow",
+        "reroute",
+        "detour",
+        "navigate",
+        "forward",
+        "auto",
+        "map",
+        "waypoint",
+        "gps",
+        "turn",
+        "location",
+        "directional",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "reset",
+        "clear",
+        "closed"
+      ]
+    },
+    "router": {
+      "component": "Router",
+      "tags": [
+        "computer",
+        "server",
+        "cloud"
+      ]
+    },
+    "rows-2": {
+      "component": "Rows2",
+      "tags": [
+        "lines",
+        "list",
+        "queue",
+        "preview",
+        "panel",
+        "paragraphs",
+        "parallel",
+        "series",
+        "split",
+        "vertical",
+        "horizontal",
+        "half",
+        "center",
+        "middle",
+        "even",
+        "drawer"
+      ],
+      "aliases": [
+        "rows"
+      ]
+    },
+    "rows-2-plus-bottom": {
+      "component": "Rows2PlusBottom",
+      "tags": [
+        "lines",
+        "list",
+        "queue",
+        "preview",
+        "panel",
+        "paragraphs",
+        "parallel",
+        "series",
+        "split",
+        "vertical",
+        "horizontal",
+        "half",
+        "center",
+        "middle",
+        "even",
+        "drawer",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "position",
+        "placement",
+        "bottom",
+        "bottommost",
+        "bottom edge",
+        "lower edge",
+        "lower",
+        "below",
+        "block",
+        "y",
+        "y-axis"
+      ]
+    },
+    "rows-2-plus-top": {
+      "component": "Rows2PlusTop",
+      "tags": [
+        "lines",
+        "list",
+        "queue",
+        "preview",
+        "panel",
+        "paragraphs",
+        "parallel",
+        "series",
+        "split",
+        "vertical",
+        "horizontal",
+        "half",
+        "center",
+        "middle",
+        "even",
+        "drawer",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "position",
+        "placement",
+        "top",
+        "topmost",
+        "top edge",
+        "upper edge",
+        "upper",
+        "above",
+        "block",
+        "y",
+        "y-axis"
+      ]
+    },
+    "rows-3": {
+      "component": "Rows3",
+      "tags": [
+        "lines",
+        "list",
+        "queue",
+        "preview",
+        "paragraphs",
+        "parallel",
+        "series",
+        "split",
+        "vertical",
+        "horizontal",
+        "half",
+        "center",
+        "middle",
+        "even",
+        "drawers"
+      ],
+      "aliases": [
+        "panels-top-bottom"
+      ]
+    },
+    "rows-4": {
+      "component": "Rows4",
+      "tags": [
+        "lines",
+        "list",
+        "queue",
+        "preview",
+        "paragraphs",
+        "parallel",
+        "series",
+        "split",
+        "vertical",
+        "horizontal",
+        "half",
+        "center",
+        "middle",
+        "even",
+        "drawers",
+        "grill"
+      ]
+    },
+    "rss": {
+      "component": "Rss",
+      "tags": [
+        "feed",
+        "subscribe",
+        "news",
+        "updates",
+        "notifications",
+        "content",
+        "blog",
+        "articles",
+        "broadcast",
+        "syndication",
+        "reader",
+        "channels",
+        "posts",
+        "publishing",
+        "digest",
+        "alert",
+        "following",
+        "inbox",
+        "newsletter",
+        "weblog",
+        "podcast"
+      ]
+    },
+    "rugby-ball": {
+      "component": "RugbyBall",
+      "tags": [
+        "rugby",
+        "american football",
+        "goal",
+        "sport",
+        "american",
+        "gridiron",
+        "pigskin",
+        "quarterback",
+        "touchdown",
+        "kick",
+        "team",
+        "score",
+        "super bowl",
+        "nfl",
+        "pitch",
+        "bounce"
+      ]
+    },
+    "ruler": {
+      "component": "Ruler",
+      "tags": [
+        "measurements",
+        "centimeters",
+        "cm",
+        "millimeters",
+        "mm",
+        "metre",
+        "foot",
+        "feet",
+        "inches",
+        "units",
+        "size",
+        "length",
+        "width",
+        "height",
+        "dimensions",
+        "depth",
+        "breadth",
+        "extent",
+        "stationery"
+      ]
+    },
+    "ruler-dimension-line": {
+      "component": "RulerDimensionLine",
+      "tags": [
+        "measurements",
+        "centimeters",
+        "cm",
+        "millimeters",
+        "mm",
+        "metre",
+        "foot",
+        "feet",
+        "inches",
+        "units",
+        "size",
+        "length",
+        "width",
+        "height",
+        "dimensions",
+        "depth",
+        "breadth",
+        "extent",
+        "stationery"
+      ]
+    },
+    "russian-ruble": {
+      "component": "RussianRuble",
+      "tags": [
+        "currency",
+        "money",
+        "cash",
+        "banknote",
+        "funds",
+        "finance",
+        "payment",
+        "balance",
+        "transaction",
+        "bill",
+        "invoice",
+        "receipt",
+        "fee",
+        "subscription",
+        "price",
+        "cost",
+        "amount",
+        "revenue",
+        "income",
+        "expense",
+        "banking",
+        "exchange",
+        "financial",
+        "economy",
+        "pricing",
+        "prices",
+        "monetization"
       ]
     }
   }
