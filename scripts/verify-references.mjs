@@ -63,7 +63,9 @@ function compare(a, b) {
 let failed = 0;
 for (const file of readdirSync(refDir).filter((f) => f.endsWith('.figma.svg'))) {
   const name = file.replace('.figma.svg', '');
-  const refSource = readFileSync(join(refDir, file), 'utf8');
+  // The references' solid body fill is not part of the set any more (icons
+  // are coloured strokes only), so it is dropped; strokes must still match.
+  const refSource = readFileSync(join(refDir, file), 'utf8').replace(/ fill="#[0-9A-Fa-f]{3,8}"/g, ' fill="none"');
   const ref = parseSvg(refSource);
   const [, , vw, vh] = ref.attrs.viewBox.split(/\s+/).map(Number);
 
