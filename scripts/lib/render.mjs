@@ -4,6 +4,7 @@
 // With `color`: monochrome - strokes in `color`, fills in `fillColor ?? color`
 // at `fillOpacity`.
 import { attrsToString } from './svg.mjs';
+import { darkOf } from './colors.mjs';
 
 /** The icon's subject colour (falls back to the most used stroke colour). */
 export function mainColor(icon) {
@@ -17,6 +18,16 @@ export function mainColor(icon) {
  * @param {import('./source.mjs').ColoredIcon} icon
  * @param {{ size?: number, strokeWidth?: number, color?: string, fillColor?: string, fillOpacity?: number, className?: string, pretty?: boolean }} [opts]
  */
+/** The icon recoloured with each colour's dark-mode shade. */
+export function toDark(icon) {
+  return {
+    ...icon,
+    main: icon.main && darkOf(icon.main),
+    stroke: icon.stroke.map(([t, a, c]) => [t, a, darkOf(c)]),
+    fill: icon.fill.map(([t, a, c]) => [t, a, darkOf(c)]),
+  };
+}
+
 export function renderSvg(icon, opts = {}) {
   const { size = 24, strokeWidth = 1.25, color, fillColor, className, pretty = true } = opts;
   const mono = color !== undefined;
