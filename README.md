@@ -18,19 +18,22 @@ from the hand-made references in [`references/`](references):
 
 ### Character colours
 
-[`scripts/lib/colors.mjs`](scripts/lib/colors.mjs) picks each icon's colours
-from a soft palette of 14 tones. It checks, in order:
+[`scripts/lib/colors.mjs`](scripts/lib/colors.mjs) gives each icon one colour
+from a soft palette of 15 tones, chosen in this order:
 
-1. exact picks (the two references: chef hat stone `#A4A4A4`, snowflake ice `#82CBDF`);
+1. explicit picks from a review of every icon name (the references: chef hat
+   stone `#A4A4A4`, snowflake ice `#82CBDF`; `wine` red, `brain` peach ...);
 2. hand-coloured multi-part icons: an apple has a red body and a brown stem, a tree
-   has a green crown and a brown trunk, `cloud-sun` has an amber sun;
-3. the subject word: `coffee`, `cup`, `mug` → light brown; `leaf`, `sprout` → green;
-   `alarm`, `siren`, `heart` → red; `circle-check` → green for the check;
-4. the Lucide category: food → orange, weather → sky, finance → green …;
-5. neutral stone.
+   a green crown and a brown trunk, `eclipse` an amber sun with an indigo moon edge;
+3. a status mark colours the whole icon: `-check`/`-plus` green, `-x`/`-minus` red,
+   alert amber (`user-round-minus` is all red, `bookmark-check` all green);
+4. families that should look alike: arrows and text are neutral, layout and shapes
+   violet, media controls pink, charts teal;
+5. the subject word: `coffee`, `cup` → light brown; `leaf` → green; `alarm` → red;
+6. the icon it extends, then its Lucide category, then neutral stone.
 
-Badge variants keep the base icon's colour and get a status colour for the badge:
-`alarm-clock-check` is a red clock with a green check, `file-x` has a red x.
+Every tone is dark enough that details drawn over its own fill (a face's eyes,
+a tick inside a bookmark) keep at least 1.85:1 contrast with that fill.
 
 Pass `color` to any component for a one-colour icon (`color="currentColor"`
 follows the text colour, with the fill at 46%).
