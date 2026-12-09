@@ -10,7 +10,7 @@ const number = new Intl.NumberFormat('en-US');
 
 function CategoryIcon({ name }: { name: string }) {
   const data = byName.get(name) ?? (icons.Shapes as IconData);
-  return <Icon icon={data} size={18} color="currentColor" fillOpacity={0.2} className={styles.icon} />;
+  return <Icon icon={data} size={18} color="currentColor" className={styles.icon} />;
 }
 
 /** Icon types. `null` is "All icons". */
