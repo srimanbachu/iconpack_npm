@@ -4,6 +4,10 @@
 //   npm run release                       # DRY RUN (default) - nothing is uploaded
 //   npm run release -- --publish          # publish for real (npm login first)
 //   npm run release -- --publish --tag next   # extra flags go to npm publish
+//   npm run release -- --publish --otp=123456 # with npm two-factor auth
+//
+// Versions already on npm are skipped, so a rerun (say, after a one-time
+// password expired halfway) picks up where the last run stopped.
 //
 // Run `npm run build:packages && npm test` beforehand - this script does not
 // build, so what you tested is exactly what ships.
@@ -25,6 +29,14 @@ if (!publish) {
 }
 const isScoped = brand.name.startsWith('@');
 
+function isPublished(spec) {
+  try {
+    return execFileSync('npm', ['view', spec, 'version'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() !== '';
+  } catch {
+    return false; // E404: not published yet
+  }
+}
+
 const order = [
   ['core', 'packages/icons'],
   ['react', 'packages/react'],
@@ -39,6 +51,12 @@ for (const [key, dir] of order) {
   if (!ready) {
     console.error(`✗ ${brand.packages[key]}: ${dir} is not built. Run \`npm run build:packages\` first.`);
     process.exit(1);
+  }
+  // Already on npm (e.g. a rerun after an expired one-time password): skip it.
+  const spec = `${brand.packages[key]}@${brand.version}`;
+  if (publish && isPublished(spec)) {
+    console.log(`\n✓ ${spec} is already on npm - skipped`);
+    continue;
   }
   const args = ['publish', ...(isScoped ? ['--access', 'public'] : []), ...extra];
   console.log(`\n→ ${brand.packages[key]}@${brand.version}  (npm ${args.join(' ')})`);
