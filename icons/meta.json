@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 740,
+  "count": 882,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -17555,6 +17555,2677 @@
         "diagonal line",
         "conceal",
         "mask"
+      ]
+    },
+    "face-angry": {
+      "component": "FaceAngry",
+      "tags": [
+        "emoji",
+        "emotion",
+        "mood",
+        "feeling",
+        "expression",
+        "reaction",
+        "anger",
+        "rage",
+        "fury",
+        "resentment",
+        "irritation",
+        "disgust"
+      ],
+      "aliases": [
+        "angry"
+      ]
+    },
+    "face-expressionless": {
+      "component": "FaceExpressionless",
+      "tags": [
+        "emoji",
+        "emotion",
+        "mood",
+        "feeling",
+        "expression",
+        "reaction",
+        "nuisance",
+        "annoyed",
+        "annoyance",
+        "frustration"
+      ],
+      "aliases": [
+        "annoyed"
+      ]
+    },
+    "face-grinning": {
+      "component": "FaceGrinning",
+      "tags": [
+        "emoji",
+        "emotion",
+        "mood",
+        "feeling",
+        "expression",
+        "reaction",
+        "happy",
+        "happiness",
+        "good",
+        "laugh",
+        "broad smile",
+        "pleasure",
+        "good cheer",
+        "humour",
+        "funny"
+      ],
+      "aliases": [
+        "laugh"
+      ]
+    },
+    "face-neutral": {
+      "component": "FaceNeutral",
+      "tags": [
+        "emoji",
+        "emotion",
+        "mood",
+        "feeling",
+        "expression",
+        "reaction",
+        "neutral",
+        "meh",
+        "blank stare",
+        "social masking",
+        "irritation",
+        "concern",
+        "deadpan"
+      ],
+      "aliases": [
+        "meh"
+      ]
+    },
+    "face-slightly-frowning": {
+      "component": "FaceSlightlyFrowning",
+      "tags": [
+        "emoji",
+        "emotion",
+        "mood",
+        "feeling",
+        "expression",
+        "reaction",
+        "bad",
+        "sadness",
+        "concern",
+        "disappointment"
+      ],
+      "aliases": [
+        "frown"
+      ]
+    },
+    "face-slightly-smiling": {
+      "component": "FaceSlightlySmiling",
+      "tags": [
+        "emoji",
+        "emotion",
+        "mood",
+        "feeling",
+        "expression",
+        "reaction",
+        "smile",
+        "happy",
+        "happiness",
+        "good",
+        "positive",
+        "friendly",
+        "patronizing",
+        "passive aggressive",
+        "ironic"
+      ],
+      "aliases": [
+        "smile"
+      ]
+    },
+    "face-slightly-smiling-plus": {
+      "component": "FaceSlightlySmilingPlus",
+      "tags": [
+        "emoji",
+        "emotion",
+        "mood",
+        "feeling",
+        "expression",
+        "reaction",
+        "smile",
+        "happy",
+        "happiness",
+        "good",
+        "positive",
+        "friendly",
+        "patronizing",
+        "passive aggressive",
+        "ironic",
+        "cubes",
+        "packages",
+        "parts",
+        "units",
+        "collection",
+        "cluster",
+        "gather",
+        "dashed",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "react"
+      ],
+      "aliases": [
+        "smile-plus"
+      ]
+    },
+    "factory": {
+      "component": "Factory",
+      "tags": [
+        "building",
+        "business",
+        "energy",
+        "industry",
+        "manufacture",
+        "sector"
+      ]
+    },
+    "fan": {
+      "component": "Fan",
+      "tags": [
+        "air",
+        "cooler",
+        "ventilation",
+        "ventilator",
+        "blower"
+      ]
+    },
+    "fast-forward": {
+      "component": "FastForward",
+      "tags": [
+        "music"
+      ]
+    },
+    "faucet": {
+      "component": "Faucet",
+      "tags": [
+        "tap",
+        "spigot",
+        "water",
+        "drinking",
+        "fresh",
+        "source",
+        "pipes",
+        "plumbing",
+        "plumber",
+        "sink",
+        "basin",
+        "kitchen",
+        "bathroom",
+        "washroom",
+        "fixture",
+        "valve",
+        "flow",
+        "drinkable",
+        "potable",
+        "amenities",
+        "utilities",
+        "hydration"
+      ]
+    },
+    "feather": {
+      "component": "Feather",
+      "tags": [
+        "quill",
+        "plume",
+        "writing",
+        "author",
+        "literature",
+        "poetry",
+        "manuscript",
+        "bird",
+        "plumage",
+        "lightweight",
+        "soft"
+      ]
+    },
+    "fence": {
+      "component": "Fence",
+      "tags": [
+        "picket",
+        "panels",
+        "woodwork",
+        "diy",
+        "materials",
+        "suburban",
+        "garden",
+        "property",
+        "territory"
+      ]
+    },
+    "ferris-wheel": {
+      "component": "FerrisWheel",
+      "tags": [
+        "big wheel",
+        "daisy wheel",
+        "observation",
+        "attraction",
+        "entertainment",
+        "amusement park",
+        "theme park",
+        "funfair"
+      ]
+    },
+    "file": {
+      "component": "File",
+      "tags": [
+        "document"
+      ]
+    },
+    "file-archive": {
+      "component": "FileArchive",
+      "tags": [
+        "document",
+        "zip",
+        "package",
+        "archive"
+      ]
+    },
+    "file-axis-3d": {
+      "component": "FileAxis3d",
+      "tags": [
+        "document",
+        "gizmo",
+        "coordinates",
+        "model",
+        "3d",
+        "axis"
+      ],
+      "aliases": [
+        "file-axis-3-d"
+      ]
+    },
+    "file-badge": {
+      "component": "FileBadge",
+      "tags": [
+        "document",
+        "award",
+        "achievement",
+        "badge",
+        "rosette",
+        "prize",
+        "winner"
+      ],
+      "aliases": [
+        "file-badge-2"
+      ]
+    },
+    "file-box": {
+      "component": "FileBox",
+      "tags": [
+        "document",
+        "page",
+        "sheet",
+        "cube",
+        "box",
+        "3d",
+        "model",
+        "asset",
+        "object",
+        "geometry",
+        "mesh",
+        "ar",
+        "augmented reality",
+        "cad",
+        "design",
+        "blueprint",
+        "draft",
+        "package",
+        "scene"
+      ]
+    },
+    "file-braces": {
+      "component": "FileBraces",
+      "tags": [
+        "document",
+        "json",
+        "code",
+        "token",
+        "curly brackets",
+        "curly braces",
+        "data",
+        "{",
+        "}"
+      ],
+      "aliases": [
+        "file-json"
+      ]
+    },
+    "file-braces-corner": {
+      "component": "FileBracesCorner",
+      "tags": [
+        "document",
+        "json",
+        "code",
+        "token",
+        "curly brackets",
+        "curly braces",
+        "data",
+        "{",
+        "}"
+      ],
+      "aliases": [
+        "file-json-2"
+      ]
+    },
+    "file-chart-column": {
+      "component": "FileChartColumn",
+      "tags": [
+        "document",
+        "diagram",
+        "graph",
+        "visualization",
+        "data",
+        "analytics",
+        "analysis",
+        "statistics",
+        "presentation",
+        "reporting",
+        "data visualisation",
+        "visualisation",
+        "analyze",
+        "kpi",
+        "metrics",
+        "insights",
+        "categorical",
+        "comparison"
+      ],
+      "aliases": [
+        "file-bar-chart-2"
+      ]
+    },
+    "file-chart-column-increasing": {
+      "component": "FileChartColumnIncreasing",
+      "tags": [
+        "document",
+        "diagram",
+        "graph",
+        "visualization",
+        "data",
+        "analytics",
+        "analysis",
+        "statistics",
+        "presentation",
+        "reporting",
+        "data visualisation",
+        "visualisation",
+        "analyze",
+        "kpi",
+        "metrics",
+        "insights",
+        "categorical",
+        "comparison",
+        "trending up"
+      ],
+      "aliases": [
+        "file-bar-chart"
+      ]
+    },
+    "file-chart-line": {
+      "component": "FileChartLine",
+      "tags": [
+        "document",
+        "diagram",
+        "graph",
+        "visualization",
+        "data",
+        "analytics",
+        "analysis",
+        "statistics",
+        "presentation",
+        "reporting",
+        "data visualisation",
+        "visualisation",
+        "analyze",
+        "kpi",
+        "metrics",
+        "insights"
+      ],
+      "aliases": [
+        "file-line-chart"
+      ]
+    },
+    "file-chart-pie": {
+      "component": "FileChartPie",
+      "tags": [
+        "document",
+        "diagram",
+        "graph",
+        "visualization",
+        "data",
+        "analytics",
+        "analysis",
+        "statistics",
+        "presentation",
+        "reporting",
+        "data visualisation",
+        "visualisation",
+        "analyze",
+        "kpi",
+        "metrics",
+        "insights"
+      ],
+      "aliases": [
+        "file-pie-chart"
+      ]
+    },
+    "file-check": {
+      "component": "FileCheck",
+      "tags": [
+        "document",
+        "checkmark",
+        "done",
+        "completed",
+        "finished",
+        "successful",
+        "confirmed",
+        "verified",
+        "validated",
+        "approved",
+        "accepted",
+        "correct",
+        "valid",
+        "ticked",
+        "task",
+        "todo",
+        "selected",
+        "okay",
+        "ok",
+        "enabled"
+      ]
+    },
+    "file-check-corner": {
+      "component": "FileCheckCorner",
+      "tags": [
+        "document",
+        "checkmark",
+        "done",
+        "completed",
+        "finished",
+        "successful",
+        "confirmed",
+        "verified",
+        "validated",
+        "approved",
+        "accepted",
+        "correct",
+        "valid",
+        "ticked",
+        "task",
+        "todo",
+        "selected",
+        "okay",
+        "ok",
+        "enabled"
+      ],
+      "aliases": [
+        "file-check-2"
+      ]
+    },
+    "file-clock": {
+      "component": "FileClock",
+      "tags": [
+        "document",
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "log"
+      ]
+    },
+    "file-code": {
+      "component": "FileCode",
+      "tags": [
+        "document",
+        "coding",
+        "programming",
+        "development",
+        "developer",
+        "dev",
+        "script",
+        "gist",
+        "html",
+        "xml",
+        "property list",
+        "plist"
+      ]
+    },
+    "file-code-corner": {
+      "component": "FileCodeCorner",
+      "tags": [
+        "document",
+        "coding",
+        "programming",
+        "development",
+        "developer",
+        "dev",
+        "script",
+        "gist",
+        "html",
+        "xml",
+        "property list",
+        "plist",
+        "source"
+      ],
+      "aliases": [
+        "file-code-2"
+      ]
+    },
+    "file-cog": {
+      "component": "FileCog",
+      "tags": [
+        "document",
+        "cog",
+        "cogwheel",
+        "gear",
+        "pinion",
+        "sprocket",
+        "settings",
+        "configuration",
+        "preferences",
+        "options",
+        "customization",
+        "controls",
+        "control panel",
+        "edit",
+        "tools",
+        "executable"
+      ],
+      "aliases": [
+        "file-cog-2"
+      ]
+    },
+    "file-database": {
+      "component": "FileDatabase",
+      "tags": [
+        "document",
+        "storage",
+        "memory",
+        "container",
+        "tin",
+        "pot",
+        "bytes",
+        "servers",
+        "sql",
+        "db",
+        "query",
+        "sqlite",
+        "mysql",
+        "backup",
+        "export",
+        "import",
+        "dump",
+        "restore",
+        "migration",
+        "schema",
+        "records",
+        "tables",
+        "snapshot",
+        "archive",
+        "server",
+        "attachment",
+        "artifact",
+        "log",
+        "relational",
+        "dataset",
+        "dbms",
+        "structured data",
+        "data source",
+        "data"
+      ]
+    },
+    "file-diff": {
+      "component": "FileDiff",
+      "tags": [
+        "document",
+        "diff",
+        "patch"
+      ]
+    },
+    "file-digit": {
+      "component": "FileDigit",
+      "tags": [
+        "document",
+        "digit",
+        "number",
+        "numeral",
+        "numeric",
+        "numerical"
+      ]
+    },
+    "file-down": {
+      "component": "FileDown",
+      "tags": [
+        "document",
+        "import",
+        "export",
+        "save",
+        "pull",
+        "install",
+        "installation",
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "download"
+      ]
+    },
+    "file-exclamation-point": {
+      "component": "FileExclamationPoint",
+      "tags": [
+        "document",
+        "alert",
+        "warning",
+        "danger",
+        "caution",
+        "notice",
+        "error",
+        "risk",
+        "concern",
+        "hazard",
+        "exclamation mark",
+        "exclamation point",
+        "!",
+        "critical",
+        "urgent",
+        "severity",
+        "punctuation",
+        "symbol",
+        "hidden",
+        "protected"
+      ],
+      "aliases": [
+        "file-warning"
+      ]
+    },
+    "file-headphone": {
+      "component": "FileHeadphone",
+      "tags": [
+        "document",
+        "music",
+        "audio",
+        "sound",
+        "headphones"
+      ],
+      "aliases": [
+        "file-audio",
+        "file-audio-2"
+      ]
+    },
+    "file-heart": {
+      "component": "FileHeart",
+      "tags": [
+        "document",
+        "favorite",
+        "favourite",
+        "like",
+        "love",
+        "save",
+        "wishlist",
+        "reaction",
+        "health",
+        "bookmark",
+        "quick link"
+      ]
+    },
+    "file-image": {
+      "component": "FileImage",
+      "tags": [
+        "document",
+        "image",
+        "graphics",
+        "photo",
+        "picture"
+      ]
+    },
+    "file-input": {
+      "component": "FileInput",
+      "tags": [
+        "document"
+      ]
+    },
+    "file-key": {
+      "component": "FileKey",
+      "tags": [
+        "document",
+        "key",
+        "password",
+        "security",
+        "secure",
+        "keychain",
+        "key ring",
+        "access",
+        "credentials",
+        "unlocked",
+        "permission",
+        "authentication",
+        "authorization",
+        "passkey",
+        "secret",
+        "token",
+        "API key",
+        "encryption",
+        "protection",
+        "protected",
+        "privacy",
+        "private",
+        "public",
+        "license",
+        "ownership"
+      ],
+      "aliases": [
+        "file-key-2"
+      ]
+    },
+    "file-lock": {
+      "component": "FileLock",
+      "tags": [
+        "document",
+        "lock",
+        "padlock",
+        "private",
+        "privacy",
+        "protection",
+        "password",
+        "secure",
+        "security",
+        "safety",
+        "protected",
+        "restricted",
+        "encrypted",
+        "authorization",
+        "read-only",
+        "blocked",
+        "locked"
+      ],
+      "aliases": [
+        "file-lock-2"
+      ]
+    },
+    "file-minus": {
+      "component": "FileMinus",
+      "tags": [
+        "document",
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "discard"
+      ]
+    },
+    "file-minus-corner": {
+      "component": "FileMinusCorner",
+      "tags": [
+        "document",
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "discard"
+      ],
+      "aliases": [
+        "file-minus-2"
+      ]
+    },
+    "file-music": {
+      "component": "FileMusic",
+      "tags": [
+        "document",
+        "audio",
+        "sound",
+        "noise",
+        "track",
+        "digital",
+        "recording",
+        "playback",
+        "piano",
+        "keyboard",
+        "keys",
+        "notes",
+        "chord",
+        "midi",
+        "octave"
+      ]
+    },
+    "file-output": {
+      "component": "FileOutput",
+      "tags": [
+        "document"
+      ]
+    },
+    "file-pen": {
+      "component": "FilePen",
+      "tags": [
+        "document",
+        "edit",
+        "modify",
+        "update",
+        "revise",
+        "amend",
+        "create",
+        "change",
+        "write",
+        "writer",
+        "writing",
+        "pencil",
+        "compose",
+        "draft",
+        "author",
+        "annotate",
+        "comment",
+        "note",
+        "draw",
+        "sketch",
+        "doodle",
+        "rename",
+        "customize",
+        "signature"
+      ],
+      "aliases": [
+        "file-edit"
+      ]
+    },
+    "file-pen-line": {
+      "component": "FilePenLine",
+      "tags": [
+        "document",
+        "edit",
+        "modify",
+        "update",
+        "revise",
+        "amend",
+        "create",
+        "change",
+        "write",
+        "writer",
+        "writing",
+        "pencil",
+        "compose",
+        "draft",
+        "author",
+        "annotate",
+        "comment",
+        "note",
+        "draw",
+        "sketch",
+        "doodle",
+        "rename",
+        "customize",
+        "signature"
+      ],
+      "aliases": [
+        "file-signature"
+      ]
+    },
+    "file-play": {
+      "component": "FilePlay",
+      "tags": [
+        "document",
+        "start",
+        "run",
+        "running",
+        "execute",
+        "launch",
+        "resume",
+        "preview",
+        "begin",
+        "continue",
+        "proceed",
+        "activate",
+        "trigger",
+        "initiate",
+        "movie",
+        "video",
+        "film"
+      ],
+      "aliases": [
+        "file-video"
+      ]
+    },
+    "file-plus": {
+      "component": "FilePlus",
+      "tags": [
+        "document",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added"
+      ]
+    },
+    "file-plus-corner": {
+      "component": "FilePlusCorner",
+      "tags": [
+        "document",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added"
+      ],
+      "aliases": [
+        "file-plus-2"
+      ]
+    },
+    "file-question-mark": {
+      "component": "FileQuestionMark",
+      "tags": [
+        "document",
+        "help",
+        "assistance",
+        "support",
+        "guide",
+        "tutorial",
+        "manual",
+        "faq",
+        "hint",
+        "query",
+        "unknown",
+        "unidentified",
+        "unspecified",
+        "uncertain",
+        "unsure",
+        "doubt",
+        "undetermined",
+        "missing",
+        "to be determined",
+        "mystery",
+        "question",
+        "question mark",
+        "?",
+        "quiz",
+        "inquiry",
+        "enquiry",
+        "ask",
+        "punctuation",
+        "symbol",
+        "readme",
+        "404",
+        "not found",
+        "page not found"
+      ],
+      "aliases": [
+        "file-question"
+      ]
+    },
+    "file-scan": {
+      "component": "FileScan",
+      "tags": [
+        "document",
+        "qr-code",
+        "barcode",
+        "checkout",
+        "augmented reality",
+        "ar",
+        "target",
+        "surveillance",
+        "camera",
+        "lens",
+        "focus",
+        "frame",
+        "select",
+        "box",
+        "boundary",
+        "bounds",
+        "area",
+        "square",
+        "dashed",
+        "scan",
+        "code"
+      ]
+    },
+    "file-search": {
+      "component": "FileSearch",
+      "tags": [
+        "document",
+        "search",
+        "magnifier",
+        "scan",
+        "scanning",
+        "browsing",
+        "finding",
+        "find",
+        "lookup",
+        "query",
+        "locate",
+        "explore",
+        "discover",
+        "browse",
+        "inspect",
+        "examine",
+        "investigate",
+        "magnifying glass",
+        "lens",
+        "zoom",
+        "inspection",
+        "visual search",
+        "loupe",
+        "lost",
+        "browser"
+      ]
+    },
+    "file-search-corner": {
+      "component": "FileSearchCorner",
+      "tags": [
+        "document",
+        "search",
+        "magnifier",
+        "scan",
+        "scanning",
+        "browsing",
+        "finding",
+        "find",
+        "lookup",
+        "query",
+        "locate",
+        "explore",
+        "discover",
+        "browse",
+        "inspect",
+        "examine",
+        "investigate",
+        "magnifying glass",
+        "lens",
+        "zoom",
+        "inspection",
+        "visual search",
+        "loupe",
+        "lost",
+        "browser"
+      ],
+      "aliases": [
+        "file-search-2"
+      ]
+    },
+    "file-signal": {
+      "component": "FileSignal",
+      "tags": [
+        "document",
+        "audio",
+        "music",
+        "volume"
+      ],
+      "aliases": [
+        "file-volume-2"
+      ]
+    },
+    "file-sliders": {
+      "component": "FileSliders",
+      "tags": [
+        "document",
+        "settings",
+        "filters",
+        "controls",
+        "cogged",
+        "gear",
+        "mechanical",
+        "machinery",
+        "configuration",
+        "preferences",
+        "system",
+        "admin",
+        "edit",
+        "executable"
+      ]
+    },
+    "file-spreadsheet": {
+      "component": "FileSpreadsheet",
+      "tags": [
+        "document",
+        "spreadsheet",
+        "sheet",
+        "table",
+        "csv",
+        "xls",
+        "xlsx",
+        "excel"
+      ]
+    },
+    "file-stack": {
+      "component": "FileStack",
+      "tags": [
+        "document",
+        "multiple",
+        "copy",
+        "documents",
+        "versions",
+        "revisions",
+        "version control",
+        "history"
+      ]
+    },
+    "file-symlink": {
+      "component": "FileSymlink",
+      "tags": [
+        "document",
+        "symlink",
+        "symbolic",
+        "link"
+      ]
+    },
+    "file-terminal": {
+      "component": "FileTerminal",
+      "tags": [
+        "document",
+        "terminal",
+        "bash",
+        "script",
+        "executable"
+      ]
+    },
+    "file-text": {
+      "component": "FileText",
+      "tags": [
+        "document",
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "data",
+        "txt",
+        "pdf",
+        "doc",
+        "docx",
+        "word",
+        "docs"
+      ]
+    },
+    "file-text-sparkles": {
+      "component": "FileTextSparkles",
+      "tags": [
+        "document",
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "data",
+        "txt",
+        "pdf",
+        "doc",
+        "docx",
+        "word",
+        "docs",
+        "sparkle",
+        "magic",
+        "ai",
+        "stars",
+        "glitter",
+        "shimmer",
+        "twinkle",
+        "shine",
+        "shiny",
+        "enchantment",
+        "polish",
+        "sanitize",
+        "artificial intelligence",
+        "smart",
+        "assistant",
+        "automation",
+        "generate",
+        "enhancement",
+        "summarize",
+        "enhance"
+      ]
+    },
+    "file-type": {
+      "component": "FileType",
+      "tags": [
+        "document",
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "type"
+      ]
+    },
+    "file-type-corner": {
+      "component": "FileTypeCorner",
+      "tags": [
+        "document",
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "type"
+      ],
+      "aliases": [
+        "file-type-2"
+      ]
+    },
+    "file-up": {
+      "component": "FileUp",
+      "tags": [
+        "document",
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "upload",
+        "import",
+        "export"
+      ]
+    },
+    "file-user": {
+      "component": "FileUser",
+      "tags": [
+        "document",
+        "user",
+        "people",
+        "identity",
+        "individual",
+        "personal",
+        "person",
+        "account",
+        "contact",
+        "profile",
+        "member",
+        "client",
+        "participant",
+        "guest",
+        "customer",
+        "username",
+        "personal information",
+        "listing",
+        "networking",
+        "cover letter",
+        "resume",
+        "cv",
+        "curriculum vitae",
+        "application form"
+      ]
+    },
+    "file-video-camera": {
+      "component": "FileVideoCamera",
+      "tags": [
+        "document",
+        "camera",
+        "movie",
+        "film",
+        "recording",
+        "motion picture",
+        "camcorder",
+        "reel",
+        "video"
+      ],
+      "aliases": [
+        "file-video-2"
+      ]
+    },
+    "file-volume": {
+      "component": "FileVolume",
+      "tags": [
+        "document",
+        "music",
+        "sound",
+        "mute",
+        "speaker",
+        "audio",
+        "volume"
+      ]
+    },
+    "file-x": {
+      "component": "FileX",
+      "tags": [
+        "document",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error",
+        "lost",
+        "404",
+        "not found",
+        "page not found"
+      ]
+    },
+    "file-x-corner": {
+      "component": "FileXCorner",
+      "tags": [
+        "document",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error",
+        "lost",
+        "404",
+        "not found",
+        "page not found"
+      ],
+      "aliases": [
+        "file-x-2"
+      ]
+    },
+    "files": {
+      "component": "Files",
+      "tags": [
+        "multiple",
+        "copy",
+        "documents"
+      ]
+    },
+    "film": {
+      "component": "Film",
+      "tags": [
+        "movie",
+        "video",
+        "reel",
+        "camera",
+        "cinema",
+        "entertainment"
+      ]
+    },
+    "fingerprint-pattern": {
+      "component": "FingerprintPattern",
+      "tags": [
+        "2fa",
+        "authentication",
+        "biometric",
+        "identity",
+        "security"
+      ],
+      "aliases": [
+        "fingerprint"
+      ]
+    },
+    "fire-extinguisher": {
+      "component": "FireExtinguisher",
+      "tags": [
+        "flames",
+        "smoke",
+        "foam",
+        "water",
+        "spray",
+        "hose",
+        "firefighter",
+        "fireman",
+        "department",
+        "brigade",
+        "station",
+        "emergency",
+        "suppress",
+        "compressed",
+        "tank",
+        "cylinder",
+        "safety",
+        "equipment",
+        "amenities"
+      ]
+    },
+    "fish": {
+      "component": "Fish",
+      "tags": [
+        "dish",
+        "restaurant",
+        "course",
+        "meal",
+        "seafood",
+        "pet",
+        "sea",
+        "marine"
+      ]
+    },
+    "fish-off": {
+      "component": "FishOff",
+      "tags": [
+        "dish",
+        "restaurant",
+        "course",
+        "meal",
+        "seafood",
+        "pet",
+        "sea",
+        "marine",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "food",
+        "animal",
+        "allergy",
+        "intolerance",
+        "diet"
+      ]
+    },
+    "fish-symbol": {
+      "component": "FishSymbol",
+      "tags": [
+        "dish",
+        "restaurant",
+        "course",
+        "meal",
+        "seafood",
+        "pet",
+        "sea",
+        "marine"
+      ]
+    },
+    "fishing-hook": {
+      "component": "FishingHook",
+      "tags": [
+        "sea",
+        "boating",
+        "angler",
+        "bait",
+        "reel",
+        "tackle",
+        "marine",
+        "outdoors",
+        "fish",
+        "fishing",
+        "hook",
+        "sports",
+        "travel"
+      ]
+    },
+    "fishing-rod": {
+      "component": "FishingRod",
+      "tags": [
+        "fishing",
+        "rod",
+        "hobby",
+        "equipment",
+        "reel"
+      ]
+    },
+    "flag": {
+      "component": "Flag",
+      "tags": [
+        "report",
+        "marker",
+        "notification",
+        "warning",
+        "milestone",
+        "goal",
+        "notice",
+        "signal",
+        "attention",
+        "banner"
+      ]
+    },
+    "flag-off": {
+      "component": "FlagOff",
+      "tags": [
+        "report",
+        "marker",
+        "notification",
+        "warning",
+        "milestone",
+        "goal",
+        "notice",
+        "signal",
+        "attention",
+        "banner",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "unflag",
+        "unmark"
+      ]
+    },
+    "flag-triangle-left": {
+      "component": "FlagTriangleLeft",
+      "tags": [
+        "direction",
+        "movement",
+        "horizontal",
+        "leftward",
+        "leftwards",
+        "west",
+        "report",
+        "timeline",
+        "marker",
+        "pin"
+      ]
+    },
+    "flag-triangle-right": {
+      "component": "FlagTriangleRight",
+      "tags": [
+        "direction",
+        "movement",
+        "horizontal",
+        "rightward",
+        "rightwards",
+        "east",
+        "report",
+        "timeline",
+        "marker",
+        "pin"
+      ]
+    },
+    "flame": {
+      "component": "Flame",
+      "tags": [
+        "heat",
+        "burn",
+        "light",
+        "glow",
+        "ignite",
+        "passion",
+        "ember",
+        "fire",
+        "lit",
+        "burning",
+        "spark",
+        "embers",
+        "smoke",
+        "firefighter",
+        "fireman",
+        "department",
+        "brigade",
+        "station",
+        "emergency"
+      ]
+    },
+    "flame-kindling": {
+      "component": "FlameKindling",
+      "tags": [
+        "campfire",
+        "camping",
+        "wilderness",
+        "outdoors",
+        "lit",
+        "warmth",
+        "wood",
+        "twigs",
+        "sticks"
+      ]
+    },
+    "flashlight": {
+      "component": "Flashlight",
+      "tags": [
+        "torch",
+        "light",
+        "beam",
+        "emergency",
+        "safety",
+        "tool",
+        "bright"
+      ]
+    },
+    "flashlight-off": {
+      "component": "FlashlightOff",
+      "tags": [
+        "torch",
+        "light",
+        "beam",
+        "emergency",
+        "safety",
+        "tool",
+        "bright",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "flask-conical": {
+      "component": "FlaskConical",
+      "tags": [
+        "beaker",
+        "erlenmeyer",
+        "lab",
+        "chemistry",
+        "experiment",
+        "test"
+      ]
+    },
+    "flask-conical-off": {
+      "component": "FlaskConicalOff",
+      "tags": [
+        "beaker",
+        "erlenmeyer",
+        "lab",
+        "chemistry",
+        "experiment",
+        "test",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "non toxic"
+      ]
+    },
+    "flask-round": {
+      "component": "FlaskRound",
+      "tags": [
+        "beaker",
+        "lab",
+        "chemistry",
+        "experiment",
+        "test"
+      ]
+    },
+    "flower": {
+      "component": "Flower",
+      "tags": [
+        "sustainability",
+        "nature",
+        "plant",
+        "spring"
+      ]
+    },
+    "flower-2": {
+      "component": "Flower2",
+      "tags": [
+        "sustainability",
+        "nature",
+        "plant",
+        "spring"
+      ]
+    },
+    "focus": {
+      "component": "Focus",
+      "tags": [
+        "camera",
+        "lens",
+        "photo",
+        "dashed"
+      ]
+    },
+    "folder": {
+      "component": "Folder",
+      "tags": [
+        "directory"
+      ]
+    },
+    "folder-archive": {
+      "component": "FolderArchive",
+      "tags": [
+        "directory",
+        "archive",
+        "zip",
+        "package"
+      ]
+    },
+    "folder-bookmark": {
+      "component": "FolderBookmark",
+      "tags": [
+        "directory",
+        "folder",
+        "bookmark",
+        "file",
+        "mark",
+        "storage",
+        "archive",
+        "project",
+        "favorite",
+        "favourite",
+        "save",
+        "read later"
+      ]
+    },
+    "folder-check": {
+      "component": "FolderCheck",
+      "tags": [
+        "directory",
+        "checkmark",
+        "done",
+        "completed",
+        "finished",
+        "successful",
+        "confirmed",
+        "verified",
+        "validated",
+        "approved",
+        "accepted",
+        "correct",
+        "valid",
+        "ticked",
+        "task",
+        "todo",
+        "selected",
+        "okay",
+        "ok",
+        "enabled"
+      ]
+    },
+    "folder-clock": {
+      "component": "FolderClock",
+      "tags": [
+        "directory",
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history"
+      ]
+    },
+    "folder-closed": {
+      "component": "FolderClosed",
+      "tags": [
+        "directory",
+        "closed"
+      ]
+    },
+    "folder-code": {
+      "component": "FolderCode",
+      "tags": [
+        "directory",
+        "coding",
+        "programming",
+        "development",
+        "developer",
+        "dev",
+        "develop",
+        "software"
+      ]
+    },
+    "folder-cog": {
+      "component": "FolderCog",
+      "tags": [
+        "directory",
+        "cog",
+        "cogwheel",
+        "gear",
+        "pinion",
+        "sprocket",
+        "settings",
+        "configuration",
+        "preferences",
+        "options",
+        "customization",
+        "controls",
+        "control panel",
+        "edit",
+        "tools",
+        "control"
+      ],
+      "aliases": [
+        "folder-cog-2"
+      ]
+    },
+    "folder-dot": {
+      "component": "FolderDot",
+      "tags": [
+        "directory",
+        "notification",
+        "indicator",
+        "badge",
+        "pill",
+        "bullet",
+        "spot",
+        "marker",
+        "new",
+        "status",
+        "online",
+        "active",
+        "unread",
+        "current",
+        "root",
+        "project",
+        "pinned",
+        "cogged",
+        "gear",
+        "mechanical",
+        "machinery",
+        "configuration",
+        "controls",
+        "preferences",
+        "settings",
+        "system",
+        "admin",
+        "edit"
+      ]
+    },
+    "folder-down": {
+      "component": "FolderDown",
+      "tags": [
+        "directory",
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "download",
+        "import",
+        "export"
+      ]
+    },
+    "folder-git": {
+      "component": "FolderGit",
+      "tags": [
+        "directory",
+        "root",
+        "project",
+        "git",
+        "repo"
+      ]
+    },
+    "folder-git-2": {
+      "component": "FolderGit2",
+      "tags": [
+        "directory",
+        "root",
+        "project",
+        "git",
+        "repo"
+      ]
+    },
+    "folder-heart": {
+      "component": "FolderHeart",
+      "tags": [
+        "directory",
+        "favorite",
+        "favourite",
+        "like",
+        "love",
+        "save",
+        "wishlist",
+        "reaction",
+        "health",
+        "bookmark",
+        "quick link"
+      ]
+    },
+    "folder-input": {
+      "component": "FolderInput",
+      "tags": [
+        "directory",
+        "import",
+        "export"
+      ]
+    },
+    "folder-kanban": {
+      "component": "FolderKanban",
+      "tags": [
+        "directory",
+        "projects",
+        "manage",
+        "overview",
+        "board",
+        "tickets",
+        "issues",
+        "roadmap",
+        "plan",
+        "intentions",
+        "productivity",
+        "work",
+        "agile",
+        "code",
+        "coding",
+        "project",
+        "root"
+      ]
+    },
+    "folder-key": {
+      "component": "FolderKey",
+      "tags": [
+        "directory",
+        "key",
+        "password",
+        "security",
+        "secure",
+        "keychain",
+        "key ring",
+        "access",
+        "credentials",
+        "unlocked",
+        "permission",
+        "authentication",
+        "authorization",
+        "passkey",
+        "secret",
+        "token",
+        "API key",
+        "encryption",
+        "protection",
+        "protected",
+        "privacy",
+        "private",
+        "public",
+        "license",
+        "ownership"
+      ]
+    },
+    "folder-lock": {
+      "component": "FolderLock",
+      "tags": [
+        "directory",
+        "lock",
+        "padlock",
+        "private",
+        "privacy",
+        "protection",
+        "password",
+        "secure",
+        "security",
+        "safety",
+        "protected",
+        "restricted",
+        "encrypted",
+        "authorization",
+        "read-only",
+        "blocked",
+        "locked"
+      ]
+    },
+    "folder-minus": {
+      "component": "FolderMinus",
+      "tags": [
+        "directory",
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-"
+      ]
+    },
+    "folder-network": {
+      "component": "FolderNetwork",
+      "tags": [
+        "directory",
+        "network",
+        "ftp",
+        "sftp",
+        "file transfer",
+        "file transfer protocol",
+        "shared folder",
+        "file sharing",
+        "network drive",
+        "network storage",
+        "remote",
+        "server",
+        "nas",
+        "smb",
+        "nfs"
+      ]
+    },
+    "folder-open": {
+      "component": "FolderOpen",
+      "tags": [
+        "directory"
+      ]
+    },
+    "folder-open-dot": {
+      "component": "FolderOpenDot",
+      "tags": [
+        "directory",
+        "notification",
+        "indicator",
+        "badge",
+        "pill",
+        "bullet",
+        "spot",
+        "marker",
+        "new",
+        "status",
+        "online",
+        "active",
+        "unread",
+        "current",
+        "root",
+        "project",
+        "pinned"
+      ]
+    },
+    "folder-output": {
+      "component": "FolderOutput",
+      "tags": [
+        "directory",
+        "import",
+        "export"
+      ]
+    },
+    "folder-pen": {
+      "component": "FolderPen",
+      "tags": [
+        "directory",
+        "edit",
+        "modify",
+        "update",
+        "revise",
+        "amend",
+        "create",
+        "change",
+        "write",
+        "writer",
+        "writing",
+        "pencil",
+        "compose",
+        "draft",
+        "author",
+        "annotate",
+        "comment",
+        "note",
+        "draw",
+        "sketch",
+        "doodle",
+        "rename",
+        "customize"
+      ],
+      "aliases": [
+        "folder-edit"
+      ]
+    },
+    "folder-plus": {
+      "component": "FolderPlus",
+      "tags": [
+        "directory",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added"
+      ]
+    },
+    "folder-plus-corner": {
+      "component": "FolderPlusCorner",
+      "tags": [
+        "directory",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added"
+      ]
+    },
+    "folder-root": {
+      "component": "FolderRoot",
+      "tags": [
+        "directory",
+        "root",
+        "project",
+        "git",
+        "repo"
+      ]
+    },
+    "folder-search": {
+      "component": "FolderSearch",
+      "tags": [
+        "directory",
+        "search",
+        "magnifier",
+        "scan",
+        "scanning",
+        "browsing",
+        "finding",
+        "find",
+        "lookup",
+        "query",
+        "locate",
+        "explore",
+        "discover",
+        "browse",
+        "inspect",
+        "examine",
+        "investigate",
+        "magnifying glass",
+        "lens",
+        "zoom",
+        "inspection",
+        "visual search",
+        "loupe",
+        "lost",
+        "browser"
+      ]
+    },
+    "folder-search-2": {
+      "component": "FolderSearch2",
+      "tags": [
+        "directory",
+        "search",
+        "magnifier",
+        "scan",
+        "scanning",
+        "browsing",
+        "finding",
+        "find",
+        "lookup",
+        "query",
+        "locate",
+        "explore",
+        "discover",
+        "browse",
+        "inspect",
+        "examine",
+        "investigate",
+        "magnifying glass",
+        "lens",
+        "zoom",
+        "inspection",
+        "visual search",
+        "loupe",
+        "lost",
+        "browser"
+      ]
+    },
+    "folder-symlink": {
+      "component": "FolderSymlink",
+      "tags": [
+        "directory",
+        "symlink",
+        "symbolic",
+        "link"
+      ]
+    },
+    "folder-sync": {
+      "component": "FolderSync",
+      "tags": [
+        "directory",
+        "synchronize",
+        "synchronise",
+        "refresh",
+        "reload",
+        "update",
+        "reconnect",
+        "retry",
+        "renew",
+        "rerun",
+        "repeat",
+        "cycle",
+        "transfer",
+        "backup"
+      ]
+    },
+    "folder-tree": {
+      "component": "FolderTree",
+      "tags": [
+        "directory",
+        "tree",
+        "browser"
+      ]
+    },
+    "folder-up": {
+      "component": "FolderUp",
+      "tags": [
+        "directory",
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "upload",
+        "import",
+        "export"
+      ]
+    },
+    "folder-user": {
+      "component": "FolderUser",
+      "tags": [
+        "directory",
+        "user",
+        "people",
+        "identity",
+        "individual",
+        "personal",
+        "person",
+        "account",
+        "contact",
+        "profile",
+        "member",
+        "client",
+        "participant",
+        "guest",
+        "customer",
+        "username",
+        "document",
+        "home folder",
+        "shared",
+        "access",
+        "owner"
+      ]
+    },
+    "folder-users": {
+      "component": "FolderUsers",
+      "tags": [
+        "directory",
+        "user",
+        "people",
+        "identity",
+        "individual",
+        "personal",
+        "person",
+        "account",
+        "contact",
+        "profile",
+        "member",
+        "client",
+        "participant",
+        "guest",
+        "customer",
+        "username",
+        "shared",
+        "document",
+        "group",
+        "team",
+        "permission",
+        "access",
+        "collaboration",
+        "organization"
+      ]
+    },
+    "folder-x": {
+      "component": "FolderX",
+      "tags": [
+        "directory",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error"
+      ]
+    },
+    "folders": {
+      "component": "Folders",
+      "tags": [
+        "multiple",
+        "copy",
+        "directories"
+      ]
+    },
+    "football": {
+      "component": "Football",
+      "tags": [
+        "soccer",
+        "futbol",
+        "kick",
+        "pitch",
+        "goal",
+        "score",
+        "bounce"
+      ]
+    },
+    "football-helmet": {
+      "component": "FootballHelmet",
+      "tags": [
+        "american",
+        "gridiron",
+        "team",
+        "protective equipment",
+        "protection",
+        "padding",
+        "headgear",
+        "safety",
+        "concussion",
+        "nfl"
+      ]
+    },
+    "footprints": {
+      "component": "Footprints",
+      "tags": [
+        "steps",
+        "walking",
+        "foot",
+        "feet",
+        "trail",
+        "shoe"
+      ]
+    },
+    "forklift": {
+      "component": "Forklift",
+      "tags": [
+        "machinery",
+        "industrial",
+        "warehouse",
+        "lifting",
+        "storage",
+        "equipment",
+        "heavy-duty",
+        "moving",
+        "vehicle",
+        "transport",
+        "logistics"
+      ]
+    },
+    "form": {
+      "component": "Form",
+      "tags": [
+        "document",
+        "page",
+        "file",
+        "layout",
+        "paper",
+        "stub",
+        "formality",
+        "structure",
+        "template",
+        "inputs",
+        "design",
+        "components"
+      ]
+    },
+    "forward": {
+      "component": "Forward",
+      "tags": [
+        "send",
+        "share",
+        "email",
+        "redirect"
+      ]
+    },
+    "frame": {
+      "component": "Frame",
+      "tags": [
+        "logo",
+        "design",
+        "tool"
+      ]
+    },
+    "fuel": {
+      "component": "Fuel",
+      "tags": [
+        "filling-station",
+        "gas",
+        "petrol",
+        "tank"
+      ]
+    },
+    "fullscreen": {
+      "component": "Fullscreen",
+      "tags": [
+        "expand",
+        "unfold",
+        "zoom",
+        "preview",
+        "focus",
+        "camera",
+        "lens",
+        "image"
+      ]
+    },
+    "funnel": {
+      "component": "Funnel",
+      "tags": [
+        "filter",
+        "hopper"
+      ],
+      "aliases": [
+        "filter"
+      ]
+    },
+    "funnel-plus": {
+      "component": "FunnelPlus",
+      "tags": [
+        "filter",
+        "hopper",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added"
+      ]
+    },
+    "funnel-x": {
+      "component": "FunnelX",
+      "tags": [
+        "filter",
+        "hopper",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error"
+      ],
+      "aliases": [
+        "filter-x"
       ]
     }
   }
