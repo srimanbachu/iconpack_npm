@@ -3,11 +3,12 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, parseSignatureSvg } from './source.mjs';
 import { componentName } from './names.mjs';
+import { darkOf } from './colors.mjs';
 
 export const ICONS_DIR = join(ROOT, 'icons');
 
 /**
- * @returns {{ icons: { name: string, component: string, tags: string[], palette: string[], fill: any[], stroke: any[] }[],
+ * @returns {{ icons: { name: string, component: string, tags: string[], palette: string[], dark: string[], fill: any[], stroke: any[] }[],
  *            aliases: { alias: string, component: string, target: string }[], meta: any }}
  */
 export function loadIconSet() {
@@ -41,7 +42,8 @@ const mostCommon = (colors) => {
 };
 
 /**
- * Coloured elements -> compact package data: a palette `[stroke, fill?, ...]`
+ * Coloured elements -> compact package data: a palette `[stroke, fill?, ...]`,
+ * its dark-mode twin `dark`,
  * and elements that name a palette index only when it differs from the
  * default (strokes 0, fills 1).
  * @param {import('./source.mjs').ColoredIcon} icon
@@ -64,5 +66,7 @@ export function toIconData(icon) {
     });
   const stroke = encode(icon.stroke, 0);
   const fill = encode(icon.fill, 1);
-  return { palette, fill, stroke };
+  // The same palette, index for index, for dark backgrounds.
+  const dark = palette.map(darkOf);
+  return { palette, dark, fill, stroke };
 }
