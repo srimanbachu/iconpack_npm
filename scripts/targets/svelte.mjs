@@ -5,7 +5,7 @@ import { pinCore } from './react.mjs';
 
 export const dir = 'packages/svelte';
 
-export function generate({ icons, aliases, brand, pkgDir, write, readJson, writeJson }) {
+export function generate({ icons, aliases, brand, pkgDir, write, readJson, writeJson, previousNames }) {
   const gen = join(pkgDir, 'src/generated');
   const core = brand.packages.core;
 
@@ -25,8 +25,8 @@ export function generate({ icons, aliases, brand, pkgDir, write, readJson, write
   );
   const dts = ["import type { IconComponent } from '../index.js';", ''];
   for (const i of icons) dts.push(`export declare const ${i.component}: typeof IconComponent;`, `export declare const ${i.component}Icon: typeof IconComponent;`);
-  js.push('', '// Legacy Lucide names, kept for drop-in migration.');
-  dts.push('', '// Legacy Lucide names, kept for drop-in migration.');
+  js.push('', '// Older names, kept as aliases so existing imports keep working.');
+  dts.push('', '// Older names, kept as aliases so existing imports keep working.');
   for (const a of aliases) {
     js.push(`export { default as ${a.component} } from './icons/${a.target}.svelte';`);
     dts.push(`export declare const ${a.component}: typeof IconComponent;`);
@@ -34,5 +34,5 @@ export function generate({ icons, aliases, brand, pkgDir, write, readJson, write
   write(join(gen, 'icons.js'), js.join('\n') + '\n');
   write(join(gen, 'icons.d.ts'), dts.join('\n') + '\n');
 
-  pinCore({ pkgDir, brand, readJson, writeJson });
+  pinCore({ pkgDir, brand, readJson, writeJson, previousNames });
 }

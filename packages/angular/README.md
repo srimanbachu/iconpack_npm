@@ -1,4 +1,4 @@
-# my-icons-angular
+# floo-icons-angular
 
 2,181 line icons in colours that suit what they show: a
 1.25 stroke on a 24px grid, a light brown cup, a green leaf, a red alarm.
@@ -9,17 +9,17 @@ ones. By default icons use CSS `light-dark()`, so they follow the page's
 `currentColor`) to draw any icon in one colour.
 
 ```sh
-npm install my-icons-angular
+npm install floo-icons-angular
 ```
 
 ```ts
 import { Component } from '@angular/core';
-import { IconComponent, ChefHat } from 'my-icons-angular';
+import { IconComponent, ChefHat } from 'floo-icons-angular';
 
 @Component({
   selector: 'app-menu',
   imports: [IconComponent],
-  template: `<mi-icon [icon]="ChefHat" [size]="20" color="#82CBDF" />`,
+  template: `<floo-icon [icon]="ChefHat" [size]="20" color="#82CBDF" />`,
 })
 export class MenuComponent {
   protected readonly ChefHat = ChefHat;
@@ -27,7 +27,7 @@ export class MenuComponent {
 ```
 
 A standalone component for Angular 17+. Icons are plain data objects, so the
-ones you don't import are tree-shaken. `MiIcon` is an alias of
+ones you don't import are tree-shaken. `FlooIcon` is an alias of
 `IconComponent`.
 
 ## Inputs
@@ -41,7 +41,8 @@ ones you don't import are tree-shaken. `MiIcon` is an alias of
 | `absoluteStrokeWidth` | `boolean` | `false` | Same stroke width in px at any size |
 | `label` | `string` | - | Accessible name; without it the icon is `aria-hidden` |
 
-## License
+## Credits
 
-ISC. Icon geometry is derived from [Lucide](https://lucide.dev) (ISC), redrawn
-with a 1.25 stroke and character colours. See `LICENSE`.
+Made by **Sriman**. Source code: [`srimanbachu/iconpack_npm`](https://github.com/srimanbachu/iconpack_npm) on GitHub.
+
+ISC licensed. See `LICENSE`.

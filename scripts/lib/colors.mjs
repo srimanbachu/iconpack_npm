@@ -10,7 +10,7 @@
 //                   brown stem; tree: green crown, brown trunk ...)
 //   3. WORDS      - the icon's subject (first word of its name, or the word
 //                   after a generic shape: circle-check -> check)
-//   4. CATEGORY   - Lucide category, by priority
+//   4. CATEGORY   - icon category, by priority
 //   5. stone      - neutral grey
 // Variants of a base icon are one colour: a status mark colours the whole
 // icon (user-round-minus red, bookmark-check green), any other mark keeps the
@@ -305,7 +305,7 @@ for (const [tone, words] of Object.entries(WORDS)) for (const w of words) if (!W
 /** Generic containers: the colour comes from what is inside (circle-check -> check). */
 const SHAPES = new Set(['circle', 'square', 'badge', 'octagon', 'triangle', 'hexagon', 'diamond', 'squircle', 'pentagon', 'shield']);
 
-/** Lucide categories, most characterful first. */
+/** Icon categories, most characterful first. */
 const CATEGORY_TONES = [
   ['food-beverage', 'orange'],
   ['nature', 'green'],

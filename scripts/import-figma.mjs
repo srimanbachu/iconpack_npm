@@ -10,7 +10,7 @@
 // * Square exports are scaled to 24. Cropped exports (e.g. a 33x34 group)
 //   are scaled by 24/--frame (default 40, the size the references use) and
 //   centred.
-// The result is written to /overrides/<name>.svg and wins over Lucide.
+// The result is written to /overrides/<name>.svg and wins over the generated version.
 
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';

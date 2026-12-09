@@ -50,7 +50,7 @@ const Snowflake = await load('generated/icons/snowflake.svelte');
 const chef = html(ChefHat, { size: 32, color: '#a4a4a4', class: 'extra' });
 assert.match(chef, /width="32"/);
 assert.match(chef, /stroke="#a4a4a4"/);
-assert.match(chef, /class="mi mi-chef-hat extra"/);
+assert.match(chef, /class="floo floo-chef-hat extra"/);
 assert.doesNotMatch(chef, /<g/, 'no fill layer');
 assert.match(chef, /aria-hidden="true"/);
 assert.equal((chef.match(/<path /g) ?? []).length, 4, 'chef-hat: 4 stroke paths');

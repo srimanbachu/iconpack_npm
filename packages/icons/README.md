@@ -1,4 +1,4 @@
-# my-icons
+# floo-icons
 
 2,181 line icons in colours that suit what they show: a
 1.25 stroke on a 24px grid, a light brown cup, a green leaf, a red alarm.
@@ -10,14 +10,14 @@ ones. By default icons use CSS `light-dark()`, so they follow the page's
 
 Framework-agnostic core: typed icon data, an SVG string renderer, a vanilla
 DOM helper and the raw `.svg` files. Framework packages:
-`my-icons-react`, `my-icons-vue`, `my-icons-svelte`, `my-icons-angular`.
+`floo-icons-react`, `floo-icons-vue`, `floo-icons-svelte`, `floo-icons-angular`.
 
 ```sh
-npm install my-icons
+npm install floo-icons
 ```
 
 ```js
-import { ChefHat, toSvg, createElement, replaceIcons, icons } from 'my-icons';
+import { ChefHat, toSvg, createElement, replaceIcons, icons } from 'floo-icons';
 
 toSvg(ChefHat, { size: 20, color: '#82CBDF' });      // '<svg …>…</svg>'
 document.body.append(createElement(ChefHat));         // live <svg> element
@@ -26,8 +26,8 @@ document.body.append(createElement(ChefHat));         // live <svg> element
 replaceIcons(icons);
 ```
 
-Raw files: `my-icons/svg/chef-hat.svg`. Metadata (names, tags, aliases):
-`my-icons/meta.json`. Single icons: `import ChefHat from 'my-icons/icons/chef-hat'`.
+Raw files: `floo-icons/svg/chef-hat.svg`. Metadata (names, tags, aliases):
+`floo-icons/meta.json`. Single icons: `import ChefHat from 'floo-icons/icons/chef-hat'`.
 
 ## Options
 
@@ -39,7 +39,8 @@ Raw files: `my-icons/svg/chef-hat.svg`. Metadata (names, tags, aliases):
 | `strokeWidth` | `number \| string` | `1.25` | Stroke width on the 24px grid |
 | `absoluteStrokeWidth` | `boolean` | `false` | Same stroke width in px at any size |
 
-## License
+## Credits
 
-ISC. Icon geometry is derived from [Lucide](https://lucide.dev) (ISC), redrawn
-with a 1.25 stroke and character colours. See `LICENSE`.
+Made by **Sriman**. Source code: [`srimanbachu/iconpack_npm`](https://github.com/srimanbachu/iconpack_npm) on GitHub.
+
+ISC licensed. See `LICENSE`.

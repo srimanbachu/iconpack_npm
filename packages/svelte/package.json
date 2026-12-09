@@ -1,7 +1,7 @@
 {
-  "name": "my-icons-svelte",
-  "version": "0.1.0",
-  "description": "Signature duotone line icons as Svelte components (Svelte 4 and 5).",
+  "name": "floo-icons-svelte",
+  "version": "0.1.1",
+  "description": "Floo Icons as Svelte components (Svelte 4 and 5): 2,181 colourful line icons that follow your light/dark theme.",
   "license": "ISC",
   "type": "module",
   "sideEffects": false,
@@ -29,20 +29,33 @@
     "svelte",
     "sveltekit",
     "svg",
-    "duotone",
-    "line-icons"
+    "line-icons",
+    "floo",
+    "floo-icons",
+    "colorful-icons",
+    "dark-mode"
   ],
   "scripts": {
     "build": "node ../../scripts/fs-tools.mjs copy src dist",
     "test": "node test/ssr.mjs"
   },
   "dependencies": {
-    "my-icons": "0.1.0"
+    "floo-icons": "0.1.1"
   },
   "peerDependencies": {
     "svelte": "^4.0.0 || ^5.0.0"
   },
   "devDependencies": {
     "svelte": "5.60.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/srimanbachu/iconpack_npm",
+    "directory": "packages/svelte"
+  },
+  "homepage": "https://github.com/srimanbachu/iconpack_npm#readme",
+  "bugs": {
+    "url": "https://github.com/srimanbachu/iconpack_npm/issues"
+  },
+  "author": "Sriman"
 }

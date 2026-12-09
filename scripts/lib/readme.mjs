@@ -10,10 +10,13 @@ const props = (b, extra = '') => `| Prop | Type | Default | |
 | \`absoluteStrokeWidth\` | \`boolean\` | \`false\` | Same stroke width in px at any size |
 ${extra}`;
 
-const footer = (b) => `## License
+const repoName = (url) => url.replace(/^https?:\/\/github\.com\//, '');
 
-ISC. Icon geometry is derived from [Lucide](https://lucide.dev) (ISC), redrawn
-with a ${b.defaults.strokeWidth} stroke and character colours. See \`LICENSE\`.
+const footer = (b) => `## Credits
+
+Made by **${b.author}**. Source code: [\`${repoName(b.repository)}\`](${b.repository}) on GitHub.
+
+ISC licensed. See \`LICENSE\`.
 `;
 
 const intro = (b, count, what) => `# ${what}

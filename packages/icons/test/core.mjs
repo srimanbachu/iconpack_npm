@@ -1,7 +1,7 @@
 // Core package checks: data integrity across the whole set + renderers.
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { ChefHat, Snowflake, Apple, AlarmClockCheck, UserRoundMinus, Brain, Leaf, Coffee, toSvg, resolveIcon, icons, DEFAULT_STROKE_WIDTH } from 'my-icons';
+import { ChefHat, Snowflake, Apple, AlarmClockCheck, UserRoundMinus, Brain, Leaf, Coffee, toSvg, resolveIcon, icons, DEFAULT_STROKE_WIDTH } from 'floo-icons';
 
 const meta = JSON.parse(readFileSync(new URL('../meta.json', import.meta.url), 'utf8'));
 const unique = new Set(Object.values(icons));
@@ -78,7 +78,7 @@ assert.match(mono, /stroke="currentColor"/);
 // Rendering options.
 const svg = toSvg(ChefHat, { size: 40, color: '#a4a4a4', className: 'x', attributes: { 'aria-label': 'Chef' } });
 assert.match(svg, /width="40"/);
-assert.match(svg, /class="mi mi-chef-hat x"/);
+assert.match(svg, /class="floo floo-chef-hat x"/);
 assert.doesNotMatch(svg, /aria-hidden/);
 assert.match(svg, /stroke="#a4a4a4"/);
 assert.equal(resolveIcon(ChefHat).fillGroup, null, 'no fill layer');

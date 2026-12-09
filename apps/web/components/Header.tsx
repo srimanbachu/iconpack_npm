@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { brand, Icon, icons } from '@/lib/generated/packages';
+import { brand } from '@/lib/generated/packages';
+import { Logo } from './Logo';
 import { ThemeToggle } from './ThemeToggle';
 import styles from './Header.module.css';
 
@@ -12,10 +13,9 @@ export function Header({ current }: { current: (typeof LINKS)[number]['id'] }) {
   return (
     <header className={styles.header}>
       <div className={`page ${styles.inner}`}>
-        <Link href="/" className={styles.brand}>
-          {/* The brand mark keeps its character colours. */}
-          <Icon icon={icons.ChefHat} size={24} />
-          <span>{brand.displayName}</span>
+        <Link href="/" className={styles.brand} aria-label={`${brand.displayName} home`}>
+          <Logo height={24} />
+          <span className={styles.brandSuffix}>icons</span>
         </Link>
         <nav aria-label="Main" className={styles.nav}>
           {LINKS.map((l) => (

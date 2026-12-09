@@ -1,7 +1,7 @@
 {
-  "name": "my-icons-angular",
-  "version": "0.1.0",
-  "description": "Signature duotone line icons for Angular - a standalone <mi-icon> component.",
+  "name": "floo-icons-angular",
+  "version": "0.1.1",
+  "description": "Floo Icons for Angular - a standalone <floo-icon> component for 2,181 colourful line icons that follow your light/dark theme.",
   "license": "ISC",
   "private": false,
   "scripts": {
@@ -9,8 +9,8 @@
     "test": "node test/ssr.mjs"
   },
   "dependencies": {
-    "my-icons": "0.1.0",
-    "tslib": "^2.3.0"
+    "tslib": "^2.3.0",
+    "floo-icons": "0.1.1"
   },
   "peerDependencies": {
     "@angular/core": ">=17.0.0"
@@ -30,8 +30,21 @@
     "icons",
     "angular",
     "svg",
-    "duotone",
-    "line-icons"
+    "line-icons",
+    "floo",
+    "floo-icons",
+    "colorful-icons",
+    "dark-mode"
   ],
-  "sideEffects": false
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/srimanbachu/iconpack_npm",
+    "directory": "packages/angular"
+  },
+  "homepage": "https://github.com/srimanbachu/iconpack_npm#readme",
+  "bugs": {
+    "url": "https://github.com/srimanbachu/iconpack_npm/issues"
+  },
+  "author": "Sriman"
 }

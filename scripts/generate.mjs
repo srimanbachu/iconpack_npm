@@ -48,6 +48,7 @@ for (const target of ALL) {
   pkg.name = brand.packages[target];
   pkg.version = brand.version;
   if (brand.repository) pkg.repository = { type: 'git', url: brand.repository, directory: mod.dir };
+  if (brand.author) pkg.author = brand.author;
   writeJson(pkgFile, pkg);
   if (existsSync(join(ROOT, 'LICENSE'))) cpSync(join(ROOT, 'LICENSE'), join(pkgDir, 'LICENSE'));
   writeFileSync(join(pkgDir, 'README.md'), readmeFor(target, brand, set.icons.length));
@@ -56,7 +57,7 @@ for (const target of ALL) {
   const t0 = Date.now();
   const before = files;
   rmSync(join(pkgDir, mod.generatedDir ?? 'src/generated'), { recursive: true, force: true, maxRetries: 10, retryDelay: 50 });
-  await mod.generate({ ...set, brand, pkgDir, write, readJson, writeJson });
+  await mod.generate({ ...set, brand, pkgDir, write, readJson, writeJson, previousNames });
   console.log(`✓ ${target.padEnd(8)} ${String(files - before).padStart(5)} files  ${Date.now() - t0}ms  → ${mod.dir}`);
 }
 
@@ -88,6 +89,8 @@ if (existsSync(webPkgFile)) {
           repository: brand.repository,
           angularSelector: brand.angularSelector,
           angularClass: brand.angularClass,
+          classPrefix: brand.classPrefix,
+          author: brand.author,
           defaults: brand.defaults,
           packages: brand.packages,
         },

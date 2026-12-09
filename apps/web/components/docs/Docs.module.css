@@ -1,0 +1,552 @@
+/* Guide: docs layout. Guide nav | page | on this page. No borders anywhere:
+   groups are separated by space, active items by a tinted pill. */
+
+.layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr) 208px;
+  gap: var(--s-7);
+  align-items: start;
+}
+
+/* ---------- Guide nav ---------- */
+
+.sidebar {
+  position: sticky;
+  top: calc(var(--header-h) + var(--s-2));
+  display: grid;
+  gap: var(--s-5);
+  max-height: calc(100dvh - var(--header-h) - var(--s-4));
+  overflow-y: auto;
+  padding-block: var(--s-5) var(--s-6);
+  scrollbar-width: thin;
+}
+
+.group {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.groupTitle {
+  padding-inline: var(--s-3);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.groupList {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 var(--s-3);
+  border-radius: var(--radius-pill);
+  color: var(--text-muted);
+  font-size: var(--fs-md);
+  text-decoration: none;
+  transition:
+    background-color var(--t-fast) var(--ease),
+    color var(--t-fast) var(--ease);
+}
+
+.navLink:hover {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.navLink:focus-visible {
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+.navLink[aria-current='page'] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 500;
+}
+
+/* Framework picker: a pill with a chevron. */
+.framework {
+  position: relative;
+  display: block;
+}
+
+.framework select {
+  width: 100%;
+  height: 40px;
+  padding: 0 var(--s-6) 0 var(--s-4);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  color: var(--text);
+  font: inherit;
+  font-weight: 500;
+  appearance: none;
+  cursor: pointer;
+  transition: box-shadow var(--t-fast) var(--ease), background-color var(--t-fast) var(--ease);
+}
+
+.framework select:hover {
+  box-shadow: var(--shadow-lift);
+}
+
+.framework select:focus-visible {
+  background: color-mix(in srgb, var(--accent) 7%, var(--card));
+  box-shadow: var(--shadow-lift);
+}
+
+.framework::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: var(--s-4);
+  width: 14px;
+  height: 14px;
+  background: var(--text-muted);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 15 5 5 5-5M7 9l5-5 5 5'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* ---------- The page ---------- */
+
+.article {
+  width: 100%;
+  max-width: 760px;
+  justify-self: center;
+  padding-block: var(--s-7) var(--s-8);
+}
+
+.head {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.title {
+  font-size: clamp(2rem, 1.4rem + 2vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.lede {
+  color: var(--text-muted);
+  font-size: var(--fs-lg);
+  line-height: 1.75;
+}
+
+.lede code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+}
+
+.section {
+  margin-top: var(--s-8);
+}
+
+.h2 {
+  margin-bottom: var(--s-4);
+  font-size: 1.75rem;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.anchor {
+  color: inherit;
+  text-decoration: none;
+}
+
+.anchor::after {
+  content: '#';
+  margin-left: var(--s-2);
+  color: var(--accent);
+  opacity: 0;
+  transition: opacity var(--t-fast) var(--ease);
+}
+
+.anchor:hover::after,
+.anchor:focus-visible::after {
+  opacity: 1;
+}
+
+.anchor:focus-visible {
+  background: none;
+}
+
+/* Long-form text: a comfortable measure and rhythm. */
+.prose {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr); /* long code scrolls instead of widening the page */
+  gap: var(--s-4);
+  color: color-mix(in srgb, var(--c-ink) 84%, var(--c-surface));
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+.prose h3 {
+  margin-top: var(--s-4);
+  color: var(--text);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.prose a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.prose :not(pre) > code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  overflow-wrap: anywhere;
+}
+
+.prose ul,
+.prose ol {
+  display: grid;
+  gap: var(--s-2);
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+.prose li::marker {
+  color: var(--text-muted);
+}
+
+/* Live icons on a card. */
+.preview {
+  display: grid;
+  gap: var(--s-3);
+  margin: 0;
+  padding: var(--s-6) var(--s-5);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+}
+
+.previewStage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-5);
+  color: var(--text);
+}
+
+.previewCaption {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  text-align: center;
+}
+
+/* Two previews side by side (e.g. light vs dark). */
+.pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--s-4);
+}
+
+.swatchLight,
+.swatchDark {
+  color-scheme: light;
+  background: #ffffff;
+}
+
+.swatchDark {
+  color-scheme: dark;
+  background: #000000;
+}
+
+.swatchLight figcaption {
+  color: #5c5d61;
+}
+
+.swatchDark figcaption {
+  color: #a3a3a3;
+}
+
+.tip {
+  display: grid;
+  gap: var(--s-1);
+  padding: var(--s-4) var(--s-5);
+  border-radius: var(--radius-lg);
+  background: var(--accent-soft);
+  font-size: var(--fs-md);
+}
+
+.tip strong {
+  color: var(--accent);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+/* Tables: rows told apart by tint, not rules. */
+.tableWrap {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-md);
+  line-height: 1.5;
+}
+
+.table th,
+.table td {
+  padding: var(--s-3) var(--s-4);
+  text-align: left;
+  vertical-align: top;
+}
+
+.table thead th {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+
+.table tbody tr:nth-child(odd) {
+  background: var(--surface-1);
+}
+
+.table tbody th {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.table code {
+  white-space: nowrap;
+}
+
+/* A list of packages as soft cards. */
+.prose .cards,
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--s-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: grid;
+  gap: var(--s-1);
+  height: 100%;
+  padding: var(--s-4) var(--s-5);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  color: var(--text);
+  text-decoration: none;
+  transition:
+    box-shadow var(--t-fast) var(--ease),
+    transform var(--t-fast) var(--ease);
+}
+
+.prose a.card {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.card:hover,
+.card:focus-visible {
+  box-shadow: var(--shadow-lift);
+  transform: translateY(-2px);
+}
+
+.prose .card code {
+  padding: 0;
+  background: none;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+}
+
+.cardText {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+
+/* Previous / next. */
+.pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-4);
+  margin-top: var(--s-8);
+}
+
+.pagerLink {
+  display: grid;
+  gap: 2px;
+  padding: var(--s-4) var(--s-5);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    box-shadow var(--t-fast) var(--ease),
+    transform var(--t-fast) var(--ease);
+}
+
+.pagerLink:hover,
+.pagerLink:focus-visible {
+  box-shadow: var(--shadow-lift);
+  transform: translateY(-2px);
+}
+
+.pagerNext {
+  grid-column: 2;
+  text-align: right;
+}
+
+.pagerHint {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  font-weight: 400;
+}
+
+/* ---------- On this page ---------- */
+
+.aside {
+  position: sticky;
+  top: calc(var(--header-h) + var(--s-2));
+  padding-block: var(--s-7);
+}
+
+.toc {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.toc ul {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tocTitle {
+  padding-inline: var(--s-3);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.tocLink {
+  display: block;
+  padding: 6px var(--s-3);
+  border-radius: var(--radius-pill);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  text-decoration: none;
+  transition:
+    background-color var(--t-fast) var(--ease),
+    color var(--t-fast) var(--ease);
+}
+
+.tocLink:hover {
+  color: var(--text);
+}
+
+.tocLink[aria-current='location'] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* ---------- Narrow screens ---------- */
+
+@media (max-width: 1200px) {
+  .layout {
+    grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  }
+
+  .aside {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  /* The guide nav becomes a compact block of pills above the page. */
+  .sidebar {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    padding-block: var(--s-4) 0;
+    gap: var(--s-3);
+  }
+
+  .group {
+    gap: var(--s-1);
+  }
+
+  .groupList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-1);
+  }
+
+  .navLink {
+    min-height: 32px;
+    background: var(--surface-1);
+    font-size: var(--fs-sm);
+  }
+
+  .article {
+    padding-top: var(--s-6);
+  }
+
+  .pager {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pagerNext {
+    grid-column: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .pagerLink {
+    transition: none;
+  }
+
+  .card:hover,
+  .card:focus-visible,
+  .pagerLink:hover,
+  .pagerLink:focus-visible {
+    transform: none;
+  }
+}

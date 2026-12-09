@@ -1,4 +1,4 @@
-# my-icons-react
+# floo-icons-react
 
 2,181 line icons in colours that suit what they show: a
 1.25 stroke on a 24px grid, a light brown cup, a green leaf, a red alarm.
@@ -9,11 +9,11 @@ ones. By default icons use CSS `light-dark()`, so they follow the page's
 `currentColor`) to draw any icon in one colour.
 
 ```sh
-npm install my-icons-react
+npm install floo-icons-react
 ```
 
 ```tsx
-import { ChefHat } from 'my-icons-react';
+import { ChefHat } from 'floo-icons-react';
 
 export function Menu() {
   return <ChefHat size={20} color="#82CBDF" />;
@@ -23,7 +23,7 @@ export function Menu() {
 Every icon is a `forwardRef` component that accepts any SVG prop and works in
 React Server Components. Each is also exported with an `Icon` suffix
 (`ChefHatIcon`) to avoid clashes with names like `Link` or `Image`.
-Render icon data dynamically with `import { Icon } from 'my-icons-react/icon'`.
+Render icon data dynamically with `import { Icon } from 'floo-icons-react/icon'`.
 
 Icons are hidden from assistive tech unless you give them a name
 (`aria-label`, `aria-labelledby` or `title`).
@@ -38,7 +38,8 @@ Icons are hidden from assistive tech unless you give them a name
 | `strokeWidth` | `number \| string` | `1.25` | Stroke width on the 24px grid |
 | `absoluteStrokeWidth` | `boolean` | `false` | Same stroke width in px at any size |
 
-## License
+## Credits
 
-ISC. Icon geometry is derived from [Lucide](https://lucide.dev) (ISC), redrawn
-with a 1.25 stroke and character colours. See `LICENSE`.
+Made by **Sriman**. Source code: [`srimanbachu/iconpack_npm`](https://github.com/srimanbachu/iconpack_npm) on GitHub.
+
+ISC licensed. See `LICENSE`.

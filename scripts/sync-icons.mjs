@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Regenerate /icons from Lucide + /overrides.
+// Regenerate /icons from the source set + /overrides.
 //
 //   npm run icons:sync            # all icons
 //   npm run icons:sync -- a b     # only icons whose name starts with a or b
@@ -11,7 +11,7 @@
 import { writeFileSync, mkdirSync, readdirSync, rmSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { renderSvg } from './lib/render.mjs';
-import { listIcons, loadSignatureIcon, tagsFor, loadAliases, isOverridden, categoriesFor, CATEGORIES, ROOT, LUCIDE_VERSION } from './lib/source.mjs';
+import { listIcons, loadSignatureIcon, tagsFor, loadAliases, isOverridden, categoriesFor, CATEGORIES, ROOT } from './lib/source.mjs';
 import { mainColor } from './lib/render.mjs';
 import { componentName } from './lib/names.mjs';
 
@@ -64,7 +64,7 @@ const previous = existsSync(metaPath) ? JSON.parse(readFileSync(metaPath, 'utf8'
 writeFileSync(
   metaPath,
   JSON.stringify(
-    { source: { lucide: LUCIDE_VERSION }, count: Object.keys(icons).length, categories: CATEGORIES, icons },
+    { count: Object.keys(icons).length, categories: CATEGORIES, icons },
     null,
     2,
   ) + '\n',

@@ -24,6 +24,16 @@
   font-weight: 600;
   text-decoration: none;
   border-radius: var(--radius-pill);
+  color: var(--text);
+}
+
+/* "icons" beside the wordmark, quieter, sitting on its baseline. */
+.brandSuffix {
+  align-self: flex-end;
+  padding-bottom: 3px;
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  font-weight: 500;
 }
 
 .nav {

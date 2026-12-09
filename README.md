@@ -1,18 +1,18 @@
-# My Icons
+# Floo Icons
 
 2,181 line icons in colours that suit what they depict, for React, Vue, Svelte, Angular and plain SVG, plus a Next.js site to
 browse and copy them.
 
 ## The signature
 
-Every icon is redrawn from [Lucide](https://lucide.dev) with the rules taken
-from the hand-made references in [`references/`](references):
+Every icon follows the rules taken from the hand-made references in
+[`references/`](references):
 
-| | Lucide | Signature |
-| --- | --- | --- |
-| Stroke | 2 on a 24px grid | **1.25** on a 24px grid |
-| Fill | none | none: the coloured stroke carries the icon |
-| Colour | `currentColor` | **character colours**: a cup is light brown, a leaf green, an alarm red |
+| | Signature |
+| --- | --- |
+| Stroke | **1.25** on a 24px grid, round caps and joins |
+| Fill | none: the coloured stroke carries the icon |
+| Colour | **character colours**: a cup is light brown, a leaf green, an alarm red |
 
 Every tone has two shades: a deep one for light backgrounds (>= 4.2:1 on
 white) and a soft, bright one for dark backgrounds (>= 6.8:1 on black, where
@@ -35,7 +35,7 @@ from a soft palette of 15 tones, chosen in this order:
 4. families that should look alike: arrows and text are neutral, layout and shapes
    violet, media controls pink, charts teal;
 5. the subject word: `coffee`, `cup` → light brown; `leaf` → green; `alarm` → red;
-6. the icon it extends, then its Lucide category, then neutral stone.
+6. the icon it extends, then its category, then neutral stone.
 
 Pass `color` to any component for a one-colour icon (`color="currentColor"`
 follows the text colour).
@@ -53,11 +53,11 @@ icons/              the signature set - one standalone .svg per icon + meta.json
 overrides/          hand-tuned icons that replace the generated version
 scripts/            sync, codegen, Figma import, tests, release
 packages/
-  icons/            my-icons          core data, toSvg, createElement, raw .svg files
-  react/            my-icons-react
-  vue/              my-icons-vue
-  svelte/           my-icons-svelte
-  angular/          my-icons-angular  (built with ng-packagr; publish from dist/)
+  icons/            floo-icons          core data, toSvg, createElement, raw .svg files
+  react/            floo-icons-react
+  vue/              floo-icons-vue
+  svelte/           floo-icons-svelte
+  angular/          floo-icons-angular  (built with ng-packagr; publish from dist/)
 apps/web/           Next.js site
 ```
 
@@ -78,30 +78,41 @@ npm run build             # packages + production site build
 #    any, becomes an optional body layer for that one icon)
 # 2. Export the frame as SVG, then:
 npm run import-figma -- ~/Downloads/export.svg icon-name
-npm run icons:sync        # rewrite icons/ from Lucide + overrides
+npm run icons:sync        # rewrite icons/ from the source set + overrides
 npm run build:packages
 ```
 
 `node scripts/contact-sheet.mjs out.png --only chef-hat,heart` renders a PNG
 sheet for quick visual review.
 
-### Upgrading Lucide
+### Upgrading the source set
 
-Bump `lucide-static` in the root `package.json`, then `npm run icons:sync`.
-New, renamed and removed icons flow through to every package.
+Bump the pinned source icon package in the root `package.json`, then
+`npm run icons:sync`. New, renamed and removed icons flow through to every
+package.
 
-## Before publishing
+## Publishing
 
-1. **Pick a name.** `my-icons` is already taken on npm. Change `name`,
-   `displayName`, `classPrefix` and `angularSelector` in `brand.config.json`
-   (a scope like `@yourname/icons` works), then run `npm run build:packages`.
-   Every package name, import, README and the site follow automatically.
-2. Set `repository` and `version` in `brand.config.json`.
-3. `npm test`
-4. `npm run release` does a **dry run** of all five packages. Nothing is
-   uploaded until you run `npm login` and then `npm run release -- --publish`.
+The packages are on npm as `floo-icons`, `floo-icons-react`, `floo-icons-vue`,
+`floo-icons-svelte` and `floo-icons-angular`. They share one version, set in
+`brand.config.json`, and are released together. npm never accepts the same
+version twice, so every release needs a new one:
 
-## License
+```sh
+npm run version:bump -- patch      # or minor / major / 1.2.3
+# add an entry to CHANGELOG.md
+npm run build:packages && npm test
+npm run release                    # dry run: nothing is uploaded
+npm run release -- --publish --otp=123456
+```
 
-ISC. Geometry derived from Lucide (ISC) and, for some icons, Feather (MIT);
-see [`LICENSE`](LICENSE).
+The release script refuses stale builds and versions that are already out,
+and skips any package already published at this version, so if the
+one-time password expires halfway, rerun the last line with a fresh code.
+
+## Credits
+
+Made by **Sriman**. Source code: [`srimanbachu/iconpack_npm`](https://github.com/srimanbachu/iconpack_npm)
+on GitHub.
+
+ISC licensed. See [`LICENSE`](LICENSE).
