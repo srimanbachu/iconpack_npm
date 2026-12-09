@@ -13,7 +13,7 @@ import svgpath from 'svgpath';
 import { num } from './svg.mjs';
 
 /** @typedef {[tag: string, attrs: Record<string, string>]} IconElement */
-/** @typedef {{ fill: IconElement[], stroke: IconElement[] }} SignatureIcon */
+/** @typedef {{ fill: IconElement[], stroke: IconElement[], fillSource?: number[] }} SignatureIcon */
 
 const EPSILON = 0.02;
 // A closed sub-path smaller than this (in both directions) is a "dot" and
@@ -152,6 +152,13 @@ export function fillShapesFor([tag, attrs]) {
  */
 export function toSignature(elements) {
   const stroke = elements.map(([tag, attrs]) => [tag, { ...attrs }]);
-  const fill = elements.flatMap(fillShapesFor);
-  return { fill, stroke };
+  const fill = [];
+  const fillSource = []; // index of the stroke element each fill shape came from
+  elements.forEach((el, i) =>
+    fillShapesFor(el).forEach((shape) => {
+      fill.push(shape);
+      fillSource.push(i);
+    }),
+  );
+  return { fill, stroke, fillSource };
 }
