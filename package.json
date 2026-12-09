@@ -12,5 +12,9 @@
     "dev": "next dev apps/web",
     "build": "next build apps/web",
     "start": "next start apps/web"
+  },
+  "devDependencies": {
+    "lucide-static": "1.89.0",
+    "svgpath": "2.7.1"
   }
 }
