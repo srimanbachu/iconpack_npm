@@ -1,7 +1,7 @@
 import Link from 'next/link';
-import { FrameworkCode, FrameworkName, FrameworkNoteText } from '@/components/docs/framework';
+import { Code, CodeTabs } from '@/components/docs/Code';
+import { FrameworkName, FrameworkNoteText } from '@/components/docs/framework';
 import { Preview, Tip, type Doc } from '@/components/docs/DocPage';
-import { CodeBlock } from '@/components/CodeBlock';
 import styles from '@/components/docs/Docs.module.css';
 import { brand, Icon, icons, meta, type IconData } from '../generated/packages';
 import { FRAMEWORKS, PROPS, USAGE, type Framework } from '../install';
@@ -26,6 +26,64 @@ const Row = ({ names, size = 32, ...props }: { names: string[]; size?: number; c
     ))}
   </>
 );
+
+const ICON_BUTTON: Record<Framework, string> = {
+  react: `import { Trash2 } from '${p.react}';
+
+export function DeleteButton() {
+  return (
+    <button type="button" aria-label="Delete file">
+      <Trash2 color="currentColor" />
+    </button>
+  );
+}`,
+  vue: `<script setup>
+import { Trash2 } from '${p.vue}';
+</script>
+
+<template>
+  <button type="button" aria-label="Delete file">
+    <Trash2 color="currentColor" />
+  </button>
+</template>`,
+  svelte: `<script>
+  import { Trash2 } from '${p.svelte}';
+</script>
+
+<button type="button" aria-label="Delete file">
+  <Trash2 color="currentColor" />
+</button>`,
+  angular: `import { Component } from '@angular/core';
+import { IconComponent, Trash2 } from '${p.angular}';
+
+@Component({
+  selector: 'app-delete-button',
+  imports: [IconComponent],
+  template: \`
+    <button type="button" aria-label="Delete file">
+      <${sel} [icon]="Trash2" color="currentColor" />
+    </button>
+  \`,
+})
+export class DeleteButtonComponent {
+  protected readonly Trash2 = Trash2;
+}`,
+  vanilla: `import { Trash2, createElement } from '${p.core}';
+
+const button = document.createElement('button');
+button.type = 'button';
+button.setAttribute('aria-label', 'Delete file');
+button.append(createElement(Trash2, { color: 'currentColor' }));`,
+};
+
+/** Lucide package -> Floo package, per framework. */
+const FROM_LUCIDE: Record<Framework, string> = {
+  react: `- import { Coffee, Leaf } from 'lucide-react';\n+ import { Coffee, Leaf } from '${p.react}';`,
+  vue: `- import { Coffee, Leaf } from 'lucide-vue-next';\n+ import { Coffee, Leaf } from '${p.vue}';`,
+  svelte: `- import { Coffee, Leaf } from 'lucide-svelte';\n+ import { Coffee, Leaf } from '${p.svelte}';`,
+  angular: `- import { LucideAngularModule, Coffee, Leaf } from 'lucide-angular';\n+ import { IconComponent, Coffee, Leaf } from '${p.angular}';\n\n- <lucide-icon [img]="Coffee" />\n+ <${sel} [icon]="Coffee" />`,
+  vanilla: `- import { createIcons, Coffee, Leaf } from 'lucide';\n+ import { replaceIcons, icons } from '${p.core}';\n\n- createIcons({ icons: { Coffee, Leaf } });\n+ replaceIcons(icons); // <i data-icon="coffee"></i>`,
+};
 
 const FOOD = ['Coffee', 'Leaf', 'AlarmClock', 'Apple', 'CloudSun', 'Snowflake', 'Heart', 'Flame'];
 
@@ -147,7 +205,7 @@ export const DOCS: Doc[] = [
             <p>
               For <FrameworkName />, install <FrameworkName pkg />:
             </p>
-            <FrameworkCode snippets={install} label="install command" />
+            <CodeTabs snippets={install} label="install command" lang="sh" />
           </>
         ),
       },
@@ -170,9 +228,9 @@ export const DOCS: Doc[] = [
         body: (
           <>
             <p>Every icon is also a static SVG file, in light and dark shades, which you can link from a CDN:</p>
-            <CodeBlock
+            <Code
               code={`<img src="https://unpkg.com/${p.core}/svg/coffee.svg" width="24" height="24" alt="Coffee" />\n<img src="https://unpkg.com/${p.core}/svg/dark/coffee.svg" width="24" height="24" alt="Coffee" />`}
-              label="CDN image tags"
+              label="CDN image tags" lang="html"
             />
           </>
         ),
@@ -193,7 +251,7 @@ export const DOCS: Doc[] = [
       {
         id: 'install',
         title: 'Install',
-        body: <FrameworkCode snippets={perFramework((f) => `npm install ${f.pkg}`)} label="install command" />,
+        body: <CodeTabs snippets={perFramework((f) => `npm install ${f.pkg}`)} label="install command" lang="sh" />,
       },
       {
         id: 'use-an-icon',
@@ -201,7 +259,7 @@ export const DOCS: Doc[] = [
         body: (
           <>
             <p>Import icons by name and drop them in. Names are PascalCase versions of the names on the icons page.</p>
-            <FrameworkCode snippets={perFramework((f) => USAGE[f.id].code)} label="example" />
+            <CodeTabs snippets={perFramework((f) => USAGE[f.id].code)} label="example" />
             <Preview caption="The result: a light brown cup in its own colours, and a leaf in the text colour">
               <Icon icon={icons.Coffee} size={32} />
               <Icon icon={icons.Leaf} size={32} color="currentColor" />
@@ -218,7 +276,7 @@ export const DOCS: Doc[] = [
               When the icon comes from data, render it with the generic <code>Icon</code> component and the icon map.
               This keeps every icon in the bundle, so prefer named imports when you can.
             </p>
-            <FrameworkCode
+            <CodeTabs
               label="dynamic icon"
               snippets={{
                 react: `import { icons } from '${p.core}';\nimport { Icon } from '${p.react}/icon';\n\nexport function DynamicIcon({ name }: { name: keyof typeof icons }) {\n  return <Icon icon={icons[name]} size={24} />;\n}`,
@@ -262,7 +320,7 @@ export const DOCS: Doc[] = [
             <Preview>
               <Row names={['Apple', 'Cherry', 'Carrot', 'TreePine', 'Droplet', 'BookmarkCheck', 'UserRoundMinus', 'Star']} />
             </Preview>
-            <FrameworkCode snippets={exampleCode({ icons: ['Apple'], tags: [{ icon: 'Apple' }] })} label="example" />
+            <CodeTabs snippets={exampleCode({ icons: ['Apple'], tags: [{ icon: 'Apple' }] })} label="example" />
           </>
         ),
       },
@@ -278,7 +336,7 @@ export const DOCS: Doc[] = [
             <Preview caption={<code>color=&quot;currentColor&quot;</code>}>
               <Row names={FOOD} color="currentColor" />
             </Preview>
-            <FrameworkCode
+            <CodeTabs
               snippets={exampleCode({
                 icons: ['Leaf', 'Heart'],
                 tags: [
@@ -303,7 +361,7 @@ export const DOCS: Doc[] = [
               </code>
               . In one-colour mode the stroke is <code>currentColor</code>, so CSS <code>color</code> sets it:
             </p>
-            <CodeBlock code={`.toolbar .${brand.classPrefix} {\n  color: #6b7280;\n}\n\n.toolbar button:hover .${brand.classPrefix} {\n  color: #111827;\n}`} label="CSS" />
+            <Code code={`.toolbar .${brand.classPrefix} {\n  color: #6b7280;\n}\n\n.toolbar button:hover .${brand.classPrefix} {\n  color: #111827;\n}`} label="CSS" lang="css" />
           </>
         ),
       },
@@ -349,9 +407,9 @@ export const DOCS: Doc[] = [
               Icons write each colour as CSS <code>light-dark(light, dark)</code>. The browser chooses using the
               element&apos;s <code>color-scheme</code>, so the only thing to do is set it on your dark theme:
             </p>
-            <CodeBlock
+            <Code
               code={`:root {\n  color-scheme: light;\n}\n\n[data-theme='dark'] {\n  color-scheme: dark;\n}\n\n/* Or follow the system */\n:root {\n  color-scheme: light dark;\n}`}
-              label="CSS"
+              label="CSS" lang="css"
             />
             <Tip>
               Toggling a theme only changes CSS, so icons switch instantly and the same element stays on the page. This
@@ -369,7 +427,7 @@ export const DOCS: Doc[] = [
               <code>mode</code> fixes one shade and writes plain hex colours, useful for emails, images and canvases
               that don&apos;t know about <code>color-scheme</code>.
             </p>
-            <FrameworkCode
+            <CodeTabs
               snippets={exampleCode({
                 icons: ['Coffee'],
                 tags: [
@@ -404,7 +462,7 @@ export const DOCS: Doc[] = [
                 <Icon key={s} icon={icons.Coffee} size={s} />
               ))}
             </Preview>
-            <FrameworkCode snippets={exampleCode({ icons: ['Coffee'], tags: [{ icon: 'Coffee', props: { size: 48 } }] })} label="example" />
+            <CodeTabs snippets={exampleCode({ icons: ['Coffee'], tags: [{ icon: 'Coffee', props: { size: 48 } }] })} label="example" />
           </>
         ),
       },
@@ -416,7 +474,7 @@ export const DOCS: Doc[] = [
             <p>
               The SVG has a <code>viewBox</code>, so CSS can size it too. Use <code>em</code> to scale icons with text:
             </p>
-            <CodeBlock code={`.${brand.classPrefix} {\n  width: 1.25em;\n  height: 1.25em;\n}`} label="CSS" />
+            <Code code={`.${brand.classPrefix} {\n  width: 1.25em;\n  height: 1.25em;\n}`} label="CSS" lang="css" />
           </>
         ),
       },
@@ -443,7 +501,7 @@ export const DOCS: Doc[] = [
                 <Icon key={w} icon={icons.Leaf} size={40} strokeWidth={w} />
               ))}
             </Preview>
-            <FrameworkCode snippets={exampleCode({ icons: ['Leaf'], tags: [{ icon: 'Leaf', props: { strokeWidth: 2 } }] })} label="example" />
+            <CodeTabs snippets={exampleCode({ icons: ['Leaf'], tags: [{ icon: 'Leaf', props: { strokeWidth: 2 } }] })} label="example" />
           </>
         ),
       },
@@ -461,7 +519,7 @@ export const DOCS: Doc[] = [
                 <Icon key={s} icon={icons.Leaf} size={s} absoluteStrokeWidth />
               ))}
             </Preview>
-            <FrameworkCode
+            <CodeTabs
               snippets={exampleCode({ icons: ['Leaf'], tags: [{ icon: 'Leaf', props: { size: 48, absoluteStrokeWidth: true } }] })}
               label="example"
             />
@@ -496,9 +554,9 @@ export const DOCS: Doc[] = [
                 <code>IconProps</code>: props of the React components, which also accept every SVG attribute
               </li>
             </ul>
-            <CodeBlock
+            <Code
               code={`import type { IconData, IconMode } from '${p.core}';\nimport type { IconProps } from '${p.react}';\n\nexport function StatusIcon({ icon, ...props }: { icon: IconData } & IconProps) {\n  // ...\n}`}
-              label="TypeScript example"
+              label="TypeScript example" lang="tsx"
             />
           </>
         ),
@@ -512,7 +570,7 @@ export const DOCS: Doc[] = [
               The <code>icons</code> map is fully typed, so <code>keyof typeof icons</code> is a union of every icon
               name and a typo is a compile error.
             </p>
-            <CodeBlock code={`import { icons } from '${p.core}';\n\ntype IconName = keyof typeof icons; // 'Coffee' | 'Leaf' | …`} label="icon name type" />
+            <Code code={`import { icons } from '${p.core}';\n\ntype IconName = keyof typeof icons; // 'Coffee' | 'Leaf' | …`} label="icon name type" lang="ts" />
           </>
         ),
       },
@@ -539,7 +597,7 @@ export const DOCS: Doc[] = [
               <code>aria-labelledby</code> or <code>role</code>, it is exposed to assistive technology (in Angular, use
               the <code>label</code> input).
             </p>
-            <FrameworkCode
+            <CodeTabs
               snippets={exampleCode({ icons: ['TriangleAlert'], tags: [{ icon: 'TriangleAlert', props: { 'aria-label': 'Warning' } }] })}
               label="example"
             />
@@ -552,10 +610,7 @@ export const DOCS: Doc[] = [
         body: (
           <>
             <p>Name the button rather than the icon, so the name is announced with the control.</p>
-            <CodeBlock
-              code={`<button type="button" aria-label="Delete file">\n  <Trash2 color="currentColor" />\n</button>`}
-              label="icon button example"
-            />
+            <CodeTabs snippets={ICON_BUTTON} label="icon button example" />
           </>
         ),
       },
@@ -599,7 +654,7 @@ export const DOCS: Doc[] = [
                 <code>{p.core}/meta.json</code>: names, categories, tags, colours and aliases
               </li>
             </ul>
-            <CodeBlock code={`import coffeeUrl from '${p.core}/svg/coffee.svg';\nimport meta from '${p.core}/meta.json';`} label="import example" />
+            <Code code={`import coffeeUrl from '${p.core}/svg/coffee.svg';\nimport meta from '${p.core}/meta.json';`} label="import example" lang="ts" />
           </>
         ),
       },
@@ -612,7 +667,7 @@ export const DOCS: Doc[] = [
               <code>toSvg</code> returns markup with any options applied, handy for server rendering, emails and
               canvas.
             </p>
-            <CodeBlock code={`import { Coffee, toSvg } from '${p.core}';\n\nconst markup = toSvg(Coffee, { size: 32, mode: 'light' });`} label="toSvg example" />
+            <Code code={`import { Coffee, toSvg } from '${p.core}';\n\nconst markup = toSvg(Coffee, { size: 32, mode: 'light' });`} label="toSvg example" lang="ts" />
             <Tip>
               The icons page copies and downloads SVGs in the shades of the theme you are viewing, so they paste into
               design tools as plain colours.
@@ -637,10 +692,7 @@ export const DOCS: Doc[] = [
         id: 'change-imports',
         title: 'Change the imports',
         body: (
-          <CodeBlock
-            code={`- import { Coffee, Leaf } from 'lucide-react';\n+ import { Coffee, Leaf } from '${p.react}';`}
-            label="import change"
-          />
+          <CodeTabs snippets={FROM_LUCIDE} label="import change" lang="diff" />
         ),
       },
       {
