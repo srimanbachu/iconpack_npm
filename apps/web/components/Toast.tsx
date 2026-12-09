@@ -37,7 +37,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
       <div className={styles.region} role="status" aria-live="polite">
         {toast && (
           <div key={toast.id} className={styles.toast} data-visible={visible} data-tone={toast.tone}>
-            <UiIcon name={toast.tone === 'success' ? 'Check' : 'TriangleAlert'} size={16} />
+            <UiIcon name={toast.tone === 'success' ? 'Check' : 'TriangleExclamationPoint'} size={16} />
             {toast.message}
           </div>
         )}
