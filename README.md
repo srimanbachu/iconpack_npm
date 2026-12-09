@@ -93,14 +93,22 @@ package.
 
 ## Publishing
 
-The packages are published on npm as `floo-icons`, `floo-icons-react`,
-`floo-icons-vue`, `floo-icons-svelte` and `floo-icons-angular`. To release a
-new version:
+The packages are on npm as `floo-icons`, `floo-icons-react`, `floo-icons-vue`,
+`floo-icons-svelte` and `floo-icons-angular`. They share one version, set in
+`brand.config.json`, and are released together. npm never accepts the same
+version twice, so every release needs a new one:
 
-1. Bump `version` in `brand.config.json`.
-2. `npm run build:packages && npm test`
-3. `npm run release` does a **dry run** of all five packages.
-4. `npm run release -- --publish` publishes them, core first.
+```sh
+npm run version:bump -- patch      # or minor / major / 1.2.3
+# add an entry to CHANGELOG.md
+npm run build:packages && npm test
+npm run release                    # dry run: nothing is uploaded
+npm run release -- --publish --otp=123456
+```
+
+The release script refuses stale builds and versions that are already out,
+and skips any package already published at this version, so if the
+one-time password expires halfway, rerun the last line with a fresh code.
 
 ## Credits
 
