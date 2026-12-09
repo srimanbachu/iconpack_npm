@@ -12,7 +12,7 @@ export function UiIcon({
   name,
   size = 18,
   ...rest
-}: { name: string; size?: number } & Omit<SVGProps<SVGSVGElement>, 'ref'>) {
+}: { name: string; size?: number } & Omit<SVGProps<SVGSVGElement>, 'ref' | 'mode' | 'color'>) {
   const data = set[name];
   if (!data) throw new Error(`Unknown icon ${name}`);
   return <Icon icon={data} size={size} color="currentColor" {...rest} />;
