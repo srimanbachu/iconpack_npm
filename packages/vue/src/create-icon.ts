@@ -6,8 +6,6 @@ const iconProps = {
   color: { type: String, default: undefined },
   strokeWidth: { type: [Number, String] as PropType<number | string>, default: undefined },
   absoluteStrokeWidth: { type: Boolean, default: false },
-  fillColor: { type: String, default: undefined },
-  fillOpacity: { type: [Number, String] as PropType<number | string>, default: undefined },
 } as const;
 
 function render(icon: IconData, props: Record<string, any>, attrs: Record<string, unknown>, children?: unknown) {
