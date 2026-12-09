@@ -1,0 +1,24 @@
+.toggle {
+  position: relative;
+}
+
+.toggle svg {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  transition:
+    opacity var(--t-menu) var(--ease),
+    transform var(--t-menu) var(--ease);
+}
+
+/* Light theme offers the moon, dark theme offers the sun. */
+.sun,
+:global([data-theme='dark']) .moon {
+  opacity: 0;
+  transform: rotate(-45deg) scale(0.8);
+}
+
+:global([data-theme='dark']) .sun {
+  opacity: 1;
+  transform: none;
+}
