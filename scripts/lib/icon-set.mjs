@@ -2,7 +2,6 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, parseSignatureSvg } from './source.mjs';
-import { fillFor } from './colors.mjs';
 import { componentName } from './names.mjs';
 
 export const ICONS_DIR = join(ROOT, 'icons');
@@ -42,15 +41,17 @@ const mostCommon = (colors) => {
 };
 
 /**
- * Coloured elements -> compact package data: a palette `[stroke, fill, ...]`
+ * Coloured elements -> compact package data: a palette `[stroke, fill?, ...]`
  * and elements that name a palette index only when it differs from the
  * default (strokes 0, fills 1).
  * @param {import('./source.mjs').ColoredIcon} icon
  */
 export function toIconData(icon) {
   const stroke0 = icon.main ?? mostCommon(icon.stroke.map((e) => e[2]));
-  const fill1 = mostCommon(icon.fill.map((e) => e[2])) ?? fillFor(stroke0);
-  const palette = [stroke0, fill1];
+  // Index 1 is reserved for the fill colour only when there is a fill layer
+  // (custom overrides); the generated set is strokes only.
+  const fill1 = mostCommon(icon.fill.map((e) => e[2]));
+  const palette = fill1 ? [stroke0, fill1] : [stroke0];
   const indexOf = (c) => {
     let i = palette.indexOf(c);
     if (i < 0) i = palette.push(c) - 1;
