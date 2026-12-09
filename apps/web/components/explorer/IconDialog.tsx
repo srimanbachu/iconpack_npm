@@ -51,7 +51,12 @@ export function IconDialog({ entry, style, onStyleChange, onClose, onCopy, onDow
   const imp = importLine(framework, entry.component);
   const code = imp ? `${imp}\n\n${usage}` : usage;
   const frameworkLabel = FRAMEWORKS.find((f) => f.id === framework)!.label;
-  const strokeColours = [...new Set([entry.data.palette[0], ...entry.data.stroke.map(([, , i]) => entry.data.palette[i ?? 0])])];
+  // Each colour as its light and dark shade; the chip follows the theme.
+  const { palette, dark = palette } = entry.data;
+  const shades = [...new Set([0, ...entry.data.stroke.map(([, , i]) => i ?? 0)])].map((i) => ({
+    light: palette[i],
+    dark: dark[i] ?? palette[i],
+  }));
 
   return (
     <dialog
@@ -99,10 +104,17 @@ export function IconDialog({ entry, style, onStyleChange, onClose, onCopy, onDow
             <Segmented label="Colour style" options={STYLES} value={style} onChange={onStyleChange} />
             {!mono && (
               <ul className={styles.swatches} aria-label="Colours">
-                {strokeColours.map((c) => (
-                  <li key={c} className={styles.swatch}>
-                    <span className={styles.chip} style={{ background: c }} aria-hidden="true" />
-                    <code>{c}</code>
+                {shades.map((c) => (
+                  <li key={c.light} className={styles.swatch}>
+                    <span
+                      className={styles.chip}
+                      style={{ background: `light-dark(${c.light}, ${c.dark})` }}
+                      aria-hidden="true"
+                    />
+                    <code title="Light shade">{c.light}</code>
+                    <code title="Dark shade" className={styles.shade}>
+                      {c.dark}
+                    </code>
                   </li>
                 ))}
               </ul>

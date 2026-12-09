@@ -143,6 +143,11 @@
   border-radius: 50%;
 }
 
+/* The dark shade sits beside the light one, quieter. */
+.shade {
+  opacity: 0.6;
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;
