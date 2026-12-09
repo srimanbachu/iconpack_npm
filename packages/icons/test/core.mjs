@@ -29,7 +29,7 @@ for (const icon of unique) {
 }
 
 // Raw SVG files ship for every icon.
-const svgs = readdirSync(new URL('../svg/', import.meta.url));
+const svgs = readdirSync(new URL('../svg/', import.meta.url)).filter((f) => f.endsWith('.svg'));
 assert.equal(svgs.length, meta.count);
 
 // The two reference designs.
