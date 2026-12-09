@@ -9,7 +9,8 @@
     "packages/icons",
     "packages/react",
     "packages/vue",
-    "packages/svelte"
+    "packages/svelte",
+    "packages/angular"
   ],
   "scripts": {
     "icons:sync": "node scripts/sync-icons.mjs",
