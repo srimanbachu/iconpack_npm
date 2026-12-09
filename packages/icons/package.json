@@ -1,4 +1,42 @@
 {
   "name": "my-icons",
-  "version": "0.0.0"
+  "version": "0.1.0",
+  "description": "Signature duotone line icons - framework-agnostic core: icon data, SVG strings, vanilla DOM and raw .svg files.",
+  "license": "ISC",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./icons/*": {
+      "types": "./dist/generated/icons/*.d.ts",
+      "default": "./dist/generated/icons/*.js"
+    },
+    "./svg/*": "./svg/*",
+    "./meta.json": "./meta.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "svg",
+    "meta.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "icons",
+    "svg",
+    "duotone",
+    "line-icons",
+    "lucide"
+  ],
+  "scripts": {
+    "build": "node ../../scripts/fs-tools.mjs clean dist && tsc -p tsconfig.json",
+    "test": "node test/core.mjs"
+  }
 }

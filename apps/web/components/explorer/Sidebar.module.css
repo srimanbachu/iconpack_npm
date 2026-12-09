@@ -1,0 +1,125 @@
+.sidebar {
+  position: sticky;
+  top: var(--header-h);
+  align-self: start;
+  max-height: calc(100dvh - var(--header-h));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--s-4) var(--s-2) var(--s-6) 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--surface-3) transparent;
+}
+
+.heading {
+  padding: 0 var(--s-3) var(--s-2);
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.list {
+  display: grid;
+  gap: 1px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: var(--s-3);
+  min-height: 36px;
+  padding: 0 var(--s-3);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  text-align: left;
+  transition:
+    background-color var(--t-fast) var(--ease),
+    color var(--t-fast) var(--ease);
+}
+
+.item:hover {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.item:active {
+  background: var(--surface-3);
+}
+
+.item:focus-visible {
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+.item[aria-current='true'] {
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  color: var(--text);
+  font-weight: 500;
+}
+
+.icon {
+  flex: none;
+}
+
+.title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.count {
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.credit {
+  padding: var(--s-5) var(--s-3) 0;
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+}
+
+/* Narrow screens: one scrollable row of types above the grid. */
+@media (max-width: 900px) {
+  .sidebar {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    padding: var(--s-3) 0 0;
+  }
+
+  .heading,
+  .credit {
+    display: none;
+  }
+
+  .list {
+    display: flex;
+    gap: var(--s-1);
+    overflow-x: auto;
+    padding: var(--s-1) var(--s-1) var(--s-3);
+    margin-inline: calc(var(--s-1) * -1);
+    scrollbar-width: none;
+  }
+
+  .item {
+    width: auto;
+    white-space: nowrap;
+    background: var(--surface-1);
+  }
+
+  .title {
+    overflow: visible;
+  }
+}

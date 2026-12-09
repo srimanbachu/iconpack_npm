@@ -1,0 +1,48 @@
+{
+  "name": "my-icons-vue",
+  "version": "0.1.0",
+  "description": "Signature duotone line icons as Vue 3 components.",
+  "license": "ISC",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./icons/*": {
+      "types": "./dist/generated/icons/*.d.ts",
+      "default": "./dist/generated/icons/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "icons",
+    "vue",
+    "vue3",
+    "svg",
+    "duotone",
+    "line-icons"
+  ],
+  "scripts": {
+    "build": "node ../../scripts/fs-tools.mjs clean dist && tsc -p tsconfig.json",
+    "test": "tsc --noEmit --strict --module NodeNext --moduleResolution NodeNext --skipLibCheck test/types.ts && node test/ssr.mjs"
+  },
+  "dependencies": {
+    "my-icons": "0.1.0"
+  },
+  "peerDependencies": {
+    "vue": ">=3.3.0"
+  },
+  "devDependencies": {
+    "vue": "3.5.47"
+  }
+}

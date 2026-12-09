@@ -1,7 +1,17 @@
+import { Header } from '@/components/Header';
+import { ToastProvider } from '@/components/Toast';
+import { IconExplorer } from '@/components/explorer/IconExplorer';
+
 export default function Home() {
   return (
-    <main>
-      <h1>Icon Library</h1>
-    </main>
+    <ToastProvider>
+      <a href="#icon-search" className="skip-link">
+        Skip to icon search
+      </a>
+      <Header current="icons" />
+      <main id="top" className="page">
+        <IconExplorer />
+      </main>
+    </ToastProvider>
   );
 }
