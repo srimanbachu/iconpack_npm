@@ -6,7 +6,7 @@ import { execSync } from 'node:child_process';
 import { join } from 'node:path';
 import { ROOT } from './lib/source.mjs';
 
-const needed = ['packages/icons/dist/index.js', 'packages/react/dist/index.js'];
+const needed = ['packages/icons/dist/index.js', 'packages/react/dist/index.js', 'apps/web/lib/generated/packages.ts'];
 if (needed.every((f) => existsSync(join(ROOT, f)))) process.exit(0);
 console.log('Packages not built yet - generating and building core + react…');
 execSync('node scripts/generate.mjs core react', { cwd: ROOT, stdio: 'inherit' });
