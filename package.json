@@ -29,5 +29,6 @@
     "lucide-static": "1.89.0",
     "sharp": "0.35.6",
     "svgpath": "2.7.1"
-  }
+  },
+  "version": "0.0.1"
 }
