@@ -4,17 +4,17 @@
 const props = (b, extra = '') => `| Prop | Type | Default | |
 | --- | --- | --- | --- |
 | \`size\` | \`number \\| string\` | \`${b.defaults.size}\` | Width and height in px |
-| \`color\` | \`string\` | \`currentColor\` | Stroke colour; the fill follows it |
+| \`color\` | \`string\` | character colours | One colour for the whole icon (e.g. \`currentColor\`); the fill follows it |
 | \`strokeWidth\` | \`number \\| string\` | \`${b.defaults.strokeWidth}\` | Stroke width on the 24px grid |
 | \`absoluteStrokeWidth\` | \`boolean\` | \`false\` | Same stroke width in px at any size |
-| \`fillColor\` | \`string\` | \`color\` | Colour of the duotone fill |
-| \`fillOpacity\` | \`number\` | \`${b.defaults.fillOpacity}\` | Strength of the duotone fill; \`0\` for pure line icons |
+| \`fillColor\` | \`string\` | icon / \`color\` | Colour of the duotone fill |
+| \`fillOpacity\` | \`number\` | \`1\` (\`${b.defaults.fillOpacity}\` with \`color\`) | Strength of the duotone fill; \`0\` for pure line icons |
 ${extra}`;
 
 const footer = (b) => `## License
 
 ISC. Icon geometry is derived from [Lucide](https://lucide.dev) (ISC), redrawn
-with a ${b.defaults.strokeWidth} stroke and duotone fills. See \`LICENSE\`.
+with a ${b.defaults.strokeWidth} stroke, duotone fills and character colours. See \`LICENSE\`.
 `;
 
 const intro = (b, count, what) => `# ${what}

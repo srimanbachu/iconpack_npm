@@ -25,13 +25,13 @@ Use `<Icon :icon="data" />` to render icon data dynamically.
 | Prop | Type | Default | |
 | --- | --- | --- | --- |
 | `size` | `number \| string` | `24` | Width and height in px |
-| `color` | `string` | `currentColor` | Stroke colour; the fill follows it |
+| `color` | `string` | character colours | One colour for the whole icon (e.g. `currentColor`); the fill follows it |
 | `strokeWidth` | `number \| string` | `1.25` | Stroke width on the 24px grid |
 | `absoluteStrokeWidth` | `boolean` | `false` | Same stroke width in px at any size |
-| `fillColor` | `string` | `color` | Colour of the duotone fill |
-| `fillOpacity` | `number` | `0.46` | Strength of the duotone fill; `0` for pure line icons |
+| `fillColor` | `string` | icon / `color` | Colour of the duotone fill |
+| `fillOpacity` | `number` | `1` (`0.46` with `color`) | Strength of the duotone fill; `0` for pure line icons |
 
 ## License
 
 ISC. Icon geometry is derived from [Lucide](https://lucide.dev) (ISC), redrawn
-with a 1.25 stroke and duotone fills. See `LICENSE`.
+with a 1.25 stroke, duotone fills and character colours. See `LICENSE`.
