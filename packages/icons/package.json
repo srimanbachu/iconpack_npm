@@ -36,6 +36,7 @@
     "lucide"
   ],
   "scripts": {
-    "build": "rm -rf dist && tsc -p tsconfig.json"
+    "build": "node ../../scripts/fs-tools.mjs clean dist && tsc -p tsconfig.json",
+    "test": "node test/core.mjs"
   }
 }
