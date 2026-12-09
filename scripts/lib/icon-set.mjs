@@ -18,7 +18,7 @@ export function loadIconSet() {
     return { name, component: info.component, tags: info.tags, ...toIconData(parsed) };
   });
 
-  // Legacy Lucide names, de-duplicated against real icons and each other.
+  // Legacy names, de-duplicated against real icons and each other.
   const taken = new Set(icons.flatMap((i) => [i.component, `${i.component}Icon`]));
   const aliases = [];
   for (const [name, info] of Object.entries(meta.icons)) {

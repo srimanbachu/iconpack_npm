@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Refresh data/lucide-categories.json from the Lucide repository at the
-// version pinned in package.json (lucide-static). Run after upgrading Lucide:
+// Refresh data/categories.json from the upstream repository at the
+// version pinned in package.json. Run after upgrading the source set:
 //
 //   node scripts/fetch-categories.mjs
 //
@@ -10,17 +10,17 @@ import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync, mkdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { ROOT, LUCIDE_VERSION } from './lib/source.mjs';
+import { ROOT, SOURCE_VERSION } from './lib/source.mjs';
 
-const tmp = mkdtempSync(join(tmpdir(), 'lucide-'));
+const tmp = mkdtempSync(join(tmpdir(), "icon-source-"));
 try {
-  const tgz = join(tmp, 'lucide.tgz');
-  const url = `https://codeload.github.com/lucide-icons/lucide/tar.gz/refs/tags/${LUCIDE_VERSION}`;
+  const tgz = join(tmp, "source.tgz");
+  const url = `https://codeload.github.com/lucide-icons/lucide/tar.gz/refs/tags/${SOURCE_VERSION}`;
   console.log(`Downloading ${url}`);
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   writeFileSync(tgz, Buffer.from(await res.arrayBuffer()));
-  const base = `lucide-${LUCIDE_VERSION}`;
+  const base = `lucide-${SOURCE_VERSION}`;
   execFileSync('tar', ['xzf', tgz, '-C', tmp, '--include', `${base}/icons/*.json`, '--include', `${base}/categories/*.json`]);
 
   const categories = {};
@@ -34,8 +34,8 @@ try {
   }
   mkdirSync(join(ROOT, 'data'), { recursive: true });
   writeFileSync(
-    join(ROOT, 'data/lucide-categories.json'),
-    JSON.stringify({ lucide: LUCIDE_VERSION, categories, icons }) + '\n',
+    join(ROOT, 'data/categories.json'),
+    JSON.stringify({ version: SOURCE_VERSION, categories, icons }) + '\n',
   );
   console.log(`✓ ${Object.keys(categories).length} categories, ${Object.keys(icons).length} icons`);
 } finally {

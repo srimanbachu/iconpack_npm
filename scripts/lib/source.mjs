@@ -1,4 +1,4 @@
-// Loads the raw icon sources: Lucide (pinned via lucide-static) plus our
+// Loads the raw icon sources: the pinned upstream outline set plus our
 // hand-tuned overrides in /overrides, which always win.
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -12,17 +12,17 @@ const require = createRequire(import.meta.url);
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const OVERRIDES_DIR = join(ROOT, 'overrides');
 
-const lucideDir = dirname(require.resolve('lucide-static/package.json'));
-const lucideNodes = require('lucide-static/icon-nodes.json');
-const lucideTags = require('lucide-static/tags.json');
-export const LUCIDE_VERSION = require('lucide-static/package.json').version;
-const categoryData = JSON.parse(readFileSync(join(ROOT, 'data/lucide-categories.json'), 'utf8'));
+const sourceDir = dirname(require.resolve('lucide-static/package.json'));
+const sourceNodes = require('lucide-static/icon-nodes.json');
+const sourceTags = require('lucide-static/tags.json');
+export const SOURCE_VERSION = require('lucide-static/package.json').version;
+const categoryData = JSON.parse(readFileSync(join(ROOT, 'data/categories.json'), 'utf8'));
 
 /** Category definitions: id -> { title, icon }. */
 export const CATEGORIES = categoryData.categories;
 
 /**
- * Resolve an icon's categories, following Lucide's `$extends:<base>` links.
+ * Resolve an icon's categories, following `$extends:<base>` links.
  * @returns {{ categories: string[], base?: string }}
  */
 export function categoriesFor(name, seen = new Set()) {
@@ -51,7 +51,7 @@ function overrideNames() {
 
 /** Every icon name in the set, sorted. */
 export function listIcons() {
-  return [...new Set([...Object.keys(lucideNodes), ...overrideNames()])].sort();
+  return [...new Set([...Object.keys(sourceNodes), ...overrideNames()])].sort();
 }
 
 /**
@@ -103,7 +103,7 @@ export function parseSignatureSvg(source) {
 export function loadSignatureIcon(name) {
   const override = join(OVERRIDES_DIR, `${name}.svg`);
   if (existsSync(override)) return parseSignatureSvg(readFileSync(override, 'utf8'));
-  const node = lucideNodes[name];
+  const node = sourceNodes[name];
   if (!node) throw new Error(`Unknown icon "${name}"`);
   const { categories, base } = categoriesFor(name);
   const { tones, main } = elementTones(name, node, { categories, base });
@@ -120,17 +120,17 @@ export function isOverridden(name) {
 }
 
 export function tagsFor(name) {
-  return lucideTags[name] ?? [];
+  return sourceTags[name] ?? [];
 }
 
 /**
- * Lucide ships renamed icons as extra SVG files whose body is identical to
+ * The upstream set ships renamed icons as extra SVG files whose body is identical to
  * the canonical icon. Map every such alias to its canonical name so the
  * packages can keep exporting the old names.
  * @returns {Record<string, string>} alias -> canonical
  */
 export function loadAliases() {
-  const iconsDir = join(lucideDir, 'icons');
+  const iconsDir = join(sourceDir, 'icons');
   const body = (file) =>
     readFileSync(join(iconsDir, file), 'utf8')
       .replace(/<!--[\s\S]*?-->/g, '')
@@ -138,11 +138,11 @@ export function loadAliases() {
       .replace(/\s+/g, ' ')
       .trim();
   const canonicalByBody = new Map();
-  for (const name of Object.keys(lucideNodes)) canonicalByBody.set(body(`${name}.svg`), name);
+  for (const name of Object.keys(sourceNodes)) canonicalByBody.set(body(`${name}.svg`), name);
   const aliases = {};
   for (const file of readdirSync(iconsDir)) {
     const name = file.slice(0, -4);
-    if (lucideNodes[name]) continue;
+    if (sourceNodes[name]) continue;
     const canonical = canonicalByBody.get(body(file));
     if (canonical) aliases[name] = canonical;
   }
