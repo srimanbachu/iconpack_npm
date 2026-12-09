@@ -1,15 +1,12 @@
-/* Matches the reference menu: dark rounded sheet, roomy items, no icons. */
+/* Matches the reference menu: rounded sheet, roomy items, no icons, no outline. */
 .menu {
   position: fixed;
   z-index: var(--z-menu);
   min-width: 232px;
   padding: var(--s-2);
-  border: 1px solid var(--line-strong);
   border-radius: var(--radius-lg);
-  background: color-mix(in srgb, var(--c-neutral) 6%, var(--c-surface));
-  box-shadow:
-    0 16px 40px rgb(0 0 0 / 0.45),
-    0 2px 6px rgb(0 0 0 / 0.3);
+  background: var(--card);
+  box-shadow: var(--shadow-float);
   opacity: 0;
   transform: translateY(-4px) scale(0.98);
   transform-origin: top left;
@@ -32,7 +29,7 @@
   border: 0;
   border-radius: var(--radius-sm);
   background: transparent;
-  color: var(--text-strong);
+  color: var(--text);
   font-size: var(--fs-md);
   text-align: left;
   transition: background-color var(--t-fast) var(--ease);
@@ -40,7 +37,7 @@
 
 .item:hover,
 .item:focus-visible {
-  background: var(--surface-3);
+  background: var(--surface-2);
   outline: none;
 }
 
@@ -49,19 +46,9 @@
 }
 
 .item:active {
-  background: color-mix(in srgb, var(--c-neutral) 18%, var(--c-surface));
+  background: var(--surface-3);
 }
 
 .item[data-separated] {
-  margin-top: var(--s-2);
-  position: relative;
-}
-
-.item[data-separated]::before {
-  content: '';
-  position: absolute;
-  top: calc(var(--s-1) * -1 - 1px);
-  left: var(--s-3);
-  right: var(--s-3);
-  border-top: 1px solid var(--line);
+  margin-top: var(--s-3);
 }

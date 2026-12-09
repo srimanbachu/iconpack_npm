@@ -4,8 +4,7 @@
   gap: 2px;
   padding: 3px;
   border-radius: var(--radius-sm);
-  background: var(--surface-1);
-  border: 1px solid var(--line);
+  background: var(--surface-2);
 }
 
 .option {
@@ -24,12 +23,13 @@
 }
 
 .option:hover {
-  color: var(--text-strong);
+  color: var(--text);
 }
 
 .option:has(input:checked) {
-  background: var(--surface-3);
-  color: var(--text-strong);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  color: var(--text);
 }
 
 .option:has(input:focus-visible) {
