@@ -91,7 +91,7 @@ export const PROPS: { name: string; type: string; fallback: string; description:
     name: 'color',
     type: 'string',
     fallback: 'character colours',
-    description: 'Draw the icon in one colour, e.g. currentColor. The fill follows it.',
+    description: 'Draw the icon in one colour, e.g. currentColor.',
   },
   {
     name: 'strokeWidth',
@@ -104,12 +104,5 @@ export const PROPS: { name: string; type: string; fallback: string; description:
     type: 'boolean',
     fallback: 'false',
     description: 'Keep the stroke the same width in px at any size.',
-  },
-  { name: 'fillColor', type: 'string', fallback: 'icon / color', description: 'Colour of the duotone fill.' },
-  {
-    name: 'fillOpacity',
-    type: 'number',
-    fallback: `1 (${brand.defaults.fillOpacity} with color)`,
-    description: 'Strength of the duotone fill. 0 gives pure line icons.',
   },
 ];
