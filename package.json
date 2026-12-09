@@ -1,0 +1,16 @@
+{
+  "name": "my-icon-library",
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "workspaces": [
+    "apps/web",
+    "packages/icons"
+  ],
+  "scripts": {
+    "dev": "next dev apps/web",
+    "build": "next build apps/web",
+    "start": "next start apps/web"
+  }
+}
