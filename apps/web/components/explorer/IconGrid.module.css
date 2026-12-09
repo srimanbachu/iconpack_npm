@@ -23,6 +23,8 @@
     background-color var(--t-fast) var(--ease),
     transform var(--t-fast) var(--ease);
   -webkit-tap-highlight-color: transparent;
+  /* Keep keyboard-focused cells clear of the sticky header + toolbar. */
+  scroll-margin-block: calc(var(--header-h) + 76px) var(--s-4);
 }
 
 .cell:hover {
