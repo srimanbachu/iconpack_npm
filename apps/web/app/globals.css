@@ -22,22 +22,24 @@
 }
 
 [data-theme='dark'] {
-  --c-surface: #1c1d21;
-  --c-ink: #d5d5d5;
-  --c-accent: #82cbdf; /* 9.6:1 with surface text */
+  /* Pitch black: cards are lifted by a lighter surface and a faint top
+     highlight, since shadows can't be seen on black. */
+  --c-surface: #000000;
+  --c-ink: #e4e4e4;
+  --c-accent: #82cbdf; /* 11:1 on black */
 
-  --card: color-mix(in srgb, var(--c-ink) 6%, var(--c-surface));
-  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.28), 0 4px 14px rgb(0 0 0 / 0.22);
-  --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.3), 0 10px 24px rgb(0 0 0 / 0.32);
-  --shadow-float: 0 4px 10px rgb(0 0 0 / 0.3), 0 20px 48px rgb(0 0 0 / 0.5);
-  --scrim: rgb(0 0 0 / 0.55);
-  --accent-ink: var(--c-surface);
+  --card: #111113;
+  --shadow-card: inset 0 1px 0 rgb(255 255 255 / 0.04), 0 1px 2px rgb(0 0 0 / 0.6);
+  --shadow-lift: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 8px 24px rgb(0 0 0 / 0.8);
+  --shadow-float: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 24px 64px rgb(0 0 0 / 0.9);
+  --scrim: rgb(0 0 0 / 0.7);
+  --accent-ink: #000000;
   color-scheme: dark;
 }
 
 :root {
   --bg: var(--c-surface);
-  --surface-1: color-mix(in srgb, var(--c-ink) 4%, var(--c-surface));
+  --surface-1: color-mix(in srgb, var(--c-ink) 5%, var(--c-surface));
   --surface-2: color-mix(in srgb, var(--c-ink) 7%, var(--c-surface));
   --surface-3: color-mix(in srgb, var(--c-ink) 11%, var(--c-surface));
   --text: var(--c-ink);
