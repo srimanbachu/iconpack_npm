@@ -16,7 +16,7 @@ interface Props {
   items: MenuItem[];
   label: string;
   onSelect: (id: string) => void;
-  /** Called on Escape, Tab, outside click, scroll or after a selection. */
+  /** Called on Escape, Tab, outside click, wheel/touch scroll or after a selection. */
   onClose: (reason: 'select' | 'dismiss') => void;
 }
 
@@ -49,14 +49,22 @@ export function CopyMenu({ position, items, label, onSelect, onClose }: Props) {
     const onPointer = (e: PointerEvent) => {
       if (!ref.current?.contains(e.target as Node)) onClose('dismiss');
     };
-    const onScroll = () => onClose('dismiss');
+    // Close when the user scrolls. Listening to wheel/touch rather than
+    // `scroll` ignores smooth scrolling still settling from the click that
+    // opened the menu.
+    const onUserScroll = (e: Event) => {
+      if (!ref.current?.contains(e.target as Node)) onClose('dismiss');
+    };
+    const onResize = () => onClose('dismiss');
     document.addEventListener('pointerdown', onPointer, true);
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
+    window.addEventListener('wheel', onUserScroll, { passive: true });
+    window.addEventListener('touchmove', onUserScroll, { passive: true });
+    window.addEventListener('resize', onResize);
     return () => {
       document.removeEventListener('pointerdown', onPointer, true);
-      window.removeEventListener('scroll', onScroll);
-      window.removeEventListener('resize', onScroll);
+      window.removeEventListener('wheel', onUserScroll);
+      window.removeEventListener('touchmove', onUserScroll);
+      window.removeEventListener('resize', onResize);
     };
   }, [onClose]);
 
