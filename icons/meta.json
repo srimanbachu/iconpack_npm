@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 955,
+  "count": 1022,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -21834,6 +21834,1327 @@
         "audio",
         "sound",
         "noise"
+      ]
+    },
+    "half-note": {
+      "component": "HalfNote",
+      "tags": [
+        "audio",
+        "music",
+        "sound",
+        "note",
+        "crotchet",
+        "minim",
+        "quarter note"
+      ],
+      "aliases": [
+        "music-3"
+      ]
+    },
+    "ham": {
+      "component": "Ham",
+      "tags": [
+        "food",
+        "pork",
+        "pig",
+        "meat",
+        "bone",
+        "hock",
+        "knuckle",
+        "gammon",
+        "cured"
+      ]
+    },
+    "hamburger": {
+      "component": "Hamburger",
+      "tags": [
+        "burger",
+        "cheeseburger",
+        "meat",
+        "beef",
+        "patty",
+        "bun",
+        "fast food",
+        "junk food",
+        "takeaway",
+        "takeout",
+        "snack",
+        "dish",
+        "restaurant",
+        "lunch",
+        "meal",
+        "savory",
+        "savoury",
+        "cookery",
+        "cooking",
+        "grilled",
+        "barbecue",
+        "barbeque",
+        "bbq",
+        "lettuce",
+        "tomato",
+        "relish",
+        "pickles",
+        "onions",
+        "ketchup",
+        "mustard",
+        "mayonnaise"
+      ]
+    },
+    "hammer": {
+      "component": "Hammer",
+      "tags": [
+        "mallet",
+        "nails",
+        "diy",
+        "toolbox",
+        "build",
+        "construction"
+      ]
+    },
+    "hand": {
+      "component": "Hand",
+      "tags": [
+        "wave",
+        "move",
+        "mouse",
+        "grab",
+        "welcome",
+        "hello",
+        "hi",
+        "greeting",
+        "goodbye",
+        "bye"
+      ]
+    },
+    "hand-coins": {
+      "component": "HandCoins",
+      "tags": [
+        "savings",
+        "banking",
+        "money",
+        "finance",
+        "offers",
+        "mortgage",
+        "payment",
+        "received",
+        "wage",
+        "payroll",
+        "allowance",
+        "pocket money",
+        "handout",
+        "pennies",
+        "loan",
+        "lending",
+        "borrow",
+        "debt",
+        "salary"
+      ]
+    },
+    "hand-fist": {
+      "component": "HandFist",
+      "tags": [
+        "clench",
+        "strength",
+        "power",
+        "unity",
+        "solidarity",
+        "rebellion",
+        "victory",
+        "triumph",
+        "support",
+        "fight",
+        "combat",
+        "brawl"
+      ]
+    },
+    "hand-grab": {
+      "component": "HandGrab",
+      "tags": [
+        "hand"
+      ],
+      "aliases": [
+        "grab"
+      ]
+    },
+    "hand-heart": {
+      "component": "HandHeart",
+      "tags": [
+        "favorite",
+        "favourite",
+        "like",
+        "love",
+        "save",
+        "wishlist",
+        "reaction",
+        "health",
+        "emotion"
+      ]
+    },
+    "hand-helping": {
+      "component": "HandHelping",
+      "tags": [
+        "agreement",
+        "help",
+        "proposal",
+        "charity",
+        "begging",
+        "terms"
+      ],
+      "aliases": [
+        "helping-hand"
+      ]
+    },
+    "hand-metal": {
+      "component": "HandMetal",
+      "tags": [
+        "rock"
+      ]
+    },
+    "hand-platter": {
+      "component": "HandPlatter",
+      "tags": [
+        "waiter",
+        "waitress",
+        "restaurant",
+        "table service",
+        "served",
+        "dinner",
+        "dining",
+        "meal",
+        "course",
+        "luxury"
+      ]
+    },
+    "hand-truck": {
+      "component": "HandTruck",
+      "tags": [
+        "dolly",
+        "trolley",
+        "cart",
+        "delivery",
+        "moving",
+        "warehouse",
+        "logistics",
+        "shipping",
+        "package",
+        "transport",
+        "box",
+        "storage",
+        "packed",
+        "inventory",
+        "tracking",
+        "order",
+        "product",
+        "barrow",
+        "cargo",
+        "freight",
+        "hauling",
+        "loading",
+        "unloading"
+      ]
+    },
+    "handbag": {
+      "component": "Handbag",
+      "tags": [
+        "bag",
+        "baggage",
+        "carry",
+        "clutch",
+        "fashion",
+        "luggage",
+        "purse",
+        "tote",
+        "travel"
+      ]
+    },
+    "handle-bottom-right": {
+      "component": "HandleBottomRight",
+      "tags": [
+        "position",
+        "placement",
+        "bottom",
+        "bottommost",
+        "bottom edge",
+        "lower edge",
+        "lower",
+        "below",
+        "vertical",
+        "block",
+        "y",
+        "y-axis",
+        "right",
+        "right edge",
+        "rightmost",
+        "right side",
+        "horizontal",
+        "inline",
+        "x",
+        "x-axis",
+        "mouse",
+        "grab",
+        "handle",
+        "move",
+        "drag",
+        "resize",
+        "corner"
+      ]
+    },
+    "hands-folded": {
+      "component": "HandsFolded",
+      "tags": [
+        "prayer",
+        "namaste",
+        "anjali mudra",
+        "blessing",
+        "worship",
+        "spiritual",
+        "religious",
+        "please",
+        "thanks",
+        "thank you",
+        "gratitude",
+        "greeting",
+        "respect",
+        "begging",
+        "faith",
+        "meditation",
+        "mindfulness"
+      ]
+    },
+    "handshake": {
+      "component": "Handshake",
+      "tags": [
+        "agreement",
+        "partnership",
+        "deal",
+        "business",
+        "assistance",
+        "cooperation",
+        "friendship",
+        "union",
+        "terms"
+      ]
+    },
+    "hard-drive": {
+      "component": "HardDrive",
+      "tags": [
+        "computer",
+        "server",
+        "memory",
+        "data",
+        "ssd",
+        "disk",
+        "hard disk",
+        "storage",
+        "hardware",
+        "backup",
+        "media"
+      ]
+    },
+    "hard-drive-download": {
+      "component": "HardDriveDownload",
+      "tags": [
+        "computer",
+        "server",
+        "memory",
+        "data",
+        "ssd",
+        "disk",
+        "hard disk",
+        "storage",
+        "hardware",
+        "backup",
+        "media",
+        "import",
+        "export",
+        "save",
+        "pull",
+        "install",
+        "installation"
+      ]
+    },
+    "hard-drive-upload": {
+      "component": "HardDriveUpload",
+      "tags": [
+        "computer",
+        "server",
+        "memory",
+        "data",
+        "ssd",
+        "disk",
+        "hard disk",
+        "storage",
+        "hardware",
+        "backup",
+        "media",
+        "file",
+        "save"
+      ]
+    },
+    "hard-hat": {
+      "component": "HardHat",
+      "tags": [
+        "helmet",
+        "construction",
+        "safety"
+      ]
+    },
+    "hash": {
+      "component": "Hash",
+      "tags": [
+        "hashtag",
+        "number",
+        "pound"
+      ]
+    },
+    "hat-glasses": {
+      "component": "HatGlasses",
+      "tags": [
+        "incognito",
+        "disguise",
+        "costume",
+        "masked",
+        "anonymous",
+        "anonymity",
+        "privacy",
+        "private browsing",
+        "stealth",
+        "hidden",
+        "undercover",
+        "cloak",
+        "invisible",
+        "ghost",
+        "spy",
+        "agent",
+        "detective",
+        "identity",
+        "cap",
+        "fedora",
+        "spectacles",
+        "shades",
+        "sunglasses",
+        "eyewear"
+      ]
+    },
+    "haze": {
+      "component": "Haze",
+      "tags": [
+        "mist",
+        "fog"
+      ]
+    },
+    "hd": {
+      "component": "Hd",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "tv",
+        "resolution",
+        "video",
+        "high definition",
+        "720p",
+        "1080p"
+      ]
+    },
+    "hdmi-port": {
+      "component": "HdmiPort",
+      "tags": [
+        "socket",
+        "plug",
+        "slot",
+        "controller",
+        "connector",
+        "interface",
+        "console",
+        "signal",
+        "audio",
+        "video",
+        "visual",
+        "av",
+        "data",
+        "input",
+        "output"
+      ]
+    },
+    "heading-1": {
+      "component": "Heading1",
+      "tags": [
+        "html",
+        "markup",
+        "markdown",
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "heading",
+        "hospital",
+        "hydrogen",
+        "chemistry",
+        "hour",
+        "time",
+        "height",
+        "measurement",
+        "digit",
+        "number",
+        "numeral",
+        "numeric",
+        "numerical",
+        "h1"
+      ]
+    },
+    "heading-2": {
+      "component": "Heading2",
+      "tags": [
+        "html",
+        "markup",
+        "markdown",
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "heading",
+        "hospital",
+        "hydrogen",
+        "chemistry",
+        "hour",
+        "time",
+        "height",
+        "measurement",
+        "digit",
+        "number",
+        "numeral",
+        "numeric",
+        "numerical",
+        "h2"
+      ]
+    },
+    "heading-3": {
+      "component": "Heading3",
+      "tags": [
+        "html",
+        "markup",
+        "markdown",
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "heading",
+        "hospital",
+        "hydrogen",
+        "chemistry",
+        "hour",
+        "time",
+        "height",
+        "measurement",
+        "digit",
+        "number",
+        "numeral",
+        "numeric",
+        "numerical",
+        "h3"
+      ]
+    },
+    "heading-4": {
+      "component": "Heading4",
+      "tags": [
+        "html",
+        "markup",
+        "markdown",
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "heading",
+        "hospital",
+        "hydrogen",
+        "chemistry",
+        "hour",
+        "time",
+        "height",
+        "measurement",
+        "digit",
+        "number",
+        "numeral",
+        "numeric",
+        "numerical",
+        "h4"
+      ]
+    },
+    "heading-5": {
+      "component": "Heading5",
+      "tags": [
+        "html",
+        "markup",
+        "markdown",
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "heading",
+        "hospital",
+        "hydrogen",
+        "chemistry",
+        "hour",
+        "time",
+        "height",
+        "measurement",
+        "digit",
+        "number",
+        "numeral",
+        "numeric",
+        "numerical",
+        "h5"
+      ]
+    },
+    "heading-6": {
+      "component": "Heading6",
+      "tags": [
+        "html",
+        "markup",
+        "markdown",
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "heading",
+        "hospital",
+        "hydrogen",
+        "chemistry",
+        "hour",
+        "time",
+        "height",
+        "measurement",
+        "digit",
+        "number",
+        "numeral",
+        "numeric",
+        "numerical",
+        "h6"
+      ]
+    },
+    "headphone-off": {
+      "component": "HeadphoneOff",
+      "tags": [
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "music",
+        "audio",
+        "sound",
+        "mute"
+      ]
+    },
+    "headphones": {
+      "component": "Headphones",
+      "tags": [
+        "music",
+        "audio",
+        "sound"
+      ]
+    },
+    "headset": {
+      "component": "Headset",
+      "tags": [
+        "music",
+        "audio",
+        "sound",
+        "gaming",
+        "headphones",
+        "headset",
+        "call",
+        "center",
+        "phone",
+        "telephone",
+        "voip",
+        "video",
+        "customer service",
+        "customer support",
+        "helpdesk"
+      ]
+    },
+    "heart": {
+      "component": "Heart",
+      "tags": [
+        "favorite",
+        "favourite",
+        "like",
+        "love",
+        "save",
+        "wishlist",
+        "reaction",
+        "health",
+        "emotion",
+        "suit",
+        "playing",
+        "cards"
+      ]
+    },
+    "heart-crack": {
+      "component": "HeartCrack",
+      "tags": [
+        "heartbreak",
+        "sadness",
+        "emotion"
+      ]
+    },
+    "heart-handshake": {
+      "component": "HeartHandshake",
+      "tags": [
+        "agreement",
+        "charity",
+        "help",
+        "deal",
+        "terms",
+        "emotion",
+        "together",
+        "handshake",
+        "insurance"
+      ]
+    },
+    "heart-minus": {
+      "component": "HeartMinus",
+      "tags": [
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "unlike",
+        "unfavorite",
+        "damage"
+      ]
+    },
+    "heart-off": {
+      "component": "HeartOff",
+      "tags": [
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "unlike",
+        "dislike",
+        "hate",
+        "emotion"
+      ]
+    },
+    "heart-plus": {
+      "component": "HeartPlus",
+      "tags": [
+        "favorite",
+        "favourite",
+        "like",
+        "love",
+        "save",
+        "wishlist",
+        "reaction",
+        "health",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "support"
+      ]
+    },
+    "heart-pulse": {
+      "component": "HeartPulse",
+      "tags": [
+        "heartbeat",
+        "pulse",
+        "health",
+        "medical",
+        "blood pressure",
+        "cardiac",
+        "systole",
+        "diastole"
+      ]
+    },
+    "heart-x": {
+      "component": "HeartX",
+      "tags": [
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error",
+        "unlike",
+        "unfavorite"
+      ]
+    },
+    "heater": {
+      "component": "Heater",
+      "tags": [
+        "heating",
+        "warmth",
+        "comfort",
+        "fire",
+        "stove",
+        "electric",
+        "electronics",
+        "amenities"
+      ]
+    },
+    "helicopter": {
+      "component": "Helicopter",
+      "tags": [
+        "transport",
+        "flying",
+        "rotor",
+        "aviation",
+        "helipad",
+        "gear",
+        "flyer",
+        "technology",
+        "helicopter",
+        "aircraft",
+        "vehicle"
+      ]
+    },
+    "hexagon": {
+      "component": "Hexagon",
+      "tags": [
+        "shape",
+        "node.js",
+        "logo"
+      ]
+    },
+    "highlighter": {
+      "component": "Highlighter",
+      "tags": [
+        "mark",
+        "text"
+      ]
+    },
+    "hiking-stick": {
+      "component": "HikingStick",
+      "tags": [
+        "hiking",
+        "walking",
+        "stick",
+        "trekking",
+        "trail",
+        "pole",
+        "backpacking",
+        "outdoors",
+        "mountains"
+      ]
+    },
+    "hockey-stick": {
+      "component": "HockeyStick",
+      "tags": [
+        "sport",
+        "campus",
+        "puck",
+        "athlete",
+        "ice",
+        "player",
+        "goal",
+        "cricket",
+        "bat",
+        "sports",
+        "game",
+        "equipment",
+        "stick",
+        "ball",
+        "match",
+        "play"
+      ],
+      "aliases": [
+        "ice-hockey"
+      ]
+    },
+    "hole": {
+      "component": "Hole",
+      "tags": [
+        "opening",
+        "cavity",
+        "pit",
+        "void",
+        "tunnel",
+        "portal",
+        "bore",
+        "aperture",
+        "cutout",
+        "pothole",
+        "drilling",
+        "3d",
+        "cad",
+        "terrain",
+        "hazard"
+      ]
+    },
+    "hop": {
+      "component": "Hop",
+      "tags": [
+        "beer",
+        "brewery",
+        "drink"
+      ]
+    },
+    "hop-off": {
+      "component": "HopOff",
+      "tags": [
+        "beer",
+        "brewery",
+        "drink",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "hop free",
+        "allergy",
+        "intolerance",
+        "diet"
+      ]
+    },
+    "hospital": {
+      "component": "Hospital",
+      "tags": [
+        "infirmary",
+        "sanatorium",
+        "healthcare",
+        "doctor",
+        "hospice",
+        "clinic",
+        "emergency room",
+        "ward",
+        "building",
+        "medical",
+        "vet",
+        "sick",
+        "patient"
+      ]
+    },
+    "hot-air-balloon": {
+      "component": "HotAirBalloon",
+      "tags": [
+        "aircraft",
+        "flight",
+        "adventure",
+        "travel",
+        "sky",
+        "celebration",
+        "festive"
+      ]
+    },
+    "hotel": {
+      "component": "Hotel",
+      "tags": [
+        "building",
+        "hostel",
+        "motel",
+        "inn"
+      ]
+    },
+    "hourglass": {
+      "component": "Hourglass",
+      "tags": [
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "sandglass"
+      ]
+    },
+    "hourglass-cog": {
+      "component": "HourglassCog",
+      "tags": [
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "sandglass",
+        "cog",
+        "cogwheel",
+        "gear",
+        "pinion",
+        "sprocket",
+        "settings",
+        "configuration",
+        "preferences",
+        "options",
+        "customization",
+        "controls",
+        "control panel",
+        "edit",
+        "tools",
+        "countdown",
+        "timeout",
+        "expiration"
+      ]
+    },
+    "house": {
+      "component": "House",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage"
+      ],
+      "aliases": [
+        "home"
+      ]
+    },
+    "house-arrow-left": {
+      "component": "HouseArrowLeft",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage",
+        "direction",
+        "movement",
+        "horizontal",
+        "leftward",
+        "leftwards",
+        "west",
+        "enter",
+        "entry",
+        "check-in",
+        "arrival",
+        "ingress",
+        "sign in",
+        "automation",
+        "check in",
+        "arriving",
+        "sign-in",
+        "signin",
+        "login",
+        "presence",
+        "presence detection",
+        "smart home",
+        "iot",
+        "geofencing",
+        "access",
+        "welcome"
+      ]
+    },
+    "house-arrow-right": {
+      "component": "HouseArrowRight",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage",
+        "direction",
+        "movement",
+        "horizontal",
+        "rightward",
+        "rightwards",
+        "east",
+        "exit",
+        "checkout",
+        "departure",
+        "egress",
+        "sign out",
+        "automation",
+        "rental",
+        "booking",
+        "vacating",
+        "move-out",
+        "guest",
+        "tenant",
+        "property management",
+        "presence detection",
+        "away mode",
+        "security",
+        "logout"
+      ]
+    },
+    "house-cog": {
+      "component": "HouseCog",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage",
+        "cog",
+        "cogwheel",
+        "gear",
+        "pinion",
+        "sprocket",
+        "settings",
+        "configuration",
+        "preferences",
+        "options",
+        "customization",
+        "controls",
+        "control panel",
+        "edit",
+        "tools",
+        "property",
+        "automation"
+      ]
+    },
+    "house-heart": {
+      "component": "HouseHeart",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage",
+        "favorite",
+        "favourite",
+        "like",
+        "love",
+        "save",
+        "wishlist",
+        "reaction",
+        "health",
+        "home sweet home",
+        "abode",
+        "healthy living",
+        "lifestyle"
+      ]
+    },
+    "house-plug": {
+      "component": "HousePlug",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage",
+        "autarky",
+        "energy"
+      ]
+    },
+    "house-plus": {
+      "component": "HousePlus",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "medical"
+      ]
+    },
+    "house-plus-center": {
+      "component": "HousePlusCenter",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "center",
+        "centre",
+        "middle",
+        "house",
+        "medical",
+        "health",
+        "clinic",
+        "healthcare",
+        "cross",
+        "first aid",
+        "doctor",
+        "home care",
+        "home visit",
+        "telemedicine",
+        "remote care"
+      ]
+    },
+    "house-wifi": {
+      "component": "HouseWifi",
+      "tags": [
+        "home",
+        "living",
+        "building",
+        "residence",
+        "architecture",
+        "homepage",
+        "connection",
+        "signal",
+        "wireless",
+        "network",
+        "connectivity"
+      ]
+    },
+    "houses": {
+      "component": "Houses",
+      "tags": [
+        "homes",
+        "housing",
+        "estate",
+        "living",
+        "buildings",
+        "development",
+        "residences",
+        "residential",
+        "village",
+        "neighbourhood",
+        "accommodation",
+        "community",
+        "dwellings",
+        "architecture"
       ]
     }
   }
