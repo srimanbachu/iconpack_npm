@@ -18,7 +18,7 @@ export function generate({ icons, aliases, brand, pkgDir, write }) {
       join(gen, 'icons', `${icon.name}.ts`),
       `import type { IconData } from '../../types.js';\n\n` +
         `/** ${icon.name}${icon.tags.length ? ` - ${icon.tags.slice(0, 8).join(', ')}` : ''} */\n` +
-        `const ${icon.component}: IconData = ${literal({ name: icon.name, fill: icon.fill, stroke: icon.stroke })};\n\n` +
+        `const ${icon.component}: IconData = ${literal({ name: icon.name, palette: icon.palette, fill: icon.fill, stroke: icon.stroke })};\n\n` +
         `export default ${icon.component};\n`,
     );
   }
