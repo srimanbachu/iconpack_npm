@@ -1,7 +1,6 @@
 # My Icons
 
-2,181 line icons with a soft duotone body and colours that suit what they
-depict, for React, Vue, Svelte, Angular and plain SVG, plus a Next.js site to
+2,181 line icons in colours that suit what they depict, for React, Vue, Svelte, Angular and plain SVG, plus a Next.js site to
 browse and copy them.
 
 ## The signature
@@ -12,9 +11,12 @@ from the hand-made references in [`references/`](references):
 | | Lucide | Signature |
 | --- | --- | --- |
 | Stroke | 2 on a 24px grid | **1.25** on a 24px grid |
-| Closed shapes | outline only | **duotone fill**: the stroke colour tinted 54% toward white, drawn beneath the line work |
-| Open shapes | lines | lines (unchanged) |
+| Fill | none | none: the coloured stroke carries the icon |
 | Colour | `currentColor` | **character colours**: a cup is light brown, a leaf green, an alarm red |
+
+One set of colours serves both light and dark backgrounds: every tone has at
+least 2.9:1 contrast on white and 6.8:1 on black (ice, the snowflake
+reference, is the lightest at 1.8:1 on white).
 
 ### Character colours
 
@@ -32,14 +34,12 @@ from a soft palette of 15 tones, chosen in this order:
 5. the subject word: `coffee`, `cup` → light brown; `leaf` → green; `alarm` → red;
 6. the icon it extends, then its Lucide category, then neutral stone.
 
-Every tone is dark enough that details drawn over its own fill (a face's eyes,
-a tick inside a bookmark) keep at least 1.85:1 contrast with that fill.
-
 Pass `color` to any component for a one-colour icon (`color="currentColor"`
-follows the text colour, with the fill at 46%).
+follows the text colour).
 
-`npm run test:references` rasterises both Figma references next to the
-generated icons and fails if they drift apart.
+`npm run test:references` rasterises both Figma references (body fill
+removed) next to the generated icons and fails if stroke geometry, weight or
+colour drift apart.
 
 ## Repository layout
 
@@ -71,7 +71,8 @@ npm run build             # packages + production site build
 ### Editing icons
 
 ```sh
-# 1. Draw in Figma on a 40x40 frame: solid fill on bodies, stroke on line work
+# 1. Draw in Figma on a 40x40 frame with coloured strokes (a solid fill, if
+#    any, becomes an optional body layer for that one icon)
 # 2. Export the frame as SVG, then:
 npm run import-figma -- ~/Downloads/export.svg icon-name
 npm run icons:sync        # rewrite icons/ from Lucide + overrides
