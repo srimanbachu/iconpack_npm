@@ -5,8 +5,8 @@
 //
 // * Elements with a solid fill become the duotone fill layer.
 // * Elements with a stroke become line work (an element can be both).
-// * Hard-coded colours and stroke widths are dropped - they come from the
-//   component props at runtime.
+// * Colours are kept - they become the icon's character colours. Stroke
+//   widths are dropped (the signature 1.25 is applied everywhere).
 // * Square exports are scaled to 24. Cropped exports (e.g. a 33x34 group)
 //   are scaled by 24/--frame (default 40, the size the references use) and
 //   centred.
@@ -84,8 +84,9 @@ const visit = (nodes, inherited) => {
     if (!geo) continue;
     const hasFill = a.fill && a.fill !== 'none';
     const hasStroke = a.stroke && a.stroke !== 'none';
-    if (hasFill) fill.push([node.tag, geo]);
-    if (hasStroke || !hasFill) stroke.push([node.tag, geo]);
+    const hex = (v, fallback) => (typeof v === 'string' && v.startsWith('#') ? v.toUpperCase() : fallback);
+    if (hasFill) fill.push([node.tag, geo, hex(a.fill, '#D5D5D5')]);
+    if (hasStroke || !hasFill) stroke.push([node.tag, geo, hex(a.stroke, '#A4A4A4')]);
   }
 };
 visit(root.children, { fill: root.attrs.fill, stroke: root.attrs.stroke });
