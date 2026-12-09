@@ -6,7 +6,6 @@ import { createRequire } from 'node:module';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseSvg } from './svg.mjs';
-import { toSignature } from './transform.mjs';
 import { TONES, fillFor, elementTones } from './colors.mjs';
 
 const require = createRequire(import.meta.url);
@@ -106,13 +105,12 @@ export function loadSignatureIcon(name) {
   if (existsSync(override)) return parseSignatureSvg(readFileSync(override, 'utf8'));
   const node = lucideNodes[name];
   if (!node) throw new Error(`Unknown icon "${name}"`);
-  const { fill, stroke, fillSource } = toSignature(node);
   const { categories, base } = categoriesFor(name);
   const { tones, main } = elementTones(name, node, { categories, base });
-  const strokeColor = (i) => TONES[tones[i]];
+  // Line icons: coloured strokes only, no fill layer.
   return {
-    stroke: stroke.map(([tag, attrs], i) => [tag, attrs, strokeColor(i)]),
-    fill: fill.map(([tag, attrs], i) => [tag, attrs, fillFor(strokeColor(fillSource[i]))]),
+    stroke: node.map(([tag, attrs], i) => [tag, { ...attrs }, TONES[tones[i]]]),
+    fill: [],
     main: TONES[main],
   };
 }
