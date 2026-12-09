@@ -42,15 +42,15 @@ export class IconComponent implements OnChanges {
   @Input({ required: true }) icon!: IconData;
   /** Width and height in px. Default 24. */
   @Input() size?: number | string;
-  /** Stroke colour. Default `currentColor`. */
+  /** One colour for the whole icon (e.g. `currentColor`). Unset keeps the character colours. */
   @Input() color?: string;
   /** Stroke width on the 24px grid. Default 1.25. */
   @Input() strokeWidth?: number | string;
   /** Keep the stroke width constant in px regardless of `size`. */
   @Input({ transform: booleanAttribute }) absoluteStrokeWidth = false;
-  /** Colour of the duotone fill layer. Defaults to `color`. */
+  /** Colour of the duotone fill layer. Defaults to the icon's fills, or `color`. */
   @Input() fillColor?: string;
-  /** Opacity of the duotone fill layer; 0 for pure line icons. Default 0.46. */
+  /** Opacity of the duotone fill layer; 0 for pure line icons. Default 1 (0.46 with `color`). */
   @Input() fillOpacity?: number | string;
   /** Accessible name. Without it the icon is hidden from assistive tech. */
   @Input() label?: string;
