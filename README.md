@@ -14,9 +14,12 @@ from the hand-made references in [`references/`](references):
 | Fill | none | none: the coloured stroke carries the icon |
 | Colour | `currentColor` | **character colours**: a cup is light brown, a leaf green, an alarm red |
 
-One set of colours serves both light and dark backgrounds: every tone has at
-least 2.9:1 contrast on white and 6.8:1 on black (ice, the snowflake
-reference, is the lightest at 1.8:1 on white).
+Every tone has two shades: a deep one for light backgrounds (>= 4.2:1 on
+white) and a soft, bright one for dark backgrounds (>= 6.8:1 on black, where
+the references live: chef hat `#A4A4A4`, snowflake `#82CBDF`). Icons draw
+both as CSS `light-dark()`, so a single icon switches with the page's
+`color-scheme`; `mode="light"` / `mode="dark"` pin one. The core package
+ships `svg/` (light) and `svg/dark/`.
 
 ### Character colours
 
