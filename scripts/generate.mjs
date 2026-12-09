@@ -12,6 +12,7 @@ import { dirname, join } from 'node:path';
 import { ROOT } from './lib/source.mjs';
 import { loadBrand } from './lib/brand.mjs';
 import { loadIconSet } from './lib/icon-set.mjs';
+import { readmeFor } from './lib/readme.mjs';
 
 const ALL = ['core', 'react', 'vue', 'svelte', 'angular'];
 const requested = process.argv.slice(2);
@@ -49,6 +50,7 @@ for (const target of ALL) {
   if (brand.repository) pkg.repository = { type: 'git', url: brand.repository, directory: mod.dir };
   writeJson(pkgFile, pkg);
   if (existsSync(join(ROOT, 'LICENSE'))) cpSync(join(ROOT, 'LICENSE'), join(pkgDir, 'LICENSE'));
+  writeFileSync(join(pkgDir, 'README.md'), readmeFor(target, brand, set.icons.length));
 
   if (!targets.includes(target)) continue;
   const t0 = Date.now();
