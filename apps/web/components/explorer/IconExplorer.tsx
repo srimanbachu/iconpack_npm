@@ -1,15 +1,16 @@
 'use client';
 
-import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
-import { catalog, catalogByName, search } from '@/lib/catalog';
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import { browse, catalog, catalogByName, categoryById, SORTS, type SortKey } from '@/lib/catalog';
 import { copyText, downloadPng, downloadSvg } from '@/lib/browser';
-import { COPIED_LABEL, COPY_ACTIONS, DEFAULT_SETTINGS, snippet, type IconSettings, type SnippetKind } from '@/lib/snippets';
+import { toSvg } from '@/lib/generated/packages';
+import { COPIED_LABEL, COPY_ACTIONS, snippet, type IconStyle, type SnippetKind } from '@/lib/snippets';
 import { CopyMenu, type MenuItem } from '../CopyMenu';
 import { useToast } from '../Toast';
 import { UiIcon } from '../UiIcon';
-import { Controls } from './Controls';
-import { IconDetail } from './IconDetail';
+import { IconDialog } from './IconDialog';
 import { IconGrid } from './IconGrid';
+import { Sidebar } from './Sidebar';
 import styles from './IconExplorer.module.css';
 
 const MENU_ITEMS: MenuItem[] = [
@@ -18,9 +19,10 @@ const MENU_ITEMS: MenuItem[] = [
   { id: 'download-svg', label: 'Download SVG' },
 ];
 
-/** Below this width the detail panel overlays the grid instead of sitting beside it. */
-const OVERLAY_QUERY = '(max-width: 1180px)';
+/** Icons shown at first, and added by each "Show more". */
+const PAGE = 96;
 const number = new Intl.NumberFormat('en-US');
+const isSort = (v: string | null): v is SortKey => SORTS.some((s) => s.id === v);
 
 interface MenuState {
   name: string;
@@ -32,107 +34,94 @@ export function IconExplorer() {
   const toast = useToast();
   const [query, setQuery] = useState('');
   const deferredQuery = useDeferredValue(query);
-  const results = useMemo(() => search(deferredQuery), [deferredQuery]);
-  const [settings, setSettings] = useState<IconSettings>(DEFAULT_SETTINGS);
+  const [category, setCategory] = useState<string | null>(null);
+  const [sort, setSort] = useState<SortKey>('best');
+  const [visible, setVisible] = useState(PAGE);
+  const [style, setStyle] = useState<IconStyle>('color');
   const [selected, setSelected] = useState<string | null>(null);
   const [focusName, setFocusName] = useState<string | null>(null);
   const [menu, setMenu] = useState<MenuState | null>(null);
-  const [controlsOpen, setControlsOpen] = useState(false);
   const searchRef = useRef<HTMLInputElement>(null);
-  const panelHeadingRef = useRef<HTMLDivElement>(null);
-  const entry = selected ? catalogByName.get(selected) ?? null : null;
+  const topRef = useRef<HTMLDivElement>(null);
 
-  // Restore ?icon= and ?q= so links to an icon are shareable.
+  const results = useMemo(() => browse({ query: deferredQuery, category, sort }), [deferredQuery, category, sort]);
+  const shown = results.slice(0, visible);
+  const entry = selected ? (catalogByName.get(selected) ?? null) : null;
+
+  // Restore ?q= ?type= ?sort= ?icon= so views and icons are shareable.
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const q = params.get('q');
+    const type = params.get('type');
+    const s = params.get('sort');
     const icon = params.get('icon');
     if (q) setQuery(q);
+    if (type && categoryById.has(type)) setCategory(type);
+    if (isSort(s)) setSort(s);
     if (icon && catalogByName.has(icon)) {
       setSelected(icon);
       setFocusName(icon);
-      requestAnimationFrame(() => document.getElementById(`icon-${icon}`)?.scrollIntoView({ block: 'center' }));
     }
   }, []);
 
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
+    const params = new URLSearchParams();
     if (deferredQuery) params.set('q', deferredQuery);
-    else params.delete('q');
+    if (category) params.set('type', category);
+    if (sort !== 'best') params.set('sort', sort);
     if (selected) params.set('icon', selected);
-    else params.delete('icon');
     const qs = params.toString();
-    window.history.replaceState(null, '', `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash}`);
-  }, [deferredQuery, selected]);
+    window.history.replaceState(null, '', `${window.location.pathname}${qs ? `?${qs}` : ''}`);
+  }, [deferredQuery, category, sort, selected]);
 
-  // A new search while scrolled deep into the grid jumps back to the top
-  // of the results so the first matches are visible.
-  const sectionRef = useRef<HTMLElement>(null);
-  const lastQuery = useRef(deferredQuery);
+  // A new view starts at the first page, scrolled to the top of the results.
+  const viewKey = `${deferredQuery}|${category}|${sort}`;
+  const lastView = useRef(viewKey);
   useEffect(() => {
-    if (lastQuery.current === deferredQuery) return;
-    lastQuery.current = deferredQuery;
-    const section = sectionRef.current;
-    if (section && section.getBoundingClientRect().top < 0) {
-      section.scrollIntoView({ block: 'start' });
-    }
-  }, [deferredQuery]);
+    if (lastView.current === viewKey) return;
+    lastView.current = viewKey;
+    setVisible(PAGE);
+    const top = topRef.current;
+    if (top && top.getBoundingClientRect().top < 0) top.scrollIntoView({ block: 'start' });
+  }, [viewKey]);
 
-  const select = useCallback((name: string) => {
-    setSelected(name);
-    if (window.matchMedia(OVERLAY_QUERY).matches) {
-      requestAnimationFrame(() => panelHeadingRef.current?.focus());
-    }
-  }, []);
-
-  const closeDetail = useCallback(() => {
-    const name = selected;
-    setSelected(null);
-    if (name) document.getElementById(`icon-${name}`)?.focus({ preventScroll: true });
-  }, [selected]);
-
-  // "/" focuses search; Escape closes the detail panel.
+  // "/" focuses search.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      const target = e.target as HTMLElement;
-      const typing = target.closest('input, textarea, select, [contenteditable="true"]');
+      const typing = (e.target as HTMLElement).closest('input, textarea, select, [contenteditable="true"], dialog');
       if (e.key === '/' && !typing && !e.metaKey && !e.ctrlKey) {
         e.preventDefault();
         searchRef.current?.focus();
         searchRef.current?.select();
-      } else if (e.key === 'Escape' && !menu && selected && !typing) {
-        closeDetail();
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [menu, selected, closeDetail]);
+  }, []);
 
   const copy = useCallback(
     async (name: string, kind: SnippetKind) => {
       const item = catalogByName.get(name);
       if (!item) return;
-      const ok = await copyText(snippet(kind, item.data, item.component, settings));
+      const ok = await copyText(snippet(kind, item.data, item.component, style));
       toast(ok ? `Copied ${COPIED_LABEL[kind]}` : 'Copy failed - try again or use Download SVG', ok ? 'success' : 'error');
     },
-    [settings, toast],
+    [style, toast],
   );
 
   const download = useCallback(
     async (name: string, format: 'svg' | 'png') => {
       const item = catalogByName.get(name);
       if (!item) return;
-      const svg = snippet('svg', item.data, item.component, settings);
-      if (format === 'svg') downloadSvg(`${name}.svg`, svg);
+      if (format === 'svg') downloadSvg(`${name}.svg`, snippet('svg', item.data, item.component, style));
       else {
-        // PNGs need a concrete colour; currentColor would render black.
-        const color = settings.color === 'currentColor' ? '#D5D5D5' : settings.color;
-        const pngSvg = snippet('svg', item.data, item.component, { ...settings, color });
-        await downloadPng(`${name}.png`, pngSvg, settings.size * 4);
+        // A PNG needs a concrete colour: one-colour icons use the text colour.
+        const color = style === 'mono' ? getComputedStyle(document.body).color : undefined;
+        await downloadPng(`${name}.png`, toSvg(item.data, { size: 256, color }), 256);
       }
       toast(`Downloaded ${name}.${format}`);
     },
-    [settings, toast],
+    [style, toast],
   );
 
   const openMenu = useCallback((name: string, position: { x: number; y: number }) => {
@@ -154,120 +143,138 @@ export function IconExplorer() {
     else copy(menu.name, id as SnippetKind);
   };
 
-  const gridVars = {
-    '--icon-size': `${settings.size}px`,
-    '--icon-stroke': settings.strokeWidth,
-    '--icon-fill': settings.fillOpacity,
-    ...(settings.color !== 'currentColor' ? { '--icon-color': settings.color } : {}),
-  } as CSSProperties;
+  const pickCategory = useCallback((id: string | null) => setCategory(id), []);
 
-  const summary = deferredQuery.trim()
-    ? `${number.format(results.length)} ${results.length === 1 ? 'icon' : 'icons'} for “${deferredQuery.trim()}”`
-    : `${number.format(catalog.length)} icons`;
+  // Deep link to an icon beyond the first page: show enough to include it.
+  useEffect(() => {
+    if (!selected) return;
+    const i = results.findIndex((e) => e.name === selected);
+    if (i >= visible) setVisible(Math.ceil((i + 1) / PAGE) * PAGE);
+  }, [selected, results, visible]);
+
+  const showMore = () => {
+    const firstNew = results[visible]?.name;
+    setVisible((v) => v + PAGE);
+    // Move focus to the first newly shown icon so keyboard users continue there.
+    if (firstNew) {
+      setFocusName(firstNew);
+      requestAnimationFrame(() => document.getElementById(`icon-${firstNew}`)?.focus({ preventScroll: true }));
+    }
+  };
+
+  const title = category ? categoryById.get(category)!.title : 'All icons';
+  const q = deferredQuery.trim();
 
   return (
-    <section ref={sectionRef} id="icons" className={styles.explorer} aria-label="Icon explorer">
-      <div className={styles.toolbar}>
-        <div className={styles.search}>
-          <label htmlFor="icon-search" className="visually-hidden">
-            Search icons
+    <div className={styles.layout}>
+      <Sidebar current={category} onChange={pickCategory} />
+
+      <section className={styles.main} aria-labelledby="results-heading">
+        <div ref={topRef} className={styles.toolbar}>
+          <div className={styles.search}>
+            <label htmlFor="icon-search" className="visually-hidden">
+              Search icons
+            </label>
+            <UiIcon name="Search" size={18} className={styles.searchIcon} />
+            <input
+              ref={searchRef}
+              id="icon-search"
+              type="search"
+              placeholder={`Search ${number.format(catalog.length)} icons`}
+              autoComplete="off"
+              spellCheck={false}
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'Escape' && query) {
+                  e.stopPropagation();
+                  setQuery('');
+                }
+              }}
+              className={styles.searchInput}
+            />
+            <kbd className={styles.kbd} aria-hidden="true">
+              /
+            </kbd>
+          </div>
+          <label className={styles.sort}>
+            <span>Sort</span>
+            <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
+              {SORTS.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.label}
+                </option>
+              ))}
+            </select>
+            <UiIcon name="ChevronDown" size={14} className={styles.sortChevron} />
           </label>
-          <UiIcon name="Search" size={18} className={styles.searchIcon} />
-          <input
-            ref={searchRef}
-            id="icon-search"
-            type="search"
-            placeholder="Search icons, e.g. chef, arrow, file"
-            autoComplete="off"
-            spellCheck={false}
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === 'Escape' && query) {
-                e.stopPropagation();
-                setQuery('');
-              }
-            }}
-            className={styles.searchInput}
-          />
-          <kbd className={styles.kbd} aria-hidden="true">
-            /
-          </kbd>
         </div>
-        <p className={styles.count} aria-live="polite">
-          {summary}
-        </p>
-        <button
-          type="button"
-          className={`btn ${styles.customizeToggle}`}
-          aria-expanded={controlsOpen}
-          aria-controls="customize-panel"
-          onClick={() => setControlsOpen((o) => !o)}
-        >
-          <UiIcon name="SlidersHorizontal" size={16} />
-          Customize
-        </button>
-      </div>
 
-      <div className={styles.layout} data-has-detail={entry ? true : undefined} style={gridVars}>
-        <aside id="customize-panel" className={styles.sidebar} data-open={controlsOpen || undefined}>
-          <Controls settings={settings} onChange={setSettings} />
-        </aside>
+        <div className={styles.heading}>
+          <h1 id="results-heading" className={styles.title}>
+            {title}
+          </h1>
+          <p className={styles.count} aria-live="polite">
+            {q
+              ? `${number.format(results.length)} ${results.length === 1 ? 'match' : 'matches'} for “${q}”`
+              : `${number.format(results.length)} icons`}
+          </p>
+        </div>
 
-        <div className={styles.results}>
-          {results.length > 0 ? (
+        {results.length > 0 ? (
+          <>
             <IconGrid
-              entries={results}
+              entries={shown}
               selected={selected}
               focusName={focusName}
-              onSelect={select}
+              onSelect={setSelected}
               onFocusName={setFocusName}
               onContextMenu={openMenu}
             />
-          ) : (
-            <div className={styles.empty}>
-              <UiIcon name="SearchX" size={32} />
-              <p>
-                No icons match <strong>“{deferredQuery.trim()}”</strong>.
+            <div className={styles.more}>
+              <p className={styles.count}>
+                Showing {number.format(shown.length)} of {number.format(results.length)}
               </p>
-              <p className={styles.emptyHint}>Try a broader word such as “arrow”, “file” or “user”.</p>
+              {shown.length < results.length && (
+                <button type="button" className="btn" onClick={showMore}>
+                  Show more
+                  <UiIcon name="ChevronDown" size={16} />
+                </button>
+              )}
+            </div>
+          </>
+        ) : (
+          <div className={styles.empty}>
+            <UiIcon name="SearchX" size={32} />
+            <p>
+              No icons match <strong>“{q}”</strong>
+              {category ? ` in ${title}` : ''}.
+            </p>
+            <div className={styles.emptyActions}>
               <button type="button" className="btn" onClick={() => setQuery('')}>
                 Clear search
               </button>
+              {category && (
+                <button type="button" className="btn btn-ghost" onClick={() => setCategory(null)}>
+                  Search all icons
+                </button>
+              )}
             </div>
-          )}
-        </div>
+          </div>
+        )}
+      </section>
 
-        <aside
-          className={styles.panel}
-          data-open={entry ? true : undefined}
-          aria-labelledby={entry ? 'detail-heading' : undefined}
-          aria-label={entry ? undefined : 'Icon details'}
-        >
-          {entry ? (
-            <div ref={panelHeadingRef} tabIndex={-1} className={styles.panelInner}>
-              <IconDetail
-                entry={entry}
-                settings={settings}
-                onClose={closeDetail}
-                onCopy={(kind) => copy(entry.name, kind)}
-                onDownload={(format) => download(entry.name, format)}
-                onOpenMenu={(anchor) => {
-                  const r = anchor.getBoundingClientRect();
-                  openMenu(entry.name, { x: r.left, y: r.bottom + 6 });
-                }}
-              />
-            </div>
-          ) : (
-            <div className={styles.placeholder}>
-              <UiIcon name="MousePointerClick" size={28} />
-              <p>Select an icon to preview it and copy it for your framework.</p>
-              <p className={styles.emptyHint}>Right-click any icon for quick copy.</p>
-            </div>
-          )}
-        </aside>
-        {entry && <button type="button" className={styles.scrim} aria-label="Close icon details" onClick={closeDetail} tabIndex={-1} />}
-      </div>
+      {entry && (
+        <IconDialog
+          key={entry.name}
+          entry={entry}
+          style={style}
+          onStyleChange={setStyle}
+          onClose={() => setSelected(null)}
+          onCopy={(kind) => copy(entry.name, kind)}
+          onDownload={(format) => download(entry.name, format)}
+        />
+      )}
 
       {menu && (
         <CopyMenu
@@ -278,6 +285,6 @@ export function IconExplorer() {
           onClose={closeMenu}
         />
       )}
-    </section>
+    </div>
   );
 }
