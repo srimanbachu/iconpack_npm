@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 1060,
+  "count": 1190,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -23867,6 +23867,2622 @@
         "crossed out",
         "diagonal line",
         "unkeys"
+      ]
+    },
+    "lambda": {
+      "component": "Lambda",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "greek",
+        "symbol",
+        "math",
+        "function",
+        "programming",
+        "serverless",
+        "anonymous",
+        "functional",
+        "cloud",
+        "wavelength",
+        "calculus",
+        "linear algebra"
+      ]
+    },
+    "lamp": {
+      "component": "Lamp",
+      "tags": [
+        "lighting",
+        "household",
+        "home",
+        "furniture"
+      ]
+    },
+    "lamp-ceiling": {
+      "component": "LampCeiling",
+      "tags": [
+        "lighting",
+        "household",
+        "home",
+        "furniture"
+      ]
+    },
+    "lamp-desk": {
+      "component": "LampDesk",
+      "tags": [
+        "lighting",
+        "household",
+        "home",
+        "furniture",
+        "office",
+        "desk"
+      ]
+    },
+    "lamp-floor": {
+      "component": "LampFloor",
+      "tags": [
+        "lighting",
+        "household",
+        "home",
+        "furniture",
+        "floor"
+      ]
+    },
+    "lamp-wall-down": {
+      "component": "LampWallDown",
+      "tags": [
+        "lighting",
+        "household",
+        "home",
+        "furniture",
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "wall"
+      ]
+    },
+    "lamp-wall-up": {
+      "component": "LampWallUp",
+      "tags": [
+        "lighting",
+        "household",
+        "home",
+        "furniture",
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "wall"
+      ]
+    },
+    "land-plot": {
+      "component": "LandPlot",
+      "tags": [
+        "area",
+        "surface",
+        "square metres",
+        "allotment",
+        "parcel",
+        "property",
+        "plane",
+        "acres",
+        "measure",
+        "distance",
+        "isometric",
+        "flag",
+        "golf course",
+        "hole"
+      ]
+    },
+    "landmark": {
+      "component": "Landmark",
+      "tags": [
+        "bank",
+        "building",
+        "capitol",
+        "finance",
+        "money",
+        "museum",
+        "art gallery",
+        "hall",
+        "institute",
+        "pediment",
+        "portico",
+        "doric",
+        "columns",
+        "pillars",
+        "classical",
+        "architecture",
+        "government",
+        "institution",
+        "monument",
+        "site",
+        "history",
+        "historic",
+        "library",
+        "temple",
+        "ancient",
+        "structure",
+        "loan",
+        "lending"
+      ]
+    },
+    "languages": {
+      "component": "Languages",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "translate"
+      ]
+    },
+    "laptop": {
+      "component": "Laptop",
+      "tags": [
+        "computer",
+        "screen",
+        "remote"
+      ]
+    },
+    "laptop-minimal": {
+      "component": "LaptopMinimal",
+      "tags": [
+        "computer",
+        "screen",
+        "remote"
+      ],
+      "aliases": [
+        "laptop-2"
+      ]
+    },
+    "laptop-minimal-check": {
+      "component": "LaptopMinimalCheck",
+      "tags": [
+        "computer",
+        "screen",
+        "remote",
+        "checkmark",
+        "done",
+        "completed",
+        "finished",
+        "successful",
+        "confirmed",
+        "verified",
+        "validated",
+        "approved",
+        "accepted",
+        "correct",
+        "valid",
+        "ticked",
+        "task",
+        "todo",
+        "selected",
+        "okay",
+        "ok",
+        "enabled"
+      ]
+    },
+    "laser": {
+      "component": "Laser",
+      "tags": [
+        "annotation",
+        "beam",
+        "draw",
+        "guide",
+        "highlight",
+        "pointer",
+        "presentation",
+        "screen",
+        "spotlight",
+        "pointer device",
+        "projection"
+      ]
+    },
+    "lasso": {
+      "component": "Lasso",
+      "tags": [
+        "select",
+        "cursor"
+      ]
+    },
+    "lasso-select": {
+      "component": "LassoSelect",
+      "tags": [
+        "select",
+        "cursor"
+      ]
+    },
+    "layer-arrow-down": {
+      "component": "LayerArrowDown",
+      "tags": [
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "move back",
+        "backward",
+        "lower",
+        "demote",
+        "step back",
+        "behind",
+        "reorder",
+        "arrange",
+        "layer",
+        "layers",
+        "stack",
+        "stacking",
+        "z-index",
+        "depth",
+        "graphics",
+        "design"
+      ]
+    },
+    "layer-arrow-up": {
+      "component": "LayerArrowUp",
+      "tags": [
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "move forward",
+        "forward",
+        "raise",
+        "lift",
+        "promote",
+        "advance",
+        "step forward",
+        "reorder",
+        "arrange",
+        "stack",
+        "stacking",
+        "z-index",
+        "depth",
+        "graphics",
+        "design"
+      ]
+    },
+    "layers": {
+      "component": "Layers",
+      "tags": [
+        "stack",
+        "pile",
+        "pages",
+        "sheets",
+        "paperwork",
+        "copies",
+        "copy"
+      ],
+      "aliases": [
+        "layers-3"
+      ]
+    },
+    "layers-2": {
+      "component": "Layers2",
+      "tags": [
+        "stack",
+        "pile",
+        "pages",
+        "sheets",
+        "paperwork",
+        "copies",
+        "copy",
+        "duplicate",
+        "double",
+        "shortcuts"
+      ]
+    },
+    "layers-arrow-down": {
+      "component": "LayersArrowDown",
+      "tags": [
+        "stack",
+        "pile",
+        "pages",
+        "sheets",
+        "paperwork",
+        "copies",
+        "copy",
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "send to back",
+        "send backward",
+        "back",
+        "background",
+        "bottom",
+        "bottommost",
+        "lower",
+        "demote",
+        "behind",
+        "reorder",
+        "arrange",
+        "stacking",
+        "z-index",
+        "depth",
+        "graphics",
+        "design"
+      ]
+    },
+    "layers-arrow-up": {
+      "component": "LayersArrowUp",
+      "tags": [
+        "stack",
+        "pile",
+        "pages",
+        "sheets",
+        "paperwork",
+        "copies",
+        "copy",
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "bring to front",
+        "bring forward",
+        "front",
+        "foreground",
+        "top",
+        "topmost",
+        "raise",
+        "lift",
+        "promote",
+        "reorder",
+        "arrange",
+        "stacking",
+        "z-index",
+        "depth",
+        "graphics",
+        "design"
+      ]
+    },
+    "layers-minus": {
+      "component": "LayersMinus",
+      "tags": [
+        "stack",
+        "pile",
+        "pages",
+        "sheets",
+        "paperwork",
+        "copies",
+        "copy",
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "layers"
+      ]
+    },
+    "layers-plus": {
+      "component": "LayersPlus",
+      "tags": [
+        "stack",
+        "pile",
+        "pages",
+        "sheets",
+        "paperwork",
+        "copies",
+        "copy",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "layers",
+        "positive",
+        "upgrade"
+      ]
+    },
+    "layout-arrow-down": {
+      "component": "LayoutArrowDown",
+      "tags": [
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "layout",
+        "flex",
+        "flexbox",
+        "flex-direction",
+        "column",
+        "auto layout",
+        "arrange",
+        "order",
+        "flow",
+        "stack"
+      ]
+    },
+    "layout-arrow-right": {
+      "component": "LayoutArrowRight",
+      "tags": [
+        "direction",
+        "movement",
+        "horizontal",
+        "rightward",
+        "rightwards",
+        "east",
+        "layout",
+        "flex",
+        "flexbox",
+        "flex-direction",
+        "row",
+        "auto layout",
+        "arrange",
+        "order",
+        "flow",
+        "stack"
+      ]
+    },
+    "layout-dashboard": {
+      "component": "LayoutDashboard",
+      "tags": [
+        "masonry",
+        "brick"
+      ]
+    },
+    "layout-freeform": {
+      "component": "LayoutFreeform",
+      "tags": [
+        "layout",
+        "freeform",
+        "free",
+        "absolute",
+        "position",
+        "auto layout",
+        "unaligned",
+        "scattered",
+        "arrange",
+        "blocks",
+        "canvas",
+        "frame"
+      ]
+    },
+    "layout-grid": {
+      "component": "LayoutGrid",
+      "tags": [
+        "app",
+        "home",
+        "start",
+        "apps",
+        "menu",
+        "block",
+        "applications",
+        "collection",
+        "dashboard",
+        "overview",
+        "tiles",
+        "grid",
+        "matrix",
+        "launcher",
+        "widgets",
+        "ui",
+        "circles",
+        "shortcuts"
+      ]
+    },
+    "layout-grid-circles": {
+      "component": "LayoutGridCircles",
+      "tags": [
+        "app",
+        "home",
+        "start",
+        "apps",
+        "menu",
+        "block",
+        "applications",
+        "collection",
+        "dashboard",
+        "overview",
+        "tiles",
+        "grid",
+        "matrix",
+        "launcher",
+        "widgets",
+        "ui",
+        "circles",
+        "shortcuts",
+        "dot matrix",
+        "dots"
+      ]
+    },
+    "layout-grid-plus": {
+      "component": "LayoutGridPlus",
+      "tags": [
+        "app",
+        "home",
+        "start",
+        "apps",
+        "menu",
+        "block",
+        "applications",
+        "collection",
+        "dashboard",
+        "overview",
+        "tiles",
+        "grid",
+        "matrix",
+        "launcher",
+        "widgets",
+        "ui",
+        "circles",
+        "shortcuts",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "structure",
+        "rows",
+        "columns",
+        "expand",
+        "interface",
+        "design",
+        "section",
+        "widget",
+        "tile"
+      ]
+    },
+    "layout-list": {
+      "component": "LayoutList",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "todo",
+        "tasks",
+        "items",
+        "pending",
+        "image",
+        "photo"
+      ]
+    },
+    "layout-panel-left": {
+      "component": "LayoutPanelLeft",
+      "tags": [
+        "position",
+        "placement",
+        "left",
+        "left edge",
+        "leftmost",
+        "left side",
+        "horizontal",
+        "inline",
+        "x",
+        "x-axis",
+        "app",
+        "home",
+        "start",
+        "grid"
+      ]
+    },
+    "layout-panel-top": {
+      "component": "LayoutPanelTop",
+      "tags": [
+        "position",
+        "placement",
+        "top",
+        "topmost",
+        "top edge",
+        "upper edge",
+        "upper",
+        "above",
+        "vertical",
+        "block",
+        "y",
+        "y-axis",
+        "window",
+        "webpage",
+        "section",
+        "grid",
+        "template",
+        "structure"
+      ]
+    },
+    "layout-template": {
+      "component": "LayoutTemplate",
+      "tags": [
+        "window",
+        "webpage",
+        "block",
+        "section"
+      ]
+    },
+    "leaf": {
+      "component": "Leaf",
+      "tags": [
+        "sustainability",
+        "nature",
+        "energy",
+        "plant",
+        "autumn"
+      ]
+    },
+    "leafy-green": {
+      "component": "LeafyGreen",
+      "tags": [
+        "salad",
+        "lettuce",
+        "vegetable",
+        "chard",
+        "cabbage",
+        "bok choy"
+      ]
+    },
+    "lectern": {
+      "component": "Lectern",
+      "tags": [
+        "pulpit",
+        "podium",
+        "stand"
+      ]
+    },
+    "lens": {
+      "component": "Lens",
+      "tags": [
+        "optics",
+        "reflection",
+        "camera",
+        "photography",
+        "focus",
+        "effect",
+        "shader",
+        "post-process",
+        "visual",
+        "contact lens",
+        "glass",
+        "magnify",
+        "translucent",
+        "transparent",
+        "orb",
+        "bubble",
+        "zoom"
+      ]
+    },
+    "lens-concave": {
+      "component": "LensConcave",
+      "tags": [
+        "concave",
+        "lens",
+        "optics",
+        "light",
+        "magnification",
+        "curved",
+        "focus",
+        "refraction",
+        "science",
+        "physics",
+        "eyeglass",
+        "telescope",
+        "microscope"
+      ]
+    },
+    "lens-convex": {
+      "component": "LensConvex",
+      "tags": [
+        "convex",
+        "lens",
+        "optics",
+        "magnification",
+        "focus",
+        "light",
+        "refraction",
+        "physics",
+        "eyeglass",
+        "telescope",
+        "microscope",
+        "curved",
+        "science"
+      ]
+    },
+    "letter-a": {
+      "component": "LetterA",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "grade",
+        "rating",
+        "accessibility",
+        "blood type",
+        "audio",
+        "ampere",
+        "electricity",
+        "appearance"
+      ]
+    },
+    "letter-b": {
+      "component": "LetterB",
+      "tags": [
+        "strong",
+        "emphasis",
+        "format",
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "bold",
+        "blood type",
+        "byte",
+        "computing",
+        "b-side",
+        "bus",
+        "transit"
+      ],
+      "aliases": [
+        "bold"
+      ]
+    },
+    "letter-c": {
+      "component": "LetterC",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "celsius",
+        "temperature",
+        "carbon",
+        "chemistry",
+        "grade",
+        "rating"
+      ]
+    },
+    "letter-d": {
+      "component": "LetterD",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "drive",
+        "gear",
+        "diameter",
+        "measurement",
+        "vitamin",
+        "grade",
+        "rating"
+      ]
+    },
+    "letter-e": {
+      "component": "LetterE",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "explicit",
+        "content rating",
+        "east",
+        "empty",
+        "energy",
+        "grade",
+        "rating"
+      ]
+    },
+    "letter-f": {
+      "component": "LetterF",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "fahrenheit",
+        "temperature",
+        "female",
+        "fail",
+        "grade",
+        "rating",
+        "force",
+        "aperture",
+        "f-stop",
+        "camera"
+      ]
+    },
+    "letter-g": {
+      "component": "LetterG",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "gravity",
+        "g-force",
+        "gram",
+        "measurement"
+      ]
+    },
+    "letter-h": {
+      "component": "LetterH",
+      "tags": [
+        "html",
+        "markup",
+        "markdown",
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "heading",
+        "hospital",
+        "hydrogen",
+        "chemistry",
+        "hour",
+        "time",
+        "height",
+        "measurement"
+      ],
+      "aliases": [
+        "heading"
+      ]
+    },
+    "letter-i": {
+      "component": "LetterI",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "information",
+        "help",
+        "input",
+        "current",
+        "electricity"
+      ]
+    },
+    "letter-j": {
+      "component": "LetterJ",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "joule",
+        "energy",
+        "java",
+        "javascript",
+        "code"
+      ]
+    },
+    "letter-k": {
+      "component": "LetterK",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "thousand",
+        "kilo",
+        "kelvin",
+        "temperature",
+        "potassium",
+        "chemistry"
+      ]
+    },
+    "letter-l": {
+      "component": "LetterL",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "learner",
+        "driver",
+        "litre",
+        "left",
+        "length",
+        "measurement"
+      ]
+    },
+    "letter-m": {
+      "component": "LetterM",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "million",
+        "mega",
+        "metre",
+        "measurement",
+        "male",
+        "medium",
+        "size"
+      ]
+    },
+    "letter-n": {
+      "component": "LetterN",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "north",
+        "neutral",
+        "gear",
+        "new",
+        "nitrogen",
+        "chemistry",
+        "newton",
+        "force",
+        "sample size",
+        "statistics"
+      ]
+    },
+    "letter-o": {
+      "component": "LetterO",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "oxygen",
+        "chemistry",
+        "blood type",
+        "off",
+        "zero",
+        "marker"
+      ]
+    },
+    "letter-p": {
+      "component": "LetterP",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "parking",
+        "phosphorus",
+        "chemistry",
+        "p-value",
+        "statistics",
+        "piano",
+        "soft",
+        "music",
+        "page",
+        "probability",
+        "math"
+      ]
+    },
+    "letter-q": {
+      "component": "LetterQ",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "question",
+        "help",
+        "queue",
+        "charge",
+        "electricity",
+        "quality",
+        "rating"
+      ]
+    },
+    "letter-r": {
+      "component": "LetterR",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "registered trademark",
+        "trademark",
+        "right",
+        "reverse",
+        "gear",
+        "resistance",
+        "electricity",
+        "radius",
+        "geometry",
+        "rating",
+        "review"
+      ]
+    },
+    "letter-s": {
+      "component": "LetterS",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "south",
+        "small",
+        "size",
+        "second",
+        "time",
+        "sulfur",
+        "chemistry",
+        "save",
+        "siemens",
+        "electricity"
+      ]
+    },
+    "letter-spacing": {
+      "component": "LetterSpacing",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "tracking",
+        "kerning",
+        "design",
+        "lettering",
+        "letters",
+        "characters",
+        "formatting"
+      ]
+    },
+    "letter-t": {
+      "component": "LetterT",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "tesla",
+        "magnetism",
+        "temperature",
+        "tonne",
+        "measurement",
+        "time"
+      ]
+    },
+    "letter-u": {
+      "component": "LetterU",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "rack unit",
+        "server",
+        "equipment",
+        "uranium",
+        "chemistry"
+      ]
+    },
+    "letter-v": {
+      "component": "LetterV",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "voltage",
+        "volt",
+        "electricity",
+        "volume",
+        "victory",
+        "success",
+        "vegan",
+        "vegetarian",
+        "video"
+      ]
+    },
+    "letter-w": {
+      "component": "LetterW",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "watt",
+        "power",
+        "west",
+        "width",
+        "measurement",
+        "tungsten",
+        "chemistry",
+        "win"
+      ]
+    },
+    "letter-x": {
+      "component": "LetterX",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "close",
+        "dismiss",
+        "multiply",
+        "math",
+        "unknown",
+        "variable",
+        "x-axis",
+        "axis",
+        "intersection",
+        "cross",
+        "chromosome"
+      ]
+    },
+    "letter-y": {
+      "component": "LetterY",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "y-axis",
+        "axis",
+        "yes",
+        "confirm",
+        "year",
+        "time",
+        "chromosome"
+      ]
+    },
+    "letter-z": {
+      "component": "LetterZ",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "uppercase",
+        "z-axis",
+        "axis",
+        "sleep",
+        "rest",
+        "impedance",
+        "electricity",
+        "atomic number",
+        "chemistry"
+      ]
+    },
+    "letters": {
+      "component": "Letters",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "abc",
+        "alphabetical",
+        "characters",
+        "language",
+        "literacy",
+        "spelling"
+      ]
+    },
+    "library": {
+      "component": "Library",
+      "tags": [
+        "books",
+        "reading",
+        "written",
+        "authors",
+        "stories",
+        "fiction",
+        "novels",
+        "information",
+        "knowledge",
+        "education",
+        "high school",
+        "university",
+        "college",
+        "academy",
+        "learning",
+        "study",
+        "research",
+        "collection",
+        "vinyl",
+        "records",
+        "albums",
+        "music",
+        "package",
+        "wiki",
+        "knowledge base"
+      ]
+    },
+    "library-big": {
+      "component": "LibraryBig",
+      "tags": [
+        "books",
+        "reading",
+        "written",
+        "authors",
+        "stories",
+        "fiction",
+        "novels",
+        "information",
+        "knowledge",
+        "education",
+        "high school",
+        "university",
+        "college",
+        "academy",
+        "learning",
+        "study",
+        "research",
+        "collection",
+        "vinyl",
+        "records",
+        "albums",
+        "music",
+        "package",
+        "wiki",
+        "knowledge base"
+      ]
+    },
+    "life-buoy": {
+      "component": "LifeBuoy",
+      "tags": [
+        "preserver",
+        "life belt",
+        "lifesaver",
+        "help",
+        "rescue",
+        "ship",
+        "ring",
+        "raft",
+        "inflatable",
+        "wheel",
+        "donut",
+        "customer service",
+        "customer support",
+        "helpdesk"
+      ]
+    },
+    "ligature": {
+      "component": "Ligature",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "alternates",
+        "alternatives"
+      ]
+    },
+    "lightbulb": {
+      "component": "Lightbulb",
+      "tags": [
+        "idea",
+        "bright",
+        "lights",
+        "suggest",
+        "suggestion"
+      ]
+    },
+    "lightbulb-off": {
+      "component": "LightbulbOff",
+      "tags": [
+        "idea",
+        "bright",
+        "lights",
+        "suggest",
+        "suggestion",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "lighthouse": {
+      "component": "Lighthouse",
+      "tags": [
+        "lighthouse",
+        "beacon",
+        "coast",
+        "navigation",
+        "tower",
+        "sea",
+        "ocean",
+        "maritime",
+        "guide",
+        "safety",
+        "light",
+        "shine",
+        "port",
+        "marine",
+        "faro",
+        "signal",
+        "nautical",
+        "harbor",
+        "shore",
+        "light beam",
+        "wayfinding",
+        "guidance",
+        "onboarding",
+        "help",
+        "landmark"
+      ]
+    },
+    "line-dot-bottom-vertical": {
+      "component": "LineDotBottomVertical",
+      "tags": [
+        "code",
+        "version",
+        "control",
+        "station",
+        "waypoint",
+        "start",
+        "first"
+      ]
+    },
+    "line-dot-left-horizontal": {
+      "component": "LineDotLeftHorizontal",
+      "tags": [
+        "direction",
+        "movement",
+        "horizontal",
+        "leftward",
+        "leftwards",
+        "west",
+        "line",
+        "left",
+        "shape",
+        "symbol",
+        "navigation",
+        "arrow",
+        "pointer",
+        "code",
+        "version control",
+        "waypoint",
+        "stop",
+        "start",
+        "first",
+        "station"
+      ]
+    },
+    "line-dot-right-horizontal": {
+      "component": "LineDotRightHorizontal",
+      "tags": [
+        "direction",
+        "movement",
+        "horizontal",
+        "rightward",
+        "rightwards",
+        "east",
+        "code",
+        "version control",
+        "waypoint",
+        "stop",
+        "station",
+        "last",
+        "end"
+      ]
+    },
+    "line-dot-top-vertical": {
+      "component": "LineDotTopVertical",
+      "tags": [
+        "arrow",
+        "pointer",
+        "direction",
+        "indicator",
+        "code",
+        "version",
+        "control",
+        "waypoint",
+        "stop",
+        "station",
+        "last",
+        "end"
+      ]
+    },
+    "line-height": {
+      "component": "LineHeight",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "leading",
+        "letters",
+        "characters",
+        "spacing",
+        "paragraph",
+        "formatting",
+        "editor",
+        "readability",
+        "typesetting"
+      ]
+    },
+    "line-squiggle": {
+      "component": "LineSquiggle",
+      "tags": [
+        "stroke",
+        "path",
+        "segment",
+        "vector",
+        "graphics",
+        "design",
+        "shape",
+        "curve",
+        "snakes",
+        "annotate",
+        "doodle",
+        "pen",
+        "tool",
+        "gesture",
+        "draw",
+        "wave",
+        "art",
+        "road"
+      ]
+    },
+    "line-style": {
+      "component": "LineStyle",
+      "tags": [
+        "stroke",
+        "path",
+        "segment",
+        "vector",
+        "graphics",
+        "design",
+        "shape",
+        "curve",
+        "style",
+        "dashed",
+        "border"
+      ]
+    },
+    "link": {
+      "component": "Link",
+      "tags": [
+        "chain",
+        "url",
+        "www",
+        "http",
+        "https",
+        "website",
+        "hyperlink",
+        "web address"
+      ]
+    },
+    "link-broken": {
+      "component": "LinkBroken",
+      "tags": [
+        "chain",
+        "url",
+        "www",
+        "http",
+        "https",
+        "website",
+        "hyperlink",
+        "web address",
+        "unlink",
+        "unchain"
+      ],
+      "aliases": [
+        "unlink"
+      ]
+    },
+    "link-horizontal": {
+      "component": "LinkHorizontal",
+      "tags": [
+        "chain",
+        "url",
+        "www",
+        "http",
+        "https",
+        "website",
+        "hyperlink",
+        "web address"
+      ],
+      "aliases": [
+        "link-2"
+      ]
+    },
+    "link-horizontal-broken": {
+      "component": "LinkHorizontalBroken",
+      "tags": [
+        "chain",
+        "url",
+        "www",
+        "http",
+        "https",
+        "website",
+        "hyperlink",
+        "web address",
+        "unlink",
+        "unchain"
+      ],
+      "aliases": [
+        "unlink-2"
+      ]
+    },
+    "link-horizontal-off": {
+      "component": "LinkHorizontalOff",
+      "tags": [
+        "chain",
+        "url",
+        "www",
+        "http",
+        "https",
+        "website",
+        "hyperlink",
+        "web address",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "unlink",
+        "unchain"
+      ],
+      "aliases": [
+        "link-2-off"
+      ]
+    },
+    "link-interlocked": {
+      "component": "LinkInterlocked",
+      "tags": [
+        "chain",
+        "url",
+        "www",
+        "http",
+        "https",
+        "website",
+        "hyperlink",
+        "web address"
+      ]
+    },
+    "link-off": {
+      "component": "LinkOff",
+      "tags": [
+        "chain",
+        "url",
+        "www",
+        "http",
+        "https",
+        "website",
+        "hyperlink",
+        "web address",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "unlink",
+        "unchain"
+      ]
+    },
+    "list": {
+      "component": "List",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "options"
+      ]
+    },
+    "list-check": {
+      "component": "ListCheck",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "checkmark",
+        "done",
+        "completed",
+        "finished",
+        "successful",
+        "confirmed",
+        "verified",
+        "validated",
+        "approved",
+        "accepted",
+        "correct",
+        "valid",
+        "ticked",
+        "task",
+        "todo",
+        "selected",
+        "okay",
+        "ok",
+        "enabled",
+        "list",
+        "bom",
+        "checklist"
+      ]
+    },
+    "list-checks": {
+      "component": "ListChecks",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "checkmark",
+        "done",
+        "completed",
+        "finished",
+        "successful",
+        "confirmed",
+        "verified",
+        "validated",
+        "approved",
+        "accepted",
+        "correct",
+        "valid",
+        "ticked",
+        "task",
+        "todo",
+        "selected",
+        "okay",
+        "ok",
+        "enabled",
+        "items",
+        "pending",
+        "checklist"
+      ]
+    },
+    "list-chevrons-down-up": {
+      "component": "ListChevronsDownUp",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "options",
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "items",
+        "collapse",
+        "fold",
+        "expand",
+        "unfold",
+        "details",
+        "disclosure",
+        "show",
+        "hide",
+        "toggle",
+        "accordion",
+        "more",
+        "less"
+      ]
+    },
+    "list-chevrons-up-down": {
+      "component": "ListChevronsUpDown",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "options",
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "items",
+        "collapse",
+        "fold",
+        "expand",
+        "unfold",
+        "details",
+        "disclosure",
+        "show",
+        "hide",
+        "toggle",
+        "accordion",
+        "more",
+        "less"
+      ]
+    },
+    "list-clock": {
+      "component": "ListClock",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "log",
+        "recent",
+        "updated",
+        "revision",
+        "activity",
+        "audit",
+        "list"
+      ]
+    },
+    "list-collapse": {
+      "component": "ListCollapse",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "items",
+        "collapse",
+        "fold",
+        "expand",
+        "unfold",
+        "details",
+        "disclosure",
+        "show",
+        "hide",
+        "toggle",
+        "accordion",
+        "more",
+        "less"
+      ]
+    },
+    "list-end": {
+      "component": "ListEnd",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "queue",
+        "bottom",
+        "end",
+        "playlist"
+      ]
+    },
+    "list-filter": {
+      "component": "ListFilter",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "options"
+      ]
+    },
+    "list-filter-plus": {
+      "component": "ListFilterPlus",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "options",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "filter"
+      ]
+    },
+    "list-indent-decrease": {
+      "component": "ListIndentDecrease",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "tab"
+      ],
+      "aliases": [
+        "indent-decrease",
+        "outdent"
+      ]
+    },
+    "list-indent-increase": {
+      "component": "ListIndentIncrease",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "tab"
+      ],
+      "aliases": [
+        "indent",
+        "indent-increase"
+      ]
+    },
+    "list-minus": {
+      "component": "ListMinus",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "playlist",
+        "song",
+        "unqueue"
+      ]
+    },
+    "list-music": {
+      "component": "ListMusic",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "playlist",
+        "queue",
+        "music",
+        "audio",
+        "playback"
+      ]
+    },
+    "list-ordered": {
+      "component": "ListOrdered",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "digit",
+        "number",
+        "numeral",
+        "numeric",
+        "numerical",
+        "order",
+        "queue"
+      ]
+    },
+    "list-plus": {
+      "component": "ListPlus",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "playlist",
+        "song",
+        "track"
+      ]
+    },
+    "list-restart": {
+      "component": "ListRestart",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "reset",
+        "refresh",
+        "reload",
+        "playlist",
+        "replay"
+      ]
+    },
+    "list-sort-ascending": {
+      "component": "ListSortAscending",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "sort",
+        "order",
+        "arrange",
+        "reorder",
+        "ascending",
+        "descending",
+        "increasing",
+        "decreasing",
+        "rising",
+        "falling",
+        "ordering",
+        "arrangement",
+        "sequence",
+        "ranking",
+        "filter",
+        "list",
+        "organization",
+        "categories",
+        "presentation"
+      ]
+    },
+    "list-sort-descending": {
+      "component": "ListSortDescending",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "sort",
+        "order",
+        "arrange",
+        "reorder",
+        "ascending",
+        "descending",
+        "increasing",
+        "decreasing",
+        "rising",
+        "falling",
+        "ordering",
+        "arrangement",
+        "sequence",
+        "ranking",
+        "filter",
+        "list",
+        "organization",
+        "categories",
+        "presentation"
+      ]
+    },
+    "list-start": {
+      "component": "ListStart",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "queue",
+        "top",
+        "start",
+        "next",
+        "playlist"
+      ]
+    },
+    "list-todo": {
+      "component": "ListTodo",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "todo",
+        "done",
+        "check",
+        "tick",
+        "complete",
+        "tasks",
+        "items",
+        "pending",
+        "checklist"
+      ]
+    },
+    "list-tree": {
+      "component": "ListTree",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "tree",
+        "browser"
+      ]
+    },
+    "list-video": {
+      "component": "ListVideo",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "playlist",
+        "video",
+        "playback"
+      ]
+    },
+    "list-x": {
+      "component": "ListX",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error",
+        "playlist",
+        "subtract",
+        "unqueue"
+      ]
+    },
+    "list-x-corner": {
+      "component": "ListXCorner",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error",
+        "playlist",
+        "subtract",
+        "unqueue",
+        "mark",
+        "sharp",
+        "options",
+        "bottom",
+        "to-do",
+        "checklist",
+        "item",
+        "task",
+        "entry",
+        "queue"
+      ]
+    },
+    "loader": {
+      "component": "Loader",
+      "tags": [
+        "loading",
+        "wait",
+        "busy",
+        "progress",
+        "spinner",
+        "spinning",
+        "throbber"
+      ]
+    },
+    "loader-circle": {
+      "component": "LoaderCircle",
+      "tags": [
+        "loading",
+        "wait",
+        "busy",
+        "progress",
+        "spinner",
+        "spinning",
+        "throbber",
+        "circle"
+      ],
+      "aliases": [
+        "loader-2"
+      ]
+    },
+    "loader-pinwheel": {
+      "component": "LoaderPinwheel",
+      "tags": [
+        "loading",
+        "wait",
+        "busy",
+        "progress",
+        "spinner",
+        "spinning",
+        "throbber",
+        "beach ball",
+        "frozen",
+        "freeze"
+      ]
+    },
+    "locate": {
+      "component": "Locate",
+      "tags": [
+        "map",
+        "gps",
+        "location",
+        "cross"
+      ]
+    },
+    "locate-fixed": {
+      "component": "LocateFixed",
+      "tags": [
+        "map",
+        "gps",
+        "location",
+        "cross"
+      ]
+    },
+    "locate-off": {
+      "component": "LocateOff",
+      "tags": [
+        "map",
+        "gps",
+        "location",
+        "cross",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "lock": {
+      "component": "Lock",
+      "tags": [
+        "lock",
+        "padlock",
+        "private",
+        "privacy",
+        "protection",
+        "password",
+        "secure",
+        "security",
+        "safety",
+        "protected",
+        "restricted",
+        "encrypted",
+        "authorization",
+        "read-only",
+        "blocked",
+        "locked",
+        "admin"
+      ]
+    },
+    "lock-keyhole": {
+      "component": "LockKeyhole",
+      "tags": [
+        "lock",
+        "padlock",
+        "private",
+        "privacy",
+        "protection",
+        "password",
+        "secure",
+        "security",
+        "safety",
+        "protected",
+        "restricted",
+        "encrypted",
+        "authorization",
+        "read-only",
+        "blocked",
+        "locked",
+        "admin"
+      ]
+    },
+    "lock-keyhole-open": {
+      "component": "LockKeyholeOpen",
+      "tags": [
+        "lock",
+        "padlock",
+        "private",
+        "privacy",
+        "protection",
+        "password",
+        "secure",
+        "security",
+        "safety",
+        "protected",
+        "restricted",
+        "encrypted",
+        "authorization",
+        "read-only",
+        "blocked",
+        "locked",
+        "admin"
+      ],
+      "aliases": [
+        "unlock-keyhole"
+      ]
+    },
+    "lock-open": {
+      "component": "LockOpen",
+      "tags": [
+        "lock",
+        "padlock",
+        "private",
+        "privacy",
+        "protection",
+        "password",
+        "secure",
+        "security",
+        "safety",
+        "protected",
+        "restricted",
+        "encrypted",
+        "authorization",
+        "read-only",
+        "blocked",
+        "locked",
+        "admin"
+      ],
+      "aliases": [
+        "unlock"
+      ]
+    },
+    "log-in": {
+      "component": "LogIn",
+      "tags": [
+        "sign in",
+        "arrow",
+        "enter",
+        "auth"
+      ]
+    },
+    "log-out": {
+      "component": "LogOut",
+      "tags": [
+        "sign out",
+        "arrow",
+        "exit",
+        "auth",
+        "quit"
+      ]
+    },
+    "logs": {
+      "component": "Logs",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "options",
+        "list",
+        "menu",
+        "order",
+        "queue",
+        "tasks",
+        "logs"
+      ]
+    },
+    "lollipop": {
+      "component": "Lollipop",
+      "tags": [
+        "lolly",
+        "candy",
+        "sugar",
+        "food",
+        "sweet",
+        "dessert",
+        "spiral"
+      ]
+    },
+    "luggage": {
+      "component": "Luggage",
+      "tags": [
+        "baggage",
+        "luggage",
+        "travel",
+        "suitcase"
       ]
     }
   }
