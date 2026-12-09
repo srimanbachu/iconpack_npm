@@ -147,9 +147,14 @@ button {
   cursor: pointer;
 }
 
+/* No rings anywhere: focus and active states are shown with fills. */
 :focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
+  outline: none;
+}
+
+a:focus-visible {
+  border-radius: 4px;
+  background: var(--accent-soft);
 }
 
 ::selection {
@@ -207,6 +212,11 @@ button {
   background: var(--surface-3);
 }
 
+.btn:focus-visible {
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
 .btn:active {
   transform: scale(0.97);
 }
@@ -216,6 +226,7 @@ button {
   color: var(--accent-ink);
 }
 
+.btn-primary:focus-visible,
 .btn-primary:hover {
   background: color-mix(in srgb, var(--accent) 88%, var(--c-ink));
 }
