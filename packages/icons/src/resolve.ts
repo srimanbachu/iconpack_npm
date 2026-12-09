@@ -20,7 +20,7 @@ export interface ResolvedIcon {
  * from this so they all behave identically.
  *
  * Without `color` the icon keeps its character colours; with `color` it is
- * drawn in that one colour (fill layer at `fillOpacity`, default 0.46).
+ * drawn in that one colour.
  */
 export function resolveIcon(icon: IconData, options: IconOptions = {}): ResolvedIcon {
   const size = options.size ?? DEFAULT_SIZE;
@@ -29,7 +29,6 @@ export function resolveIcon(icon: IconData, options: IconOptions = {}): Resolved
   const main = mono ? (options.color as string) : (palette[0] ?? 'currentColor');
   const rawStroke = Number(options.strokeWidth ?? DEFAULT_STROKE_WIDTH);
   const strokeWidth = options.absoluteStrokeWidth ? (rawStroke * 24) / Number(size) : rawStroke;
-  const fillOpacity = Number(options.fillOpacity ?? (mono ? DEFAULT_FILL_OPACITY : 1));
   const pick = (index: number | undefined, fallback: number) => palette[index ?? fallback] ?? main;
 
   const stroke = icon.stroke.map(([tag, attrs, index]: IconElement): ResolvedElement => {
@@ -42,17 +41,17 @@ export function resolveIcon(icon: IconData, options: IconOptions = {}): Resolved
     return [tag, out];
   });
 
+  // Only custom overrides have a fill layer; one colour mode tints it.
   let fillGroup: ResolvedIcon['fillGroup'] = null;
   let fill: readonly ResolvedElement[] = [];
-  if (icon.fill.length && fillOpacity > 0) {
-    if (mono || options.fillColor) {
-      fillGroup = { fill: options.fillColor ?? main, stroke: 'none' };
+  if (icon.fill.length) {
+    if (mono) {
+      fillGroup = { fill: main, stroke: 'none', opacity: DEFAULT_FILL_OPACITY };
       fill = icon.fill.map(([tag, attrs]) => [tag, attrs]);
     } else {
       fillGroup = { stroke: 'none' };
       fill = icon.fill.map(([tag, attrs, index]) => [tag, { ...attrs, fill: pick(index, 1) }]);
     }
-    if (fillOpacity !== 1) fillGroup.opacity = fillOpacity;
   }
 
   return {
