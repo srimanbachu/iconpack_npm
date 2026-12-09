@@ -1,5 +1,6 @@
 .detail {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--s-4);
 }
 
@@ -33,8 +34,8 @@
   aspect-ratio: 16 / 10;
   border-radius: var(--radius-lg);
   background:
-    radial-gradient(circle at 50% 50%, var(--surface-2), transparent 70%),
-    var(--surface-1);
+    radial-gradient(circle at 50% 50%, var(--surface-3), transparent 70%),
+    var(--surface-2);
   color: var(--text-strong);
 }
 
@@ -92,6 +93,7 @@
 
 .code {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--s-2);
 }
 

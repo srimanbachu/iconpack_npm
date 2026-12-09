@@ -1,5 +1,6 @@
 .section {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   justify-items: start;
   gap: var(--s-5);
   padding-block: var(--s-8);
@@ -32,6 +33,7 @@
 .step,
 .props {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--s-3);
   min-width: 0;
   width: 100%;
