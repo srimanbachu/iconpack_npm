@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 1048,
+  "count": 1051,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -23570,6 +23570,71 @@
         "administration",
         "health",
         "regeneration"
+      ]
+    },
+    "jacket": {
+      "component": "Jacket",
+      "tags": [
+        "outerwear",
+        "fashion",
+        "apparel",
+        "styled",
+        "warm",
+        "outfit",
+        "wear",
+        "coat",
+        "blazer",
+        "tuxedo",
+        "tailor",
+        "uniform",
+        "attire",
+        "clothing",
+        "clothes",
+        "shopping",
+        "cold",
+        "warmth",
+        "winter",
+        "outdoors"
+      ]
+    },
+    "japanese-yen": {
+      "component": "JapaneseYen",
+      "tags": [
+        "currency",
+        "money",
+        "cash",
+        "banknote",
+        "funds",
+        "finance",
+        "payment",
+        "balance",
+        "transaction",
+        "bill",
+        "invoice",
+        "receipt",
+        "fee",
+        "subscription",
+        "price",
+        "cost",
+        "amount",
+        "revenue",
+        "income",
+        "expense",
+        "banking",
+        "exchange",
+        "financial",
+        "economy",
+        "pricing",
+        "prices",
+        "monetization"
+      ]
+    },
+    "joystick": {
+      "component": "Joystick",
+      "tags": [
+        "game",
+        "console",
+        "control stick"
       ]
     }
   }
