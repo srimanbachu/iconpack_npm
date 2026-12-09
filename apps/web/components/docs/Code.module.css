@@ -1,0 +1,140 @@
+/* Code card: framework tabs, language + copy, highlighted code.
+   No borders: the card is a lifted surface and the active tab is marked by
+   a short accent bar under its label. */
+
+.card {
+  min-width: 0;
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding: var(--s-2) var(--s-2) 0 var(--s-3);
+}
+
+.tabs {
+  display: flex;
+  gap: 2px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tab {
+  position: relative;
+  flex: none;
+  min-height: 40px;
+  padding: 0 var(--s-3);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: var(--fs-md);
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    color var(--t-fast) var(--ease),
+    background-color var(--t-fast) var(--ease);
+}
+
+.tab:hover {
+  color: var(--text);
+}
+
+.tab:focus-visible {
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+.tab[aria-selected='true'] {
+  color: var(--text);
+}
+
+/* The active marker: a rounded accent bar under the label. */
+.tab::after {
+  content: '';
+  position: absolute;
+  right: var(--s-3);
+  bottom: 0;
+  left: var(--s-3);
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+  opacity: 0;
+  transform: scaleX(0.4);
+  transition:
+    opacity var(--t-fast) var(--ease),
+    transform var(--t-menu) var(--ease);
+}
+
+.tab[aria-selected='true']::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.tools {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--s-1);
+}
+
+.lang {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+}
+
+.copy {
+  width: 36px;
+  min-height: 36px;
+  color: var(--text-muted);
+}
+
+.copy:hover {
+  color: var(--text);
+}
+
+.copy svg {
+  transition: transform var(--t-fast) var(--ease);
+}
+
+.copy:active svg {
+  transform: scale(0.85);
+}
+
+.pre {
+  margin: 0;
+  padding: var(--s-3) var(--s-5) var(--s-5);
+  overflow-x: auto;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.7;
+  tab-size: 2;
+}
+
+.pre:focus-visible {
+  background: color-mix(in srgb, var(--accent) 5%, var(--card));
+}
+
+/* Shiki writes both themes as variables; show the one for the page. */
+.pre :global(span) {
+  color: var(--shiki-light);
+}
+
+:global([data-theme='dark']) .pre :global(span) {
+  color: var(--shiki-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tab::after {
+    transition: none;
+  }
+}
