@@ -39,8 +39,7 @@ export const Icon = defineComponent({
   },
 });
 
-/** Bind icon data to a named component. Used by every generated icon. */
-export function createIcon(icon: IconData, name: string) {
+function defineIcon(icon: IconData, name: string) {
   return defineComponent({
     name,
     inheritAttrs: false,
@@ -51,4 +50,14 @@ export function createIcon(icon: IconData, name: string) {
   });
 }
 
-export type IconComponent = ReturnType<typeof createIcon>;
+/** The type of every generated icon component. */
+export type IconComponent = ReturnType<typeof defineIcon>;
+
+/**
+ * Bind icon data to a named component. Used by every generated icon.
+ * The explicit return type keeps each icon's .d.ts to a one-line reference
+ * instead of Vue's fully expanded component type.
+ */
+export function createIcon(icon: IconData, name: string): IconComponent {
+  return defineIcon(icon, name);
+}
