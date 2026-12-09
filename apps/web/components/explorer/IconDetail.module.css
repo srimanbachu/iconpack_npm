@@ -1,0 +1,151 @@
+.detail {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--s-3);
+}
+
+.titles {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.name {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.component {
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+}
+
+.stage {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 50% 50%, var(--surface-2), transparent 70%),
+    var(--surface-1);
+  color: var(--text-strong);
+}
+
+.strip {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--s-2);
+  padding: 0 var(--s-2);
+  color: inherit;
+}
+
+.stripItem {
+  display: grid;
+  justify-items: center;
+  gap: var(--s-1);
+  color: var(--text-strong);
+}
+
+.stripItem span {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--s-2);
+}
+
+.downloads {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--s-1);
+  margin-top: calc(var(--s-2) * -1);
+}
+
+.downloads :global(.btn) {
+  min-height: 32px;
+  padding: 0 var(--s-2);
+  color: var(--text-muted);
+}
+
+.downloads :global(.btn:hover) {
+  color: var(--text-strong);
+}
+
+.downloadsLabel {
+  margin-right: auto;
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.code {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-1);
+}
+
+.tab {
+  flex: 1;
+  min-height: 30px;
+  padding: 4px var(--s-2);
+  border-radius: 6px;
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    background-color var(--t-fast) var(--ease),
+    color var(--t-fast) var(--ease);
+}
+
+.tab:hover {
+  color: var(--text-strong);
+}
+
+.tab:has(input:checked) {
+  background: var(--surface-3);
+  color: var(--text-strong);
+}
+
+.tab:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.meta {
+  display: grid;
+  gap: var(--s-1) 0;
+  margin: 0;
+  font-size: var(--fs-sm);
+}
+
+.meta dt {
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+}
+
+.meta dd {
+  margin: 0 0 var(--s-2);
+  color: var(--text);
+}
