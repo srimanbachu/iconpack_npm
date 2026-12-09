@@ -5,10 +5,10 @@
 export type IconElement = readonly [tag: string, attrs: Readonly<Record<string, string>>, color?: number];
 
 /**
- * A signature icon.
- * `fill` is the duotone layer (closed shapes, drawn beneath);
- * `stroke` is the line work drawn on top.
- * `palette` holds the icon's character colours: `[stroke, fill, ...]`.
+ * A signature icon: coloured line work.
+ * `stroke` is the line work. `fill` is an optional layer drawn beneath it -
+ * empty for the generated set, used only by custom Figma overrides.
+ * `palette` holds the icon's character colours: `[stroke, fill?, ...]`.
  */
 export interface IconData {
   readonly name: string;
@@ -29,8 +29,4 @@ export interface IconOptions {
   strokeWidth?: number | string;
   /** Keep the stroke width constant in px regardless of `size`. @default false */
   absoluteStrokeWidth?: boolean;
-  /** Colour of the duotone fill layer. @default the icon's fill colours, or `color` */
-  fillColor?: string;
-  /** Opacity of the duotone fill layer; 0 gives pure line icons. @default 1, or 0.46 with `color` */
-  fillOpacity?: number | string;
 }
