@@ -3,6 +3,7 @@
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { browse, catalog, catalogByName, categoryById, SORTS, type SortKey } from '@/lib/catalog';
 import { copyText, downloadPng, downloadSvg } from '@/lib/browser';
+import { currentTheme } from '@/lib/theme';
 import { toSvg } from '@/lib/generated/packages';
 import { COPIED_LABEL, COPY_ACTIONS, snippet, type IconStyle, type SnippetKind } from '@/lib/snippets';
 import { CopyMenu, type MenuItem } from '../CopyMenu';
@@ -103,7 +104,7 @@ export function IconExplorer() {
     async (name: string, kind: SnippetKind) => {
       const item = catalogByName.get(name);
       if (!item) return;
-      const ok = await copyText(snippet(kind, item.data, item.component, style));
+      const ok = await copyText(snippet(kind, item.data, item.component, style, currentTheme()));
       toast(ok ? `Copied ${COPIED_LABEL[kind]}` : 'Copy failed - try again or use Download SVG', ok ? 'success' : 'error');
     },
     [style, toast],
@@ -113,11 +114,12 @@ export function IconExplorer() {
     async (name: string, format: 'svg' | 'png') => {
       const item = catalogByName.get(name);
       if (!item) return;
-      if (format === 'svg') downloadSvg(`${name}.svg`, snippet('svg', item.data, item.component, style));
+      if (format === 'svg') downloadSvg(`${name}.svg`, snippet('svg', item.data, item.component, style, currentTheme()));
       else {
-        // A PNG needs a concrete colour: one-colour icons use the text colour.
+        // A PNG needs concrete colours: the current theme's shades, or the
+        // text colour for one-colour icons.
         const color = style === 'mono' ? getComputedStyle(document.body).color : undefined;
-        await downloadPng(`${name}.png`, toSvg(item.data, { size: 256, color }), 256);
+        await downloadPng(`${name}.png`, toSvg(item.data, { size: 256, color, mode: currentTheme() }), 256);
       }
       toast(`Downloaded ${name}.${format}`);
     },
