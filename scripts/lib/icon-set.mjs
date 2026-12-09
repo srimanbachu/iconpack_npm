@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, parseSignatureSvg } from './source.mjs';
-import { tint } from './colors.mjs';
+import { fillFor } from './colors.mjs';
 import { componentName } from './names.mjs';
 
 export const ICONS_DIR = join(ROOT, 'icons');
@@ -49,7 +49,7 @@ const mostCommon = (colors) => {
  */
 export function toIconData(icon) {
   const stroke0 = icon.main ?? mostCommon(icon.stroke.map((e) => e[2]));
-  const fill1 = mostCommon(icon.fill.map((e) => e[2])) ?? tint(stroke0);
+  const fill1 = mostCommon(icon.fill.map((e) => e[2])) ?? fillFor(stroke0);
   const palette = [stroke0, fill1];
   const indexOf = (c) => {
     let i = palette.indexOf(c);

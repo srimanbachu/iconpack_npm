@@ -7,7 +7,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseSvg } from './svg.mjs';
 import { toSignature } from './transform.mjs';
-import { TONES, tint, elementTones } from './colors.mjs';
+import { TONES, fillFor, elementTones } from './colors.mjs';
 
 const require = createRequire(import.meta.url);
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -83,7 +83,7 @@ export function parseSignatureSvg(source) {
       } else if (DRAWABLE.includes(node.tag)) {
         const { stroke: s, fill: f, ...geometry } = node.attrs;
         if (inFill) {
-          fill.push([node.tag, geometry, isColor(f) ? f.toUpperCase() : groupFill ?? tint(rootStroke)]);
+          fill.push([node.tag, geometry, isColor(f) ? f.toUpperCase() : groupFill ?? fillFor(rootStroke)]);
         } else {
           const color = isColor(s) ? s.toUpperCase() : rootStroke;
           // Solid marks (dots) keep a fill marker; it follows the stroke colour.
@@ -99,7 +99,7 @@ export function parseSignatureSvg(source) {
 
 /**
  * The signature icon with character colours.
- * @returns {ColoredIcon & { badge?: string }}
+ * @returns {ColoredIcon}
  */
 export function loadSignatureIcon(name) {
   const override = join(OVERRIDES_DIR, `${name}.svg`);
@@ -108,17 +108,12 @@ export function loadSignatureIcon(name) {
   if (!node) throw new Error(`Unknown icon "${name}"`);
   const { fill, stroke, fillSource } = toSignature(node);
   const { categories, base } = categoriesFor(name);
-  const { tones, main, badge } = elementTones(name, node, {
-    categories,
-    base,
-    baseElements: base ? lucideNodes[base] : undefined,
-  });
+  const { tones, main } = elementTones(name, node, { categories, base });
   const strokeColor = (i) => TONES[tones[i]];
   return {
     stroke: stroke.map(([tag, attrs], i) => [tag, attrs, strokeColor(i)]),
-    fill: fill.map(([tag, attrs], i) => [tag, attrs, tint(strokeColor(fillSource[i]))]),
+    fill: fill.map(([tag, attrs], i) => [tag, attrs, fillFor(strokeColor(fillSource[i]))]),
     main: TONES[main],
-    badge,
   };
 }
 
