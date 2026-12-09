@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Render a PNG contact sheet of icons for visual review.
 //
-//   node scripts/contact-sheet.mjs <out.png> [--bg #fff] [--color #8a8a8a] [--every 20] [--offset 0] [--only a,b,c]
+//   node scripts/contact-sheet.mjs <out.png> [--bg #fff] [--every 20] [--offset 0] [--only a,b,c]
+// (--color only affects monochrome/currentColor files)
 
 import { readFileSync, readdirSync } from 'node:fs';
 import { parseArgs } from 'node:util';
@@ -41,13 +42,14 @@ const cell = 64;
 const size = 40;
 const color = values.color;
 const parts = names.map((name, i) => {
-  const inner = readFileSync(new URL(`${name}.svg`, dir), 'utf8')
-    .replace(/<svg[^>]*>/, '')
-    .replace('</svg>', '')
-    .replaceAll('currentColor', color);
   const x = (i % cols) * cell + (cell - size) / 2;
   const y = Math.floor(i / cols) * cell + (cell - size) / 2;
-  return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">${inner}</svg>`;
+  // Embed the icon as-is (its root carries the main colour); only place it.
+  return readFileSync(new URL(`${name}.svg`, dir), 'utf8')
+    .replace(/\swidth="[^"]*"/, '')
+    .replace(/\sheight="[^"]*"/, '')
+    .replace('<svg', `<svg x="${x}" y="${y}" width="${size}" height="${size}"`)
+    .replaceAll('currentColor', color);
 });
 const rows = Math.ceil(names.length / cols);
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${cols * cell}" height="${rows * cell}"><rect width="100%" height="100%" fill="${values.bg}"/>${parts.join('')}</svg>`;
