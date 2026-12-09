@@ -11,7 +11,8 @@ assert.match(chef, /width="32"/);
 assert.match(chef, /class="mi mi-chef-hat extra"/);
 assert.match(chef, /style="margin:0;"/);
 assert.match(chef, /aria-hidden="true"/);
-assert.match(chef, /<g fill="#a4a4a4" stroke="none" opacity="0.46"><path d="M6 12.65/);
+assert.match(chef, /<svg[^>]*stroke="#a4a4a4"/);
+assert.doesNotMatch(chef, /<g/, 'no fill layer');
 assert.equal((chef.match(/<path /g) ?? []).length, 5);
 
 assert.doesNotMatch(await html(() => h(ChefHat, { 'aria-label': 'Chef' })), /aria-hidden/);
@@ -19,7 +20,7 @@ assert.doesNotMatch(await html(() => h(ChefHat, { 'aria-label': 'Chef' })), /ari
 const alarm = await html(() => h(AlarmClockCheck));
 assert.match(alarm, /<svg[^>]*stroke="#4FA561"/);
 assert.doesNotMatch(alarm, /stroke="#(?!4FA561)/);
-assert.doesNotMatch(await html(() => h(Snowflake, { fillOpacity: 0 })), /<g /);
+assert.match(await html(() => h(Snowflake)), /stroke="#82CBDF"/);
 assert.match(await html(() => h(ChefHat, { size: 48, absoluteStrokeWidth: true })), /stroke-width="0.625"/);
 assert.equal(await html(() => h(Icon, { icon: chefData })), await html(() => h(ChefHat)));
 
