@@ -121,7 +121,7 @@ export function InstallGuide() {
             Lucide
             <span className="visually-hidden"> (opens in a new tab)</span>
           </a>{' '}
-          {meta.source.lucide} (ISC), redrawn with a {brand.defaults.strokeWidth} stroke, duotone fills and character
+          {meta.source.lucide} (ISC), redrawn with a {brand.defaults.strokeWidth} stroke and character
           colours.
         </p>
       </section>
