@@ -65,6 +65,19 @@ export function IconExplorer() {
     window.history.replaceState(null, '', `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash}`);
   }, [deferredQuery, selected]);
 
+  // A new search while scrolled deep into the grid jumps back to the top
+  // of the results so the first matches are visible.
+  const sectionRef = useRef<HTMLElement>(null);
+  const lastQuery = useRef(deferredQuery);
+  useEffect(() => {
+    if (lastQuery.current === deferredQuery) return;
+    lastQuery.current = deferredQuery;
+    const section = sectionRef.current;
+    if (section && section.getBoundingClientRect().top < 0) {
+      section.scrollIntoView({ block: 'start' });
+    }
+  }, [deferredQuery]);
+
   const select = useCallback((name: string) => {
     setSelected(name);
     if (window.matchMedia(OVERLAY_QUERY).matches) {
@@ -153,7 +166,7 @@ export function IconExplorer() {
     : `${number.format(catalog.length)} icons`;
 
   return (
-    <section id="icons" className={styles.explorer} aria-label="Icon explorer">
+    <section ref={sectionRef} id="icons" className={styles.explorer} aria-label="Icon explorer">
       <div className={styles.toolbar}>
         <div className={styles.search}>
           <label htmlFor="icon-search" className="visually-hidden">
