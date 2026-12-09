@@ -9,6 +9,9 @@
     "packages/icons"
   ],
   "scripts": {
+    "icons:sync": "node scripts/sync-icons.mjs",
+    "import-figma": "node scripts/import-figma.mjs",
+    "test:references": "node scripts/verify-references.mjs",
     "dev": "next dev apps/web",
     "build": "next build apps/web",
     "start": "next start apps/web"
