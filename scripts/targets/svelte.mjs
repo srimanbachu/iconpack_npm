@@ -5,7 +5,7 @@ import { pinCore } from './react.mjs';
 
 export const dir = 'packages/svelte';
 
-export function generate({ icons, aliases, brand, pkgDir, write, readJson, writeJson }) {
+export function generate({ icons, aliases, brand, pkgDir, write, readJson, writeJson, previousNames }) {
   const gen = join(pkgDir, 'src/generated');
   const core = brand.packages.core;
 
@@ -34,5 +34,5 @@ export function generate({ icons, aliases, brand, pkgDir, write, readJson, write
   write(join(gen, 'icons.js'), js.join('\n') + '\n');
   write(join(gen, 'icons.d.ts'), dts.join('\n') + '\n');
 
-  pinCore({ pkgDir, brand, readJson, writeJson });
+  pinCore({ pkgDir, brand, readJson, writeJson, previousNames });
 }

@@ -56,7 +56,7 @@ for (const target of ALL) {
   const t0 = Date.now();
   const before = files;
   rmSync(join(pkgDir, mod.generatedDir ?? 'src/generated'), { recursive: true, force: true, maxRetries: 10, retryDelay: 50 });
-  await mod.generate({ ...set, brand, pkgDir, write, readJson, writeJson });
+  await mod.generate({ ...set, brand, pkgDir, write, readJson, writeJson, previousNames });
   console.log(`✓ ${target.padEnd(8)} ${String(files - before).padStart(5)} files  ${Date.now() - t0}ms  → ${mod.dir}`);
 }
 
