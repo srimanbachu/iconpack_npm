@@ -1,0 +1,48 @@
+{
+  "name": "my-icons-svelte",
+  "version": "0.1.0",
+  "description": "Signature duotone line icons as Svelte components (Svelte 4 and 5).",
+  "license": "ISC",
+  "type": "module",
+  "sideEffects": false,
+  "svelte": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "svelte": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./icons/*": {
+      "svelte": "./dist/generated/icons/*",
+      "default": "./dist/generated/icons/*"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "icons",
+    "svelte",
+    "sveltekit",
+    "svg",
+    "duotone",
+    "line-icons"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && cp -R src dist",
+    "test": "node test/ssr.mjs"
+  },
+  "dependencies": {
+    "my-icons": "0.1.0"
+  },
+  "peerDependencies": {
+    "svelte": "^4.0.0 || ^5.0.0"
+  },
+  "devDependencies": {
+    "svelte": "5.60.2"
+  }
+}
