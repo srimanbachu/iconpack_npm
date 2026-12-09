@@ -30,7 +30,6 @@ export const DOC_GROUPS: DocGroup[] = [
       { slug: 'typescript', title: 'TypeScript' },
       { slug: 'accessibility', title: 'Accessibility' },
       { slug: 'svg-files', title: 'Raw SVG files' },
-      { slug: 'migration', title: 'Migrating from Lucide' },
     ],
   },
   {
