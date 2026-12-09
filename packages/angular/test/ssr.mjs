@@ -20,7 +20,7 @@ Component({
   imports: [IconComponent],
   template: `
     <mi-icon id="a" [icon]="ChefHat" [size]="32" color="#a4a4a4" />
-    <mi-icon id="b" [icon]="Snowflake" strokeWidth="2" fillOpacity="0" />
+    <mi-icon id="b" [icon]="Snowflake" strokeWidth="2" />
     <mi-icon id="c" [icon]="ChefHat" label="Chef" [size]="48" absoluteStrokeWidth />
   `,
 })(App);
@@ -43,7 +43,7 @@ assert.match(a, /<svg[^>]*width="32"/);
 assert.match(a, /stroke="#a4a4a4"/);
 assert.match(a, /class="mi mi-chef-hat"/);
 assert.match(a, /aria-hidden="true"/);
-assert.match(a, /<g fill="#a4a4a4" stroke="none" opacity="0.46"><path d="M6 12.65/);
+assert.doesNotMatch(a, /<g/, 'no fill layer');
 assert.equal((a.match(/<path /g) ?? []).length, 5);
 assert.doesNotMatch(b, /<g /);
 assert.match(b, /stroke-width="2"/);
