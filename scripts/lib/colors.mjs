@@ -12,27 +12,36 @@
 //                   after a generic shape: circle-check -> check)
 //   4. CATEGORY   - Lucide category, by priority
 //   5. stone      - neutral grey
-// Then, for icons that extend a base icon with a badge (alarm-clock-check,
-// file-heart ...), the badge strokes get a status colour of their own.
+// Variants of a base icon are one colour: a status mark colours the whole
+// icon (user-round-minus red, bookmark-check green), any other mark keeps the
+// base colour (file-heart is a slate file).
 
-import svgpath from 'svgpath';
-
+// Strokes are dark enough that details drawn over their own fill (a face's
+// eyes, a tick inside a bookmark) keep >= 1.85:1 contrast with that fill,
+// like the chef-hat reference (1.7:1).
 export const TONES = {
   stone: '#A4A4A4', // neutral; white/grey things (reference: chef hat)
   ice: '#82CBDF', // cold, snow, ice (reference: snowflake)
-  sky: '#7DB4E6', // weather, air, messages
-  blue: '#6E9BE8', // tech, transport, info
-  indigo: '#8F94E8', // night, time, code, maths
-  violet: '#B08FE0', // magic, design, games, science
-  pink: '#EE93B6', // sweets, music, love, social
-  red: '#E8787A', // alarms, apples, danger, medical
-  orange: '#F0A262', // fire, carrots, food, sport
-  amber: '#E9B949', // sun, stars, gold, light
-  brown: '#C49A6C', // coffee, wood, bread, animals (light brown)
-  green: '#7CC08A', // leaves, plants, money, success
-  teal: '#5FBFAE', // maps, travel, health, security
-  slate: '#94A3B8', // files, tools, devices, buildings
+  sky: '#529BDE', // weather, air, water, messages
+  blue: '#6595E7', // tech, transport, info, people
+  indigo: '#8B90E7', // night, time, code, maths
+  violet: '#AA87DE', // magic, games, science
+  pink: '#E76798', // sweets, music, love, brains
+  peach: '#DE7A5C', // skin: hands, ears, brains
+  red: '#E76F71', // alarms, apples, danger, removal
+  orange: '#E57316', // fire, carrots, food, sport
+  amber: '#BF8D17', // sun, stars, gold, light, faces
+  brown: '#BD8D5A', // coffee, wood, bread, animals (light brown)
+  green: '#4FA561', // leaves, plants, money, success
+  teal: '#42A493', // maps, travel, health, security
+  slate: '#8898B0', // files, tools, devices, buildings
 };
+
+/** How far each fill is tinted toward white (ice is light, so its fill is paler). */
+const TINT = { [TONES.ice]: 0.78 };
+
+/** The fill colour that goes with a stroke colour. */
+export const fillFor = (hex) => tint(hex, TINT[hex] ?? 0.54);
 
 /** Fill = stroke tinted toward white (the chef-hat reference: A4 -> D5). */
 export function tint(hex, amount = 0.54) {
@@ -44,18 +53,96 @@ export function tint(hex, amount = 0.54) {
   return '#' + [16, 8, 0].map((s) => ch(s).toString(16).padStart(2, '0')).join('').toUpperCase();
 }
 
-const EXACT = {
-  'chef-hat': 'stone', // a white toque
-  snowflake: 'ice',
-  'egg': 'stone',
-  'cloud': 'sky',
-  'ghost': 'stone',
-  'skull': 'stone',
-  'bone': 'stone',
-  'milk': 'stone',
-  'salad': 'green',
-  'chef': 'stone',
+/** Explicit picks, from a review of every icon name. Win over everything. */
+const PICKS = {
+  stone: [
+    'chef-hat', 'egg', 'egg-off', 'ghost', 'skull', 'bone', 'milk', 'milk-off', 'contrast', 'golf-ball', 'panda',
+    'cigarette', 'cigarette-off', 'steering-wheel', 'tombstone', 'badge', 'import', 'list-tree', 'form', 'toggle-left',
+    'toggle-right', 'hat-glasses', 'square-asterisk', 'text-pen', 'x-line-top', 'stone', 'mouse-pointer',
+    'mouse-pointer-2', 'mouse-pointer-2-off', 'mouse-pointer-ban', 'mouse-pointer-click', 'square-mouse-pointer',
+    'square-dashed-mouse-pointer', 'pointer', 'pointer-off', 'command', 'option',
+  ],
+  ice: ['snowflake', 'refrigerator', 'thermometer-snowflake', 'ice-skate'],
+  sky: [
+    'droplet-off', 'bubbles', 'dam', 'faucet', 'soap-dispenser-droplet', 'towel-rack', 'toothbrush',
+    'toothbrush-sparkles', 'tube-lotion', 'martini', 'shower-head', 'fishing-hook', 'mailbox',
+  ],
+  blue: [
+    'nfc', 'solar-panel', 'vote', 'square-bookmark', 'persons-holding-hands', 'mars', 'mars-stroke', 'cast', 'languages',
+  ],
+  indigo: ['lambda', 'omega', 'phi', 'hash', 'minus-square'],
+  violet: [
+    'rectangle-goggles', 'paint-bucket', 'paint-gun', 'paint-roller', 'wallpaper', 'ungroup', 'send-to-back',
+    'switch-camera', 'camera-off', 'camcorder', 'camcorder-off', 'list-video', 'videotape', 'cinema',
+    'picture-in-picture', 'picture-in-picture-2', 'test-tube-diagonal', 'non-binary', 'transgender', 'origami',
+    'diagram-flow-horizontal',
+  ],
+  pink: [
+    'eraser', 'piggy-bank', 'cupcake', 'dessert', 'popsicle', 'list-music', 'keyboard-music',
+    'volume-2', 'worm', 'spool', 'heart-handshake', 'venus',
+  ],
+  peach: [
+    'brain', 'brain-cog', 'brain-off', 'ear', 'ear-off', 'hand', 'hand-fist', 'hand-grab', 'hand-metal',
+    'hand-helping', 'hands-folded', 'handshake', 'biceps-flexed', 'footprints', 'shell', 'brain-circuit',
+  ],
+  red: [
+    'wine', 'wine-off', 'bottle-wine', 'balloon', 'can', 'can-soda', 'target', 'flag', 'flag-off',
+    'flag-triangle-left', 'flag-triangle-right', 'lighthouse', 'thumbs-down', 'trending-down', 'battery-low',
+    'laser', 'thermometer', 'thermometer-sun', 'alarm-clock-off', 'pocket-knife', 'minus', 'hand-heart', 'toy-brick',
+  ],
+  orange: [
+    'baseball', 'beach-ball', 'bowling', 'boxing-glove', 'rugby-ball', 'shuttlecock', 'tennis-ball', 'goal',
+    'table-tennis', 'heater', 'brick-wall-fire', 'parasol',
+  ],
+  amber: [
+    'flashlight', 'flashlight-off', 'hard-hat', 'medal', 'spotlight', 'sticky-notes', 'radiation', 'biohazard',
+    'lamp-floor', 'notebook-pen', 'scale', 'concierge-bell', 'certificate', 'pyramid', 'forklift', 'wheat',
+    'wheat-off', 'rotate-ccw-key', 'hourglass', 'podium', 'pencil', 'pencil-line', 'pencil-off', 'pencil-sparkles',
+  ],
+  brown: [
+    'birdhouse', 'mound-shovel', 'utility-pole', 'lectern', 'paper-bag', 'broom', 'broom-sparkles', 'gavel',
+    'hiking-stick', 'signpost', 'signpost-big', 'fishing-rod', 'houses', 'brick-wall', 'bow-arrow',
+  ],
+  green: [
+    'germ', 'germ-off', 'hand-coins', 'list-checks', 'tractor', 'turtle', 'wallet-cards', 'receipt-text', 'bug-play', 'apple-core',
+  ],
+  teal: [
+    'diagram-sankey', 'graph-path', 'graph-hub', 'graph-star', 'chart-bell-curve', 'chart-gantt',
+    'chart-no-axes-gantt', 'square-chart-gantt', 'trending-up-down', 'diagram-flow-vertical', 'shield-lock',
+    'shield-house', 'pin-off', 'tickets', 'tickets-plane', 'shield-half',
+  ],
+  slate: [
+    'engine', 'hand-truck', 'road', 'airplay', 'display-port', 'hdmi-port', 'midi-port', 'card-sim', 'antenna',
+    'satellite', 'presentation', 'screen-share', 'screen-share-off', 'computer', 'pc-case', 'gpu', 'circuit-board',
+    'robot-arm', 'robot-vacuum', 'microwave', 'utensils', 'utensils-crossed', 'university', 'weight',
+    'weight-tilde', 'shredder', 'mosque', 'balcony', 'tool-case', 'cooking-pot', 'hand-platter', 'dome',
+  ],
 };
+const EXACT = {};
+for (const [tone, names] of Object.entries(PICKS)) for (const n of names) EXACT[n] = tone;
+
+/**
+ * Families that share a colour so related icons look alike. Matched against
+ * the whole name; the first match wins.
+ */
+const FAMILIES = [
+  // Media playback: pink, like the rest of audio/video.
+  [/^((circle|square|octagon|rectangle-horizontal|circle-fading)-)?(play|pause|stop)(-off)?$|^(rewind|fast-forward|skip-(back|forward)|step-(back|forward)|eject|repeat|repeat-1|repeat-2|repeat-off|shuffle)$/, 'pink'],
+  // Directions: arrows, chevrons, carets, moves, rotations - neutral.
+  [/^((circle|square)-)?(arrow|arrows|chevron|chevrons|carets|corner|move|stairs-arrow)(-|$)|^(rotate|refresh|iteration|undo|redo)(-|$)|^(log-in|log-out|external-link|fullscreen|maximize|maximize-2|minimize|minimize-2|expand|shrink|a-arrow-down|a-arrow-up)$/, 'stone'],
+  // Text and typography - neutral.
+  [/^((circle|square)-)?(letter|letters|case|text|heading|type|pilcrow|list|line|separator)(-|$)|^(a-large-small|baseline|italic|bold|underline|strikethrough|subscript|superscript|quote|ligature|whole-word|remove-formatting|ampersand|ampersands|asterisk|asterism|slash|ellipsis|ellipsis-vertical|space|letter-spacing|signature|section|square-text|square-menu|square-list|square-pilcrow|square-dashed-text|regex)$/, 'stone'],
+  // Layout and alignment - violet, with the design tools.
+  [/^(align|panel|panels|layout|columns|rows|grid|gap|margin|square-padding|between|stretch|dock|app-window|layer|layers|tally|square-dashed|square-stack|squares)(-|$)|^(proportions|ratio|frame|group|bring-to-front|blend|scaling|focus|crop|square-dimensions|square-round-corner|square-bottom-dashed-scissors|vector-polygon|vector-square|spline|spline-pointer)$/, 'violet'],
+  // Plain shapes - violet.
+  [/^(circle|square|triangle|octagon|pentagon|hexagon|squircle|ellipse|diamond|rectangle-horizontal|rectangle-vertical|rectangle-circle|rectangle-ellipsis|cone|cuboid|cylinder|torus|astroid|shapes|circle-dashed|circle-dot|circle-dot-dashed|circle-small|circle-pile|circle-off|square-off|square-dot|square-square|squircle-dashed|triangle-dashed|triangle-right|square-dashed|torus)$/, 'violet'],
+  // Charts and diagrams - teal.
+  [/^(chart|square-chart|diagram)(-|$)/, 'teal'],
+  // Data tables - slate (a "table" here is a spreadsheet, not furniture).
+  [/^table(-(2|cells-merge|cells-split|columns-split|of-contents|properties|rows-split))?$/, 'slate'],
+  // Zodiac signs.
+  [/^zodiac-/, 'violet'],
+];
 
 /** name -> { main tone, element index -> tone } for icons with several parts. */
 const MULTI = {
@@ -78,6 +165,8 @@ const MULTI = {
   'cloud-snow': { main: 'sky', parts: { 1: 'ice', 2: 'ice', 3: 'ice', 4: 'ice', 5: 'ice', 6: 'ice' } },
   'cloud-moon': { main: 'sky', parts: { 1: 'indigo' } },
   'moon-star': { main: 'indigo', parts: { 0: 'amber', 1: 'amber' } },
+  eclipse: { main: 'amber', parts: { 1: 'indigo' } }, // the sun, with the moon's edge
+  'sun-moon': { main: 'amber', parts: { 1: 'indigo' } },
   'sun-snow': { main: 'amber', parts: { 3: 'ice', 4: 'ice', 5: 'ice', 6: 'ice', 8: 'ice' } },
   rainbow: { main: 'red', parts: { 1: 'amber', 2: 'sky' } },
   lightbulb: { main: 'amber', parts: { 1: 'slate', 2: 'slate' } },
@@ -244,149 +333,72 @@ const CATEGORY_TONES = [
   ['shopping', 'pink'],
 ];
 
-/** Badge words appended to a base icon -> colour of the badge strokes. */
-const BADGE_TONES = {
+/**
+ * Status marks added to a base icon colour the whole icon
+ * (user-round-minus is red, bookmark-check green). Other marks (heart,
+ * clock, lock ...) leave the icon in its base colour.
+ */
+const STATUS_TONES = {
   check: 'green',
   'check-check': 'green',
-  x: 'red',
+  'check-2': 'green',
   plus: 'green',
+  x: 'red',
   minus: 'red',
-  heart: 'red',
   alert: 'amber',
   'exclamation-point': 'amber',
   'question-mark': 'blue',
-  star: 'amber',
-  lock: 'amber',
-  'lock-open': 'amber',
-  clock: 'indigo',
-  search: 'blue',
-  pen: 'violet',
-  pencil: 'violet',
-  cog: 'slate',
-  settings: 'slate',
-  user: 'blue',
-  up: 'teal',
-  down: 'teal',
-  'arrow-up': 'teal',
-  'arrow-down': 'teal',
-  'arrow-right': 'teal',
-  'arrow-left': 'teal',
-  dot: 'red',
-  sync: 'teal',
-  'refresh-cw': 'teal',
-  share: 'blue',
-  key: 'amber',
-  shield: 'teal',
-  link: 'blue',
-  zap: 'amber',
 };
 
-/** Tone for an icon as a whole (before per-part colouring). */
-export function mainTone(name, categories) {
-  if (EXACT[name]) return EXACT[name];
-  if (MULTI[name]) return MULTI[name].main;
+/** A status mark at the end of the name (never on letters: letter-x is an x). */
+function statusTone(name) {
+  if (/(^|-)letter-/.test(name)) return undefined;
+  const words = name.split('-');
+  for (let n = 2; n >= 1; n--) {
+    const tail = words.slice(-n).join('-');
+    if (words.length > n && STATUS_TONES[tail]) return STATUS_TONES[tail];
+  }
+  return undefined;
+}
+
+function wordTone(name) {
   if (WORD_TONE.has(name)) return WORD_TONE.get(name);
   const words = name.split('-');
   if (SHAPES.has(words[0]) && words.length > 1) {
-    const inner = words.slice(1).join('-');
-    const t = WORD_TONE.get(inner) ?? WORD_TONE.get(words[1]);
+    const t = WORD_TONE.get(words.slice(1).join('-')) ?? WORD_TONE.get(words[1]);
     if (t) return t;
   }
-  const firstTwo = words.slice(0, 2).join('-');
-  const t = WORD_TONE.get(firstTwo) ?? WORD_TONE.get(words[0]);
-  if (t) return t;
+  return WORD_TONE.get(words.slice(0, 2).join('-')) ?? WORD_TONE.get(words[0]);
+}
+
+/**
+ * Tone for an icon as a whole:
+ * explicit pick > multi-part main > status mark > family > subject word >
+ * the icon it extends > category > stone.
+ */
+export function mainTone(name, categories = [], base) {
+  if (EXACT[name]) return EXACT[name];
+  if (MULTI[name]) return MULTI[name].main;
+  const status = statusTone(name);
+  if (status) return status;
+  for (const [re, tone] of FAMILIES) if (re.test(name)) return tone;
+  const word = wordTone(name);
+  if (word) return word;
+  if (base && base !== name) {
+    const t = EXACT[base] ?? MULTI[base]?.main ?? FAMILIES.find(([re]) => re.test(base))?.[1] ?? wordTone(base);
+    if (t) return t;
+  }
   for (const [cat, tone] of CATEGORY_TONES) if (categories.includes(cat)) return tone;
   return 'stone';
 }
 
-// ---- geometry helpers for badge detection --------------------------------
-
-export function bbox([tag, a]) {
-  const n = (k) => Number(a[k] ?? 0);
-  switch (tag) {
-    case 'circle':
-      return [n('cx') - n('r'), n('cy') - n('r'), n('cx') + n('r'), n('cy') + n('r')];
-    case 'ellipse':
-      return [n('cx') - n('rx'), n('cy') - n('ry'), n('cx') + n('rx'), n('cy') + n('ry')];
-    case 'rect':
-      return [n('x'), n('y'), n('x') + n('width'), n('y') + n('height')];
-    case 'line':
-      return [Math.min(n('x1'), n('x2')), Math.min(n('y1'), n('y2')), Math.max(n('x1'), n('x2')), Math.max(n('y1'), n('y2'))];
-    case 'polyline':
-    case 'polygon': {
-      const p = a.points.trim().split(/[\s,]+/).map(Number);
-      const xs = p.filter((_, i) => i % 2 === 0);
-      const ys = p.filter((_, i) => i % 2 === 1);
-      return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
-    }
-    case 'path': {
-      let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
-      const add = (x, y) => {
-        minX = Math.min(minX, x); maxX = Math.max(maxX, x);
-        minY = Math.min(minY, y); maxY = Math.max(maxY, y);
-      };
-      svgpath(a.d).abs().unshort().iterate((seg, _i, x, y) => {
-        const c = seg[0];
-        if (c === 'Z') return;
-        if (c === 'H') return add(seg[1], y);
-        if (c === 'V') return add(x, seg[1]);
-        if (c === 'A') {
-          // Arcs can bulge past their end points: over-estimate by the radius
-          // around the chord midpoint (errs towards "large", i.e. not a badge).
-          const r = Math.max(seg[1], seg[2]);
-          const mx = (x + seg[6]) / 2, my = (y + seg[7]) / 2;
-          add(seg[6], seg[7]);
-          add(mx - r, my - r);
-          return add(mx + r, my + r);
-        }
-        for (let i = 1; i + 1 < seg.length; i += 2) add(seg[i], seg[i + 1]);
-      });
-      return [minX, minY, maxX, maxY];
-    }
-    default:
-      return [0, 0, 24, 24];
-  }
-}
-
-const key = ([tag, a]) => tag + JSON.stringify(Object.entries(a).sort());
-
 /**
- * Work out per-element tones for a Lucide icon.
- * @param {string} name
- * @param {[string, Record<string,string>][]} elements  Lucide node
- * @param {{ categories: string[], base?: string, baseElements?: any[] }} info
- * @returns {{ tones: string[], main: string, badge?: string }} tone name per element
+ * One colour per icon, except the hand-coloured MULTI icons.
+ * @returns {{ tones: string[], main: string }} tone name per element
  */
-export function elementTones(name, elements, { categories, base, baseElements }) {
-  const main = mainTone(name, categories);
-  const tones = elements.map(() => main);
-
+export function elementTones(name, elements, { categories, base }) {
   const multi = MULTI[name];
-  if (multi) {
-    for (const [i, tone] of Object.entries(multi.parts)) if (tones[i] !== undefined) tones[i] = tone;
-    return { tones, main };
-  }
-
-  // Badge: compare with the base icon this one extends.
-  if (base && baseElements && name.startsWith(base + '-')) {
-    const rest = name.slice(base.length + 1);
-    const badgeTone = BADGE_TONES[rest] ?? BADGE_TONES[rest.split('-')[0]];
-    if (badgeTone && badgeTone !== main) {
-      const baseKeys = new Set(baseElements.map(key));
-      const added = elements.map((el, i) => (baseKeys.has(key(el)) ? -1 : i)).filter((i) => i >= 0);
-      // Badges are small marks; reshaped base outlines are large.
-      const small = added.filter((i) => {
-        const [x0, y0, x1, y1] = bbox(elements[i]);
-        return x1 - x0 <= 10 && y1 - y0 <= 10;
-      });
-      if (small.length && small.length < elements.length) {
-        for (const i of small) tones[i] = badgeTone;
-        // The base keeps its own character colour.
-        const baseTone = mainTone(base, categories);
-        for (let i = 0; i < tones.length; i++) if (!small.includes(i)) tones[i] = baseTone;
-        return { tones, main: baseTone, badge: badgeTone };
-      }
-    }
-  }
-  return { tones, main };
+  if (multi) return { tones: elements.map((_, i) => multi.parts[i] ?? multi.main), main: multi.main };
+  const main = mainTone(name, categories, base);
+  return { tones: elements.map(() => main), main };
 }
