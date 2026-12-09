@@ -38,7 +38,7 @@
   align-items: center;
   min-height: 36px;
   padding: 0 var(--s-3);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   color: var(--text-muted);
   font-size: var(--fs-sm);
   font-weight: 500;
