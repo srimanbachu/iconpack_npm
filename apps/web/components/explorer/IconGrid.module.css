@@ -1,0 +1,71 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: var(--s-1);
+}
+
+.cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  padding: var(--s-3) var(--s-2) var(--s-2);
+  border-radius: var(--radius);
+  color: var(--icon-color, var(--text));
+  cursor: pointer;
+  /* Skip layout/paint for off-screen cells. */
+  content-visibility: auto;
+  contain-intrinsic-size: 96px 96px;
+  transition:
+    background-color var(--t-fast) var(--ease),
+    transform var(--t-fast) var(--ease);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cell:hover {
+  background: var(--surface-2);
+}
+
+.cell:active {
+  transform: scale(0.96);
+}
+
+.cell:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.cell[aria-selected='true'] {
+  background: var(--accent-soft);
+}
+
+/* Customisation flows in through variables on .grid's ancestor. */
+.icon {
+  flex: none;
+  width: var(--icon-size, 24px);
+  height: var(--icon-size, 24px);
+  stroke-width: var(--icon-stroke, 1.25);
+}
+
+.icon > g {
+  opacity: var(--icon-fill, 0.46);
+}
+
+.label {
+  max-width: 100%;
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: 11px;
+  line-height: 1.3;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cell:hover .label,
+.cell[aria-selected='true'] .label {
+  color: var(--text);
+}
