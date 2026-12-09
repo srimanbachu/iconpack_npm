@@ -18,57 +18,70 @@ export const USAGE: Record<Framework, { file: string; code: string; note: string
   react: {
     file: 'Menu.tsx',
     note: 'Every icon is a component that forwards refs and accepts any SVG prop. Unused icons are tree-shaken.',
-    code: `import { ChefHat } from '${p.react}';
+    code: `import { Coffee, Leaf } from '${p.react}';
 
 export function Menu() {
-  return <ChefHat size={20} color="#82CBDF" />;
+  return (
+    <>
+      {/* Character colours: a light brown cup */}
+      <Coffee size={20} />
+      {/* One colour: follows the text */}
+      <Leaf size={20} color="currentColor" />
+    </>
+  );
 }`,
   },
   vue: {
     file: 'Menu.vue',
     note: 'Works with Vue 3.3+. Attributes such as class and style merge onto the <svg>.',
     code: `<script setup>
-import { ChefHat } from '${p.vue}';
+import { Coffee, Leaf } from '${p.vue}';
 </script>
 
 <template>
-  <ChefHat :size="20" color="#82CBDF" />
+  <Coffee :size="20" />
+  <Leaf :size="20" color="currentColor" />
 </template>`,
   },
   svelte: {
     file: 'Menu.svelte',
     note: 'Ships .svelte sources and runs on Svelte 4 and Svelte 5.',
     code: `<script>
-  import { ChefHat } from '${p.svelte}';
+  import { Coffee, Leaf } from '${p.svelte}';
 </script>
 
-<ChefHat size={20} color="#82CBDF" />`,
+<Coffee size={20} />
+<Leaf size={20} color="currentColor" />`,
   },
   angular: {
     file: 'menu.component.ts',
     note: 'A standalone component for Angular 17+. Icon data is plain objects, so unused icons are tree-shaken.',
     code: `import { Component } from '@angular/core';
-import { IconComponent, ChefHat } from '${p.angular}';
+import { IconComponent, Coffee, Leaf } from '${p.angular}';
 
 @Component({
   selector: 'app-menu',
   imports: [IconComponent],
-  template: \`<${brand.angularSelector} [icon]="ChefHat" [size]="20" color="#82CBDF" />\`,
+  template: \`
+    <${brand.angularSelector} [icon]="Coffee" [size]="20" />
+    <${brand.angularSelector} [icon]="Leaf" [size]="20" color="currentColor" />
+  \`,
 })
 export class MenuComponent {
-  protected readonly ChefHat = ChefHat;
+  protected readonly Coffee = Coffee;
+  protected readonly Leaf = Leaf;
 }`,
   },
   vanilla: {
     file: 'main.js',
     note: `No framework needed. Raw files are also available at ${p.core}/svg/<name>.svg.`,
-    code: `import { ChefHat, toSvg, createElement } from '${p.core}';
+    code: `import { Coffee, toSvg, createElement } from '${p.core}';
 
 // As a string (templates, server rendering, email)
-const markup = toSvg(ChefHat, { size: 20 });
+const markup = toSvg(Coffee, { size: 20 });
 
-// As a DOM node
-document.body.append(createElement(ChefHat, { size: 20, color: '#82CBDF' }));`,
+// As a DOM node, in one colour
+document.body.append(createElement(Coffee, { size: 20, color: 'currentColor' }));`,
   },
 };
 
@@ -96,7 +109,7 @@ export const PROPS: { name: string; type: string; fallback: string; description:
   {
     name: 'fillOpacity',
     type: 'number',
-    fallback: String(brand.defaults.fillOpacity),
+    fallback: `1 (${brand.defaults.fillOpacity} with color)`,
     description: 'Strength of the duotone fill. 0 gives pure line icons.',
   },
 ];

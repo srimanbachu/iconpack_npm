@@ -1,11 +1,9 @@
-.section {
+.guide {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  justify-items: start;
-  gap: var(--s-5);
-  padding-block: var(--s-8);
-  border-top: 1px solid var(--line);
-  margin-top: var(--s-8);
+  gap: var(--s-7);
+  max-width: 960px;
+  padding-block: var(--s-6) var(--s-8);
 }
 
 .intro {
@@ -13,13 +11,31 @@
   gap: var(--s-2);
 }
 
-.heading {
+.title {
   font-size: var(--fs-xl);
   font-weight: 600;
 }
 
-.lede {
+.lede,
+.text {
+  max-width: 68ch;
   color: var(--text-muted);
+}
+
+.text code {
+  color: var(--text);
+}
+
+.section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: var(--s-4);
+}
+
+.heading {
+  font-size: var(--fs-lg);
+  font-weight: 600;
 }
 
 .steps {
@@ -30,13 +46,11 @@
   align-items: start;
 }
 
-.step,
-.props {
+.step {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--s-3);
   min-width: 0;
-  width: 100%;
 }
 
 .stepTitle {
@@ -59,10 +73,41 @@
   font-size: var(--fs-sm);
 }
 
+.compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-4);
+  width: 100%;
+}
+
+.sample {
+  display: grid;
+  gap: var(--s-3);
+  margin: 0;
+  padding: var(--s-5);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+}
+
+.sampleIcons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+}
+
+.sample figcaption {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+/* Rows are told apart by alternating surfaces, not lines. */
 .tableWrap {
+  width: 100%;
   overflow-x: auto;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
 }
 
 .table {
@@ -76,17 +121,15 @@
   padding: var(--s-3) var(--s-4);
   text-align: left;
   vertical-align: top;
-  border-bottom: 1px solid var(--line);
-}
-
-.table tbody tr:last-child > * {
-  border-bottom: 0;
 }
 
 .table thead th {
   color: var(--text-muted);
   font-size: var(--fs-xs);
   font-weight: 500;
+}
+
+.table tbody tr:nth-child(odd) {
   background: var(--surface-1);
 }
 
@@ -96,17 +139,17 @@
 }
 
 .table code {
-  color: var(--text-strong);
   white-space: nowrap;
 }
 
 .table td:last-child {
-  color: var(--text);
   min-width: 220px;
+  color: var(--text-muted);
 }
 
 @media (max-width: 900px) {
-  .steps {
+  .steps,
+  .compare {
     grid-template-columns: minmax(0, 1fr);
   }
 }
