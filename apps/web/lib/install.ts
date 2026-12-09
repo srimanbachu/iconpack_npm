@@ -94,6 +94,12 @@ export const PROPS: { name: string; type: string; fallback: string; description:
     description: 'Draw the icon in one colour, e.g. currentColor.',
   },
   {
+    name: 'mode',
+    type: "'auto' | 'light' | 'dark'",
+    fallback: "'auto'",
+    description: "Light or dark shades. auto follows the page's color-scheme, so icons switch with your theme.",
+  },
+  {
     name: 'strokeWidth',
     type: 'number | string',
     fallback: String(brand.defaults.strokeWidth),
