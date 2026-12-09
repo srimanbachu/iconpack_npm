@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 2093,
+  "count": 2118,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -47483,6 +47483,459 @@
         "telegraph pole",
         "power lines",
         "phone"
+      ]
+    },
+    "van": {
+      "component": "Van",
+      "tags": [
+        "minivan",
+        "cart",
+        "wagon",
+        "truck",
+        "lorry",
+        "trailer",
+        "camper",
+        "vehicle",
+        "drive",
+        "trip",
+        "journey",
+        "van",
+        "transport",
+        "carriage",
+        "delivery",
+        "travel"
+      ]
+    },
+    "variable": {
+      "component": "Variable",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "code",
+        "coding",
+        "programming",
+        "symbol",
+        "calculate",
+        "algebra",
+        "x",
+        "parentheses",
+        "parenthesis",
+        "brackets",
+        "parameter",
+        "(",
+        ")"
+      ]
+    },
+    "vault": {
+      "component": "Vault",
+      "tags": [
+        "safe",
+        "lockbox",
+        "deposit",
+        "locker",
+        "coffer",
+        "strongbox",
+        "safety",
+        "secure",
+        "storage",
+        "valuables",
+        "bank"
+      ]
+    },
+    "vector-polygon": {
+      "component": "VectorPolygon",
+      "tags": [
+        "map",
+        "vector",
+        "geometry",
+        "coordinates",
+        "shape",
+        "location",
+        "boundary",
+        "area",
+        "region",
+        "gis",
+        "geospatial",
+        "vertices",
+        "points",
+        "outline",
+        "drawing",
+        "design",
+        "math"
+      ]
+    },
+    "vector-square": {
+      "component": "VectorSquare",
+      "tags": [
+        "shape",
+        "geometry",
+        "art",
+        "width",
+        "height",
+        "size",
+        "calculate",
+        "measure",
+        "select",
+        "graphics",
+        "box"
+      ]
+    },
+    "vegan": {
+      "component": "Vegan",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "vegetarian",
+        "fruitarian",
+        "herbivorous",
+        "animal rights",
+        "diet"
+      ]
+    },
+    "venetian-mask": {
+      "component": "VenetianMask",
+      "tags": [
+        "mask",
+        "masquerade",
+        "impersonate",
+        "secret",
+        "incognito"
+      ]
+    },
+    "venus": {
+      "component": "Venus",
+      "tags": [
+        "gender",
+        "sex",
+        "female",
+        "feminine",
+        "woman",
+        "girl"
+      ]
+    },
+    "venus-and-mars": {
+      "component": "VenusAndMars",
+      "tags": [
+        "gender",
+        "sex",
+        "intersex",
+        "androgynous",
+        "hermaphrodite"
+      ]
+    },
+    "vibrate": {
+      "component": "Vibrate",
+      "tags": [
+        "smartphone",
+        "notification",
+        "rumble",
+        "haptic feedback",
+        "screen"
+      ]
+    },
+    "vibrate-off": {
+      "component": "VibrateOff",
+      "tags": [
+        "smartphone",
+        "notification",
+        "rumble",
+        "haptic feedback",
+        "screen",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "notifications"
+      ]
+    },
+    "video": {
+      "component": "Video",
+      "tags": [
+        "camera",
+        "movie",
+        "film",
+        "recording",
+        "motion picture",
+        "camcorder",
+        "reel"
+      ]
+    },
+    "video-off": {
+      "component": "VideoOff",
+      "tags": [
+        "camera",
+        "movie",
+        "film",
+        "recording",
+        "motion picture",
+        "camcorder",
+        "reel",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "videotape": {
+      "component": "Videotape",
+      "tags": [
+        "vhs",
+        "movie",
+        "film",
+        "recording",
+        "motion picture",
+        "showreel",
+        "cassette"
+      ]
+    },
+    "view": {
+      "component": "View",
+      "tags": [
+        "eye",
+        "look"
+      ]
+    },
+    "virus": {
+      "component": "Virus",
+      "tags": [
+        "pathogen",
+        "infection",
+        "disease",
+        "illness",
+        "contagion",
+        "outbreak",
+        "pandemic",
+        "epidemic",
+        "covid",
+        "coronavirus",
+        "germ",
+        "microbe",
+        "microorganism",
+        "biology",
+        "medical",
+        "healthcare",
+        "malware",
+        "cybersecurity",
+        "threat"
+      ]
+    },
+    "virus-off": {
+      "component": "VirusOff",
+      "tags": [
+        "pathogen",
+        "infection",
+        "disease",
+        "illness",
+        "contagion",
+        "outbreak",
+        "pandemic",
+        "epidemic",
+        "covid",
+        "coronavirus",
+        "germ",
+        "microbe",
+        "microorganism",
+        "biology",
+        "medical",
+        "healthcare",
+        "malware",
+        "cybersecurity",
+        "threat",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "antivirus",
+        "removed",
+        "clean",
+        "safe",
+        "prevention",
+        "quarantine"
+      ]
+    },
+    "voicemail": {
+      "component": "Voicemail",
+      "tags": [
+        "phone",
+        "cassette",
+        "tape",
+        "reel",
+        "recording",
+        "audio"
+      ]
+    },
+    "volleyball": {
+      "component": "Volleyball",
+      "tags": [
+        "beach",
+        "sand",
+        "net",
+        "holiday",
+        "vacation",
+        "summer",
+        "soccer",
+        "football",
+        "futbol",
+        "kick",
+        "pitch",
+        "goal",
+        "score",
+        "bounce",
+        "leather",
+        "wool",
+        "yarn",
+        "knitting",
+        "sewing",
+        "thread",
+        "embroidery",
+        "textile"
+      ]
+    },
+    "volume": {
+      "component": "Volume",
+      "tags": [
+        "music",
+        "sound",
+        "mute",
+        "speaker"
+      ]
+    },
+    "volume-1": {
+      "component": "Volume1",
+      "tags": [
+        "music",
+        "sound",
+        "mute",
+        "speaker"
+      ]
+    },
+    "volume-2": {
+      "component": "Volume2",
+      "tags": [
+        "music",
+        "sound",
+        "mute",
+        "speaker"
+      ]
+    },
+    "volume-off": {
+      "component": "VolumeOff",
+      "tags": [
+        "music",
+        "sound",
+        "mute",
+        "speaker",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "volume-x": {
+      "component": "VolumeX",
+      "tags": [
+        "music",
+        "sound",
+        "mute",
+        "speaker"
+      ]
+    },
+    "vote": {
+      "component": "Vote",
+      "tags": [
+        "vote",
+        "poll",
+        "ballot",
+        "political",
+        "social",
+        "check",
+        "tick"
       ]
     }
   }
