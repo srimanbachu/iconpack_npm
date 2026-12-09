@@ -20,8 +20,8 @@
 }
 
 .pre:focus-visible {
-  outline-offset: -2px;
   border-radius: var(--radius);
+  background: var(--surface-2);
 }
 
 .copy {
