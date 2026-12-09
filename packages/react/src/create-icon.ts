@@ -14,10 +14,10 @@ const hasAccessibleName = (props: Record<string, unknown>) =>
  * @example <Icon icon={ChefHat} size={20} />
  */
 export const Icon = forwardRef<SVGSVGElement, IconProps & { icon: IconData }>(function Icon(
-  { icon, size, color, strokeWidth, absoluteStrokeWidth, fillColor, fillOpacity, className, children, ...rest },
+  { icon, size, color, strokeWidth, absoluteStrokeWidth, className, children, ...rest },
   ref,
 ) {
-  const r = resolveIcon(icon, { size, color, strokeWidth, absoluteStrokeWidth, fillColor, fillOpacity });
+  const r = resolveIcon(icon, { size, color, strokeWidth, absoluteStrokeWidth });
   const {
     class: baseClass,
     'stroke-width': sw,
