@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 2118,
+  "count": 2162,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -47936,6 +47936,875 @@
         "social",
         "check",
         "tick"
+      ]
+    },
+    "wallet": {
+      "component": "Wallet",
+      "tags": [
+        "money",
+        "finance",
+        "pocket",
+        "budget"
+      ]
+    },
+    "wallet-cards": {
+      "component": "WalletCards",
+      "tags": [
+        "money",
+        "finance",
+        "pocket",
+        "budget",
+        "wallet",
+        "cards",
+        "banking",
+        "cash",
+        "debit",
+        "transport",
+        "credit",
+        "purchase",
+        "payment",
+        "shopping",
+        "retail",
+        "consumer",
+        "cc"
+      ]
+    },
+    "wallet-minimal": {
+      "component": "WalletMinimal",
+      "tags": [
+        "money",
+        "finance",
+        "pocket",
+        "budget"
+      ],
+      "aliases": [
+        "wallet-2"
+      ]
+    },
+    "wallpaper": {
+      "component": "Wallpaper",
+      "tags": [
+        "background",
+        "texture",
+        "image",
+        "art",
+        "design",
+        "visual",
+        "decor",
+        "pattern",
+        "screen",
+        "cover",
+        "lock screen"
+      ]
+    },
+    "wand": {
+      "component": "Wand",
+      "tags": [
+        "sparkle",
+        "magic",
+        "ai",
+        "stars",
+        "glitter",
+        "shimmer",
+        "twinkle",
+        "shine",
+        "shiny",
+        "enchantment",
+        "polish",
+        "sanitize",
+        "artificial intelligence",
+        "smart",
+        "assistant",
+        "automation",
+        "generate",
+        "enhancement",
+        "wizard",
+        "magician",
+        "selection"
+      ]
+    },
+    "wand-sparkles": {
+      "component": "WandSparkles",
+      "tags": [
+        "sparkle",
+        "magic",
+        "ai",
+        "stars",
+        "glitter",
+        "shimmer",
+        "twinkle",
+        "shine",
+        "shiny",
+        "enchantment",
+        "polish",
+        "sanitize",
+        "artificial intelligence",
+        "smart",
+        "assistant",
+        "automation",
+        "generate",
+        "enhancement",
+        "wizard",
+        "magician",
+        "selection"
+      ],
+      "aliases": [
+        "wand-2"
+      ]
+    },
+    "warehouse": {
+      "component": "Warehouse",
+      "tags": [
+        "storage",
+        "storehouse",
+        "depot",
+        "depository",
+        "repository",
+        "stockroom",
+        "logistics",
+        "building"
+      ]
+    },
+    "warehouse-waves": {
+      "component": "WarehouseWaves",
+      "tags": [
+        "storage",
+        "storehouse",
+        "depot",
+        "depository",
+        "repository",
+        "stockroom",
+        "logistics",
+        "building",
+        "lakehouse",
+        "lake warehouse",
+        "data lake",
+        "data warehouse",
+        "data platform",
+        "analytics",
+        "big data",
+        "water",
+        "lake"
+      ]
+    },
+    "washing-machine": {
+      "component": "WashingMachine",
+      "tags": [
+        "tumble dryer",
+        "amenities",
+        "electronics",
+        "cycle",
+        "clothes",
+        "rinse",
+        "spin",
+        "drum"
+      ]
+    },
+    "watch": {
+      "component": "Watch",
+      "tags": [
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history"
+      ]
+    },
+    "waves-arrow-down": {
+      "component": "WavesArrowDown",
+      "tags": [
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "water",
+        "sea",
+        "level",
+        "sound",
+        "hertz",
+        "wavelength",
+        "vibrate",
+        "low",
+        "tide",
+        "ocean",
+        "rising",
+        "down",
+        "falling"
+      ]
+    },
+    "waves-arrow-up": {
+      "component": "WavesArrowUp",
+      "tags": [
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "water",
+        "sea",
+        "level",
+        "sound",
+        "hertz",
+        "wavelength",
+        "vibrate",
+        "high",
+        "tide",
+        "ocean",
+        "rising"
+      ]
+    },
+    "waves-horizontal": {
+      "component": "WavesHorizontal",
+      "tags": [
+        "water",
+        "sea",
+        "sound",
+        "hertz",
+        "wavelength",
+        "vibrate",
+        "ocean",
+        "swimming",
+        "frequency"
+      ],
+      "aliases": [
+        "waves"
+      ]
+    },
+    "waves-ladder": {
+      "component": "WavesLadder",
+      "tags": [
+        "swimming",
+        "water",
+        "pool",
+        "lifeguard",
+        "ocean",
+        "🌊",
+        "🏊‍♂️",
+        "🏊‍♀️",
+        "🏊",
+        "🥽"
+      ]
+    },
+    "waves-vertical": {
+      "component": "WavesVertical",
+      "tags": [
+        "steam",
+        "warmth",
+        "temperature",
+        "burn",
+        "hot",
+        "boiling",
+        "heat",
+        "smoke",
+        "vapor",
+        "smell",
+        "aroma",
+        "sauna"
+      ]
+    },
+    "waypoints": {
+      "component": "Waypoints",
+      "tags": [
+        "network",
+        "nodes",
+        "edges",
+        "links",
+        "connections",
+        "relationships",
+        "structure",
+        "topology",
+        "indirection",
+        "vpn",
+        "virtual private network",
+        "proxy",
+        "bounce",
+        "reroute",
+        "path",
+        "journey",
+        "planner",
+        "stops",
+        "stations",
+        "shared",
+        "spread",
+        "viral"
+      ]
+    },
+    "webcam": {
+      "component": "Webcam",
+      "tags": [
+        "camera",
+        "security"
+      ]
+    },
+    "webcam-off": {
+      "component": "WebcamOff",
+      "tags": [
+        "camera",
+        "security",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "webhook": {
+      "component": "Webhook",
+      "tags": [
+        "push",
+        "api",
+        "interface",
+        "callback"
+      ]
+    },
+    "webhook-off": {
+      "component": "WebhookOff",
+      "tags": [
+        "push",
+        "api",
+        "interface",
+        "callback",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "weight": {
+      "component": "Weight",
+      "tags": [
+        "mass",
+        "heavy",
+        "lead",
+        "metal",
+        "measure",
+        "geometry",
+        "scales",
+        "balance"
+      ]
+    },
+    "weight-tilde": {
+      "component": "WeightTilde",
+      "tags": [
+        "measure",
+        "scale",
+        "estimate",
+        "load",
+        "balance",
+        "size",
+        "measurement",
+        "quantity",
+        "mass"
+      ]
+    },
+    "wheat": {
+      "component": "Wheat",
+      "tags": [
+        "corn",
+        "cereal",
+        "grain",
+        "gluten"
+      ]
+    },
+    "wheat-off": {
+      "component": "WheatOff",
+      "tags": [
+        "corn",
+        "cereal",
+        "grain",
+        "gluten",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "gluten free",
+        "allergy",
+        "intolerance",
+        "diet"
+      ]
+    },
+    "whistle": {
+      "component": "Whistle",
+      "tags": [
+        "alert",
+        "signal",
+        "sound",
+        "blow",
+        "noise",
+        "coach",
+        "trainer",
+        "referee",
+        "gym",
+        "game",
+        "training",
+        "sports",
+        "traffic cops",
+        "police",
+        "lifeguard",
+        "safety",
+        "rescue",
+        "emergency"
+      ]
+    },
+    "whole-word": {
+      "component": "WholeWord",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "selection",
+        "letters",
+        "characters"
+      ]
+    },
+    "wifi": {
+      "component": "Wifi",
+      "tags": [
+        "connection",
+        "signal",
+        "wireless",
+        "network"
+      ]
+    },
+    "wifi-cog": {
+      "component": "WifiCog",
+      "tags": [
+        "connection",
+        "signal",
+        "wireless",
+        "network",
+        "cog",
+        "cogwheel",
+        "gear",
+        "pinion",
+        "sprocket",
+        "settings",
+        "configuration",
+        "preferences",
+        "options",
+        "customization",
+        "controls",
+        "control panel",
+        "edit",
+        "tools",
+        "directory",
+        "control"
+      ]
+    },
+    "wifi-high": {
+      "component": "WifiHigh",
+      "tags": [
+        "connection",
+        "signal",
+        "wireless",
+        "network"
+      ]
+    },
+    "wifi-lock": {
+      "component": "WifiLock",
+      "tags": [
+        "connection",
+        "signal",
+        "wireless",
+        "network",
+        "lock",
+        "padlock",
+        "private",
+        "privacy",
+        "protection",
+        "password",
+        "secure",
+        "security",
+        "safety",
+        "protected",
+        "restricted",
+        "encrypted",
+        "authorization",
+        "read-only",
+        "blocked",
+        "locked",
+        "admin",
+        "hotspot",
+        "ssid",
+        "guest",
+        "router",
+        "access",
+        "authentication"
+      ]
+    },
+    "wifi-low": {
+      "component": "WifiLow",
+      "tags": [
+        "connection",
+        "signal",
+        "wireless",
+        "network"
+      ]
+    },
+    "wifi-off": {
+      "component": "WifiOff",
+      "tags": [
+        "connection",
+        "signal",
+        "wireless",
+        "network",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "disconnected"
+      ]
+    },
+    "wifi-pen": {
+      "component": "WifiPen",
+      "tags": [
+        "connection",
+        "signal",
+        "wireless",
+        "network",
+        "edit",
+        "modify",
+        "update",
+        "revise",
+        "amend",
+        "create",
+        "change",
+        "write",
+        "writer",
+        "writing",
+        "pencil",
+        "compose",
+        "draft",
+        "author",
+        "annotate",
+        "comment",
+        "note",
+        "draw",
+        "sketch",
+        "doodle",
+        "rename",
+        "customize"
+      ]
+    },
+    "wifi-sync": {
+      "component": "WifiSync",
+      "tags": [
+        "connection",
+        "signal",
+        "wireless",
+        "network",
+        "synchronize",
+        "synchronise",
+        "refresh",
+        "reload",
+        "update",
+        "reconnect",
+        "retry",
+        "renew",
+        "rerun",
+        "repeat",
+        "cycle",
+        "reset",
+        "restart"
+      ]
+    },
+    "wifi-zero": {
+      "component": "WifiZero",
+      "tags": [
+        "connection",
+        "signal",
+        "wireless",
+        "network"
+      ]
+    },
+    "wind": {
+      "component": "Wind",
+      "tags": [
+        "weather",
+        "air",
+        "blow"
+      ]
+    },
+    "wind-arrow-down": {
+      "component": "WindArrowDown",
+      "tags": [
+        "weather",
+        "air",
+        "blow",
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "pressure"
+      ]
+    },
+    "wind-arrow-up": {
+      "component": "WindArrowUp",
+      "tags": [
+        "weather",
+        "air",
+        "blow",
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "pressure",
+        "gust",
+        "windy",
+        "sort",
+        "increase"
+      ]
+    },
+    "wine": {
+      "component": "Wine",
+      "tags": [
+        "alcohol",
+        "beverage",
+        "bar",
+        "drink",
+        "glass",
+        "sommelier",
+        "vineyard",
+        "winery"
+      ]
+    },
+    "wine-off": {
+      "component": "WineOff",
+      "tags": [
+        "alcohol",
+        "beverage",
+        "bar",
+        "drink",
+        "glass",
+        "sommelier",
+        "vineyard",
+        "winery",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "alcohol free",
+        "abstinence",
+        "abstaining",
+        "teetotalism",
+        "allergy",
+        "intolerance"
+      ]
+    },
+    "workflow": {
+      "component": "Workflow",
+      "tags": [
+        "network",
+        "nodes",
+        "edges",
+        "links",
+        "connections",
+        "relationships",
+        "structure",
+        "topology",
+        "action",
+        "continuous integration",
+        "ci",
+        "automation",
+        "devops",
+        "node",
+        "connection",
+        "ci/cd",
+        "cicd",
+        "pipeline",
+        "deploy"
+      ]
+    },
+    "worm": {
+      "component": "Worm",
+      "tags": [
+        "invertebrate",
+        "grub",
+        "larva",
+        "snake",
+        "crawl",
+        "wiggle",
+        "slither",
+        "pest control",
+        "computer virus",
+        "malware"
+      ]
+    },
+    "wrench": {
+      "component": "Wrench",
+      "tags": [
+        "account",
+        "settings",
+        "spanner",
+        "diy",
+        "toolbox",
+        "build",
+        "construction"
+      ]
+    },
+    "wrench-off": {
+      "component": "WrenchOff",
+      "tags": [
+        "account",
+        "settings",
+        "spanner",
+        "diy",
+        "toolbox",
+        "build",
+        "construction",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "service",
+        "maintenance"
       ]
     }
   }
