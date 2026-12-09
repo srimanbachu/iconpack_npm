@@ -1,8 +1,8 @@
 // Character colours: every icon gets colours that suit what it depicts.
 //
-// The two references fix the recipe: a soft mid-tone stroke (#A4A4A4 for the
-// white chef hat, #82CBDF for the snowflake) and, for closed shapes, a fill
-// that is the stroke tinted 54% toward white (#A4A4A4 -> #D5D5D5).
+// Icons are coloured strokes. The two references (#A4A4A4 chef hat, #82CBDF
+// snowflake) set the soft dark-mode shades; every tone also has a deeper
+// light-mode shade (see TONE_SHADES).
 //
 // Colour is decided per icon, in this order:
 //   1. EXACT      - explicit picks (the two references live here)
