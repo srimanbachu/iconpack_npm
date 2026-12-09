@@ -6,7 +6,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: `${brand.displayName} - ${meta.count.toLocaleString('en-US')} colourful line icons`,
-  description: `${meta.count.toLocaleString('en-US')} line icons with a soft duotone body and colours that suit what they depict, for React, Vue, Svelte, Angular and plain SVG.`,
+  description: `${meta.count.toLocaleString('en-US')} line icons in colours that suit what they depict, for React, Vue, Svelte, Angular and plain SVG.`,
 };
 
 export const viewport: Viewport = {
