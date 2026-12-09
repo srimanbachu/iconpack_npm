@@ -41,7 +41,8 @@ ones you don't import are tree-shaken. `FlooIcon` is an alias of
 | `absoluteStrokeWidth` | `boolean` | `false` | Same stroke width in px at any size |
 | `label` | `string` | - | Accessible name; without it the icon is `aria-hidden` |
 
-## License
+## Credits
 
-ISC. Icon geometry is derived from [Lucide](https://lucide.dev) (ISC), redrawn
-with a 1.25 stroke and character colours. See `LICENSE`.
+Made by **Sriman**. Source code: [`srimanbachu/iconpack_npm`](https://github.com/srimanbachu/iconpack_npm) on GitHub.
+
+ISC licensed. See `LICENSE`.

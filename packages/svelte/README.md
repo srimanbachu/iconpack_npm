@@ -33,7 +33,8 @@ dev builds, import single icons: `import ChefHat from 'floo-icons-svelte/icons/c
 | `strokeWidth` | `number \| string` | `1.25` | Stroke width on the 24px grid |
 | `absoluteStrokeWidth` | `boolean` | `false` | Same stroke width in px at any size |
 
-## License
+## Credits
 
-ISC. Icon geometry is derived from [Lucide](https://lucide.dev) (ISC), redrawn
-with a 1.25 stroke and character colours. See `LICENSE`.
+Made by **Sriman**. Source code: [`srimanbachu/iconpack_npm`](https://github.com/srimanbachu/iconpack_npm) on GitHub.
+
+ISC licensed. See `LICENSE`.
