@@ -51,21 +51,21 @@ const chef = html(ChefHat, { size: 32, color: '#a4a4a4', class: 'extra' });
 assert.match(chef, /width="32"/);
 assert.match(chef, /stroke="#a4a4a4"/);
 assert.match(chef, /class="mi mi-chef-hat extra"/);
-assert.match(chef, /<g fill="#a4a4a4" stroke="none" opacity="0.46"><path d="M6 12.65/);
+assert.doesNotMatch(chef, /<g/, 'no fill layer');
 assert.match(chef, /aria-hidden="true"/);
-assert.equal((chef.match(/<path /g) ?? []).length, 5, 'chef-hat: 1 fill + 4 stroke paths');
+assert.equal((chef.match(/<path /g) ?? []).length, 4, 'chef-hat: 4 stroke paths');
 
 // Default: the chef hat's reference colours.
 const plain = html(ChefHat, {});
 assert.match(plain, /<svg[^>]*stroke="#A4A4A4"/);
-assert.match(plain, /<g stroke="none"><path [^>]*fill="#D5D5D5"/);
+assert.doesNotMatch(plain, /fill="#/);
 
 const labelled = html(ChefHat, { 'aria-label': 'Chef' });
 assert.doesNotMatch(labelled, /aria-hidden/);
 assert.match(labelled, /aria-label="Chef"/);
 
-const snow = html(Snowflake, { strokeWidth: 2, fillOpacity: 0 });
-assert.doesNotMatch(snow, /<g /);
+const snow = html(Snowflake, { strokeWidth: 2 });
+assert.match(snow, /stroke="#82CBDF"/);
 assert.match(snow, /stroke-width="2"/);
 
 const abs = html(ChefHat, { size: 48, absoluteStrokeWidth: true });
