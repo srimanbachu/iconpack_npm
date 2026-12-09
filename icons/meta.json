@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 1365,
+  "count": 1375,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -30442,6 +30442,183 @@
         "diagonal line",
         "allergy",
         "intolerance"
+      ]
+    },
+    "octagon": {
+      "component": "Octagon",
+      "tags": [
+        "stop",
+        "shape"
+      ]
+    },
+    "octagon-exclamation-point": {
+      "component": "OctagonExclamationPoint",
+      "tags": [
+        "alert",
+        "warning",
+        "danger",
+        "caution",
+        "notice",
+        "error",
+        "risk",
+        "concern",
+        "hazard",
+        "exclamation mark",
+        "exclamation point",
+        "!",
+        "critical",
+        "urgent",
+        "severity",
+        "punctuation",
+        "symbol"
+      ],
+      "aliases": [
+        "alert-octagon",
+        "octagon-alert"
+      ]
+    },
+    "octagon-minus": {
+      "component": "OctagonMinus",
+      "tags": [
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "stop",
+        "forbidden",
+        "decrease",
+        "traffic",
+        "halt",
+        "restricted"
+      ]
+    },
+    "octagon-pause": {
+      "component": "OctagonPause",
+      "tags": [
+        "suspend",
+        "hold",
+        "halt",
+        "wait",
+        "freeze",
+        "stop",
+        "break",
+        "interruption",
+        "music",
+        "audio"
+      ],
+      "aliases": [
+        "pause-octagon"
+      ]
+    },
+    "octagon-x": {
+      "component": "OctagonX",
+      "tags": [
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error",
+        "stop",
+        "alert",
+        "warning",
+        "math"
+      ],
+      "aliases": [
+        "x-octagon"
+      ]
+    },
+    "omega": {
+      "component": "Omega",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "greek",
+        "symbol",
+        "mathematics",
+        "education",
+        "physics",
+        "engineering",
+        "ohms",
+        "electrical resistance",
+        "angular frequency",
+        "dynamical systems",
+        "astronomy",
+        "constellations",
+        "philosophy"
+      ]
+    },
+    "opacity": {
+      "component": "Opacity",
+      "tags": [
+        "opacity",
+        "opaque",
+        "transparency",
+        "visibility",
+        "fade",
+        "lens",
+        "glass",
+        "blur",
+        "filter",
+        "clear",
+        "mask",
+        "cover",
+        "gradient"
+      ]
+    },
+    "option": {
+      "component": "Option",
+      "tags": [
+        "keyboard",
+        "key",
+        "mac",
+        "alt",
+        "button"
+      ]
+    },
+    "orbit": {
+      "component": "Orbit",
+      "tags": [
+        "planet",
+        "space",
+        "physics",
+        "satellites",
+        "moons"
+      ]
+    },
+    "origami": {
+      "component": "Origami",
+      "tags": [
+        "paper",
+        "bird"
       ]
     }
   }
