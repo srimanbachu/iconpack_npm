@@ -17,6 +17,7 @@
     "import-figma": "node scripts/import-figma.mjs",
     "generate": "node scripts/generate.mjs",
     "build:packages": "npm run generate && npm run build -w packages/icons && npm run build -w packages/react -w packages/vue -w packages/svelte -w packages/angular",
+    "build:web:deps": "node scripts/generate.mjs core react && npm run build -w packages/icons -w packages/react",
     "test": "npm run test:references && npm test -w packages/icons -w packages/react -w packages/vue -w packages/svelte -w packages/angular",
     "test:references": "node scripts/verify-references.mjs",
     "release": "node scripts/release.mjs",
