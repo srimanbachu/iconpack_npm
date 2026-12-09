@@ -5,7 +5,7 @@
   "license": "ISC",
   "private": false,
   "scripts": {
-    "build": "ng-packagr -p ng-package.json -c tsconfig.json && cp LICENSE dist/ 2>/dev/null; true",
+    "build": "ng-packagr -p ng-package.json -c tsconfig.json && node ../../scripts/fs-tools.mjs copy-file LICENSE dist/LICENSE && node ../../scripts/fs-tools.mjs copy-file README.md dist/README.md",
     "test": "node test/ssr.mjs"
   },
   "dependencies": {
