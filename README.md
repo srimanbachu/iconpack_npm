@@ -5,14 +5,14 @@ browse and copy them.
 
 ## The signature
 
-Every icon is redrawn from [Lucide](https://lucide.dev) with the rules taken
-from the hand-made references in [`references/`](references):
+Every icon follows the rules taken from the hand-made references in
+[`references/`](references):
 
-| | Lucide | Signature |
-| --- | --- | --- |
-| Stroke | 2 on a 24px grid | **1.25** on a 24px grid |
-| Fill | none | none: the coloured stroke carries the icon |
-| Colour | `currentColor` | **character colours**: a cup is light brown, a leaf green, an alarm red |
+| | Signature |
+| --- | --- |
+| Stroke | **1.25** on a 24px grid, round caps and joins |
+| Fill | none: the coloured stroke carries the icon |
+| Colour | **character colours**: a cup is light brown, a leaf green, an alarm red |
 
 Every tone has two shades: a deep one for light backgrounds (>= 4.2:1 on
 white) and a soft, bright one for dark backgrounds (>= 6.8:1 on black, where
@@ -35,7 +35,7 @@ from a soft palette of 15 tones, chosen in this order:
 4. families that should look alike: arrows and text are neutral, layout and shapes
    violet, media controls pink, charts teal;
 5. the subject word: `coffee`, `cup` → light brown; `leaf` → green; `alarm` → red;
-6. the icon it extends, then its Lucide category, then neutral stone.
+6. the icon it extends, then its category, then neutral stone.
 
 Pass `color` to any component for a one-colour icon (`color="currentColor"`
 follows the text colour).
@@ -78,17 +78,18 @@ npm run build             # packages + production site build
 #    any, becomes an optional body layer for that one icon)
 # 2. Export the frame as SVG, then:
 npm run import-figma -- ~/Downloads/export.svg icon-name
-npm run icons:sync        # rewrite icons/ from Lucide + overrides
+npm run icons:sync        # rewrite icons/ from the source set + overrides
 npm run build:packages
 ```
 
 `node scripts/contact-sheet.mjs out.png --only chef-hat,heart` renders a PNG
 sheet for quick visual review.
 
-### Upgrading Lucide
+### Upgrading the source set
 
-Bump `lucide-static` in the root `package.json`, then `npm run icons:sync`.
-New, renamed and removed icons flow through to every package.
+Bump the pinned source icon package in the root `package.json`, then
+`npm run icons:sync`. New, renamed and removed icons flow through to every
+package.
 
 ## Publishing
 
@@ -101,7 +102,9 @@ new version:
 3. `npm run release` does a **dry run** of all five packages.
 4. `npm run release -- --publish` publishes them, core first.
 
-## License
+## Credits
 
-ISC. Geometry derived from Lucide (ISC) and, for some icons, Feather (MIT);
-see [`LICENSE`](LICENSE).
+Made by **Sriman**. Source code: [`srimanbachu/iconpack_npm`](https://github.com/srimanbachu/iconpack_npm)
+on GitHub.
+
+ISC licensed. See [`LICENSE`](LICENSE).
