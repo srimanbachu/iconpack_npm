@@ -1,5 +1,5 @@
 import { resolveIcon } from './resolve.js';
-import type { IconData, IconElement, IconOptions } from './types.js';
+import type { IconData, IconOptions } from './types.js';
 
 const escape = (value: unknown) =>
   String(value).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -10,7 +10,7 @@ const attrs = (record: Readonly<Record<string, unknown>>) =>
     .map(([k, v]) => ` ${k}="${escape(v)}"`)
     .join('');
 
-const element = ([tag, a]: IconElement) => `<${tag}${attrs(a)}/>`;
+const element = ([tag, a]: readonly [string, Readonly<Record<string, string>>]) => `<${tag}${attrs(a)}/>`;
 
 export interface ToSvgOptions extends IconOptions {
   /** Extra attributes for the root <svg> (e.g. `{ 'aria-label': 'Close' }`). */
@@ -23,7 +23,8 @@ export interface ToSvgOptions extends IconOptions {
  * Render an icon to an SVG string - for HTML templates, email, server
  * rendering or writing .svg files.
  *
- * @example toSvg(ChefHat, { size: 32, color: '#a4a4a4' })
+ * @example toSvg(ChefHat, { size: 32 })            // character colours
+ * @example toSvg(ChefHat, { color: "currentColor" }) // one colour
  */
 export function toSvg(icon: IconData, options: ToSvgOptions = {}): string {
   const r = resolveIcon(icon, options);
