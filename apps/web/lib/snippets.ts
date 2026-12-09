@@ -11,16 +11,24 @@ export const STYLES: { id: IconStyle; label: string }[] = [
 export type SnippetKind = 'svg' | 'jsx' | 'component' | 'vue' | 'svelte' | 'angular';
 
 /**
- * Code for one icon. Character colours are the package default, so they need
- * no props; one colour is `color="currentColor"` (follows the text colour).
+ * Code for one icon. Character colours are the package default (they follow
+ * the page's light/dark color-scheme), so they need no props; one colour is
+ * `color="currentColor"` (follows the text colour). A raw SVG is pasted into
+ * tools that don't know CSS light-dark(), so it gets the shades of `theme`.
  */
-export function snippet(kind: SnippetKind, icon: IconData, component: string, style: IconStyle): string {
+export function snippet(
+  kind: SnippetKind,
+  icon: IconData,
+  component: string,
+  style: IconStyle,
+  theme: 'light' | 'dark' = 'light',
+): string {
   const mono = style === 'mono';
   switch (kind) {
     case 'component':
       return component;
     case 'svg':
-      return toSvg(icon, mono ? { color: 'currentColor' } : {});
+      return toSvg(icon, mono ? { color: 'currentColor' } : { mode: theme });
     case 'jsx':
     case 'svelte':
     case 'vue':
