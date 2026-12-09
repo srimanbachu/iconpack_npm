@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 2164,
+  "count": 2181,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -48894,6 +48894,287 @@
         "median",
         "average",
         "x̄"
+      ]
+    },
+    "zap": {
+      "component": "Zap",
+      "tags": [
+        "flash",
+        "camera",
+        "lightning",
+        "electricity",
+        "energy",
+        "power",
+        "quick",
+        "thunder",
+        "thunderbolt"
+      ]
+    },
+    "zap-off": {
+      "component": "ZapOff",
+      "tags": [
+        "flash",
+        "camera",
+        "lightning",
+        "electricity",
+        "energy",
+        "power",
+        "quick",
+        "thunder",
+        "thunderbolt",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "zodiac-aquarius": {
+      "component": "ZodiacAquarius",
+      "tags": [
+        "water bearer",
+        "waves",
+        "innovation",
+        "air",
+        "future",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-aries": {
+      "component": "ZodiacAries",
+      "tags": [
+        "ram",
+        "horns",
+        "fire",
+        "energy",
+        "initiative",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-cancer": {
+      "component": "ZodiacCancer",
+      "tags": [
+        "crab",
+        "shell",
+        "protection",
+        "water",
+        "intuition",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-capricorn": {
+      "component": "ZodiacCapricorn",
+      "tags": [
+        "goat",
+        "mountain",
+        "ambition",
+        "earth",
+        "discipline",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-gemini": {
+      "component": "ZodiacGemini",
+      "tags": [
+        "twins",
+        "duality",
+        "communication",
+        "air",
+        "adaptability",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-leo": {
+      "component": "ZodiacLeo",
+      "tags": [
+        "lion",
+        "crown",
+        "leadership",
+        "fire",
+        "confidence",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-libra": {
+      "component": "ZodiacLibra",
+      "tags": [
+        "scales",
+        "balance",
+        "justice",
+        "air",
+        "harmony",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-ophiuchus": {
+      "component": "ZodiacOphiuchus",
+      "tags": [
+        "serpent",
+        "snake holder",
+        "healing",
+        "knowledge",
+        "astronomy",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-pisces": {
+      "component": "ZodiacPisces",
+      "tags": [
+        "fish",
+        "duality",
+        "water",
+        "dreams",
+        "empathy",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-sagittarius": {
+      "component": "ZodiacSagittarius",
+      "tags": [
+        "archer",
+        "arrow",
+        "exploration",
+        "fire",
+        "philosophy",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-scorpio": {
+      "component": "ZodiacScorpio",
+      "tags": [
+        "scorpion",
+        "stinger",
+        "intensity",
+        "water",
+        "transformation",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-taurus": {
+      "component": "ZodiacTaurus",
+      "tags": [
+        "bull",
+        "strength",
+        "stability",
+        "earth",
+        "endurance",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zodiac-virgo": {
+      "component": "ZodiacVirgo",
+      "tags": [
+        "virgin",
+        "maiden",
+        "harvest",
+        "precision",
+        "earth",
+        "analysis",
+        "astrology",
+        "star sign",
+        "horoscope",
+        "constellation",
+        "celestial"
+      ]
+    },
+    "zoom-in": {
+      "component": "ZoomIn",
+      "tags": [
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "magnifying glass"
+      ]
+    },
+    "zoom-out": {
+      "component": "ZoomOut",
+      "tags": [
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "magnifying glass"
       ]
     }
   }
