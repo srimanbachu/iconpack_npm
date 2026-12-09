@@ -25,7 +25,7 @@ export function generate({ icons, aliases, brand, pkgDir, write, readJson, write
   const lines = icons.map(
     (i) => `export { default as ${i.component}, default as ${i.component}Icon } from './icons/${i.name}.js';`,
   );
-  lines.push('', '// Legacy Lucide names, kept for drop-in migration.');
+  lines.push('', '// Older names, kept as aliases so existing imports keep working.');
   for (const a of aliases) lines.push(`export { default as ${a.component} } from './icons/${a.target}.js';`);
   write(join(gen, 'icons.ts'), lines.join('\n') + '\n');
 
