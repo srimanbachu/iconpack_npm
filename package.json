@@ -6,7 +6,8 @@
   },
   "workspaces": [
     "apps/web",
-    "packages/icons"
+    "packages/icons",
+    "packages/react"
   ],
   "scripts": {
     "icons:sync": "node scripts/sync-icons.mjs",
