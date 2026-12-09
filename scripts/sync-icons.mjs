@@ -11,7 +11,8 @@
 import { writeFileSync, mkdirSync, readdirSync, rmSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { renderSvg } from './lib/render.mjs';
-import { listIcons, loadSignatureIcon, tagsFor, loadAliases, isOverridden, ROOT, LUCIDE_VERSION } from './lib/source.mjs';
+import { listIcons, loadSignatureIcon, tagsFor, loadAliases, isOverridden, categoriesFor, CATEGORIES, ROOT, LUCIDE_VERSION } from './lib/source.mjs';
+import { mainColor } from './lib/render.mjs';
 import { componentName } from './lib/names.mjs';
 
 const brand = JSON.parse(readFileSync(join(ROOT, 'brand.config.json'), 'utf8'));
@@ -31,10 +32,7 @@ if (!prefixes.length) {
 let written = 0;
 for (const name of names) {
   if (!selected(name)) continue;
-  const svg = renderSvg(loadSignatureIcon(name), {
-    strokeWidth: brand.defaults.strokeWidth,
-    fillOpacity: brand.defaults.fillOpacity,
-  });
+  const svg = renderSvg(loadSignatureIcon(name), { strokeWidth: brand.defaults.strokeWidth });
   writeFileSync(join(outDir, `${name}.svg`), svg);
   written++;
 }
@@ -50,8 +48,12 @@ for (const [alias, canonical] of Object.entries(aliases)) {
 }
 const icons = {};
 for (const name of names.filter((n) => onDisk.has(n))) {
+  const icon = loadSignatureIcon(name);
   icons[name] = {
     component: componentName(name),
+    categories: categoriesFor(name).categories,
+    color: mainColor(icon),
+    ...(new Set(icon.stroke.map((e) => e[2])).size > 1 ? { multicolor: true } : {}),
     tags: tagsFor(name),
     ...(aliasesByIcon[name] ? { aliases: aliasesByIcon[name].sort() } : {}),
     ...(isOverridden(name) ? { custom: true } : {}),
@@ -61,7 +63,11 @@ const metaPath = join(outDir, 'meta.json');
 const previous = existsSync(metaPath) ? JSON.parse(readFileSync(metaPath, 'utf8')) : {};
 writeFileSync(
   metaPath,
-  JSON.stringify({ source: { lucide: LUCIDE_VERSION }, count: Object.keys(icons).length, icons }, null, 2) + '\n',
+  JSON.stringify(
+    { source: { lucide: LUCIDE_VERSION }, count: Object.keys(icons).length, categories: CATEGORIES, icons },
+    null,
+    2,
+  ) + '\n',
 );
 const delta = Object.keys(icons).length - (previous.count ?? 0);
 console.log(`✓ wrote ${written} icons, meta has ${Object.keys(icons).length} (${delta >= 0 ? '+' : ''}${delta})`);
