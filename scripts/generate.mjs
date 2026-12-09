@@ -88,6 +88,7 @@ if (existsSync(webPkgFile)) {
           repository: brand.repository,
           angularSelector: brand.angularSelector,
           angularClass: brand.angularClass,
+          classPrefix: brand.classPrefix,
           defaults: brand.defaults,
           packages: brand.packages,
         },
