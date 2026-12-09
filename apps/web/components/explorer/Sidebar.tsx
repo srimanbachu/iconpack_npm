@@ -3,6 +3,7 @@
 import { memo } from 'react';
 import { catalog, categories } from '@/lib/catalog';
 import { Icon, icons, type IconData } from '@/lib/generated/packages';
+import { Credit } from '../Credit';
 import styles from './Sidebar.module.css';
 
 const byName = new Map(catalog.map((e) => [e.name, e.data]));
@@ -41,14 +42,9 @@ export const Sidebar = memo(function Sidebar({
           </li>
         ))}
       </ul>
-      <p className={styles.credit}>
-        Drawn from{' '}
-        <a href="https://lucide.dev" target="_blank" rel="noreferrer">
-          Lucide
-          <span className="visually-hidden"> (opens in a new tab)</span>
-        </a>
-        , ISC.
-      </p>
+      <div className={styles.credit}>
+        <Credit compact />
+      </div>
     </nav>
   );
 });
