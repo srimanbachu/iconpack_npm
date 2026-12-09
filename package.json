@@ -15,9 +15,14 @@
   "scripts": {
     "icons:sync": "node scripts/sync-icons.mjs",
     "import-figma": "node scripts/import-figma.mjs",
+    "generate": "node scripts/generate.mjs",
+    "build:packages": "npm run generate && npm run build -w packages/icons && npm run build -w packages/react -w packages/vue -w packages/svelte -w packages/angular",
+    "test": "npm run test:references && npm test -w packages/icons -w packages/react -w packages/vue -w packages/svelte -w packages/angular",
     "test:references": "node scripts/verify-references.mjs",
+    "release": "node scripts/release.mjs",
+    "predev": "node scripts/ensure-built.mjs",
     "dev": "next dev apps/web",
-    "build": "next build apps/web",
+    "build": "npm run build:packages && next build apps/web",
     "start": "next start apps/web"
   },
   "devDependencies": {
