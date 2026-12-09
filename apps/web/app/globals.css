@@ -196,7 +196,7 @@ a:focus-visible {
   min-height: 40px;
   padding: 0 var(--s-4);
   border: 0;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   background: var(--surface-2);
   color: var(--text);
   font-size: var(--fs-sm);
@@ -260,7 +260,7 @@ a:focus-visible {
   left: var(--s-2);
   z-index: var(--z-toast);
   padding: var(--s-2) var(--s-4);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   background: var(--accent);
   color: var(--accent-ink);
   font-weight: 600;
