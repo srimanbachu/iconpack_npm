@@ -1,7 +1,8 @@
 # My Icons
 
-2,181 line icons with a soft duotone body, for React, Vue, Svelte, Angular and
-plain SVG, plus a Next.js site to browse, customise and copy them.
+2,181 line icons with a soft duotone body and colours that suit what they
+depict, for React, Vue, Svelte, Angular and plain SVG, plus a Next.js site to
+browse and copy them.
 
 ## The signature
 
@@ -11,8 +12,28 @@ from the hand-made references in [`references/`](references):
 | | Lucide | Signature |
 | --- | --- | --- |
 | Stroke | 2 on a 24px grid | **1.25** on a 24px grid |
-| Closed shapes | outline only | **duotone fill**: the stroke colour at 46%, drawn beneath the line work |
+| Closed shapes | outline only | **duotone fill**: the stroke colour tinted 54% toward white, drawn beneath the line work |
 | Open shapes | lines | lines (unchanged) |
+| Colour | `currentColor` | **character colours**: a cup is light brown, a leaf green, an alarm red |
+
+### Character colours
+
+[`scripts/lib/colors.mjs`](scripts/lib/colors.mjs) picks each icon's colours
+from a soft palette of 14 tones. It checks, in order:
+
+1. exact picks (the two references: chef hat stone `#A4A4A4`, snowflake ice `#82CBDF`);
+2. hand-coloured multi-part icons: an apple has a red body and a brown stem, a tree
+   has a green crown and a brown trunk, `cloud-sun` has an amber sun;
+3. the subject word: `coffee`, `cup`, `mug` → light brown; `leaf`, `sprout` → green;
+   `alarm`, `siren`, `heart` → red; `circle-check` → green for the check;
+4. the Lucide category: food → orange, weather → sky, finance → green …;
+5. neutral stone.
+
+Badge variants keep the base icon's colour and get a status colour for the badge:
+`alarm-clock-check` is a red clock with a green check, `file-x` has a red x.
+
+Pass `color` to any component for a one-colour icon (`color="currentColor"`
+follows the text colour, with the fill at 46%).
 
 `npm run test:references` rasterises both Figma references next to the
 generated icons and fails if they drift apart.

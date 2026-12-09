@@ -74,7 +74,12 @@ document.body.append(createElement(ChefHat, { size: 20, color: '#82CBDF' }));`,
 
 export const PROPS: { name: string; type: string; fallback: string; description: string }[] = [
   { name: 'size', type: 'number | string', fallback: String(brand.defaults.size), description: 'Width and height in px.' },
-  { name: 'color', type: 'string', fallback: 'currentColor', description: 'Stroke colour. The fill follows it.' },
+  {
+    name: 'color',
+    type: 'string',
+    fallback: 'character colours',
+    description: 'Draw the icon in one colour, e.g. currentColor. The fill follows it.',
+  },
   {
     name: 'strokeWidth',
     type: 'number | string',
@@ -87,7 +92,7 @@ export const PROPS: { name: string; type: string; fallback: string; description:
     fallback: 'false',
     description: 'Keep the stroke the same width in px at any size.',
   },
-  { name: 'fillColor', type: 'string', fallback: 'color', description: 'Colour of the duotone fill.' },
+  { name: 'fillColor', type: 'string', fallback: 'icon / color', description: 'Colour of the duotone fill.' },
   {
     name: 'fillOpacity',
     type: 'number',
