@@ -32,7 +32,8 @@
     "line-icons"
   ],
   "scripts": {
-    "build": "rm -rf dist && tsc -p tsconfig.json"
+    "build": "node ../../scripts/fs-tools.mjs clean dist && tsc -p tsconfig.json",
+    "test": "node test/ssr.mjs"
   },
   "dependencies": {
     "my-icons": "0.1.0"
