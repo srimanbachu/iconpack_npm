@@ -58,9 +58,9 @@
   box-shadow: var(--shadow-lift);
 }
 
-.searchInput:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 0;
+.searchInput:focus {
+  background: color-mix(in srgb, var(--accent) 7%, var(--card));
+  box-shadow: var(--shadow-lift);
 }
 
 .searchInput::-webkit-search-cancel-button {
@@ -106,7 +106,8 @@
 }
 
 .sort:has(select:focus-visible) {
-  outline: 2px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 7%, var(--card));
+  box-shadow: var(--shadow-lift);
 }
 
 .sort select {
