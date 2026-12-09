@@ -1,0 +1,35 @@
+.region {
+  position: fixed;
+  inset: auto 0 var(--s-5) 0;
+  z-index: var(--z-toast);
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.toast {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2) var(--s-4);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-3);
+  color: var(--text-strong);
+  font-size: var(--fs-sm);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.35);
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity var(--t-menu) var(--ease),
+    transform var(--t-menu) var(--ease);
+}
+
+.toast[data-visible='true'] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast[data-tone='success'] svg {
+  color: var(--accent);
+}
