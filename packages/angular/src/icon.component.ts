@@ -48,10 +48,6 @@ export class IconComponent implements OnChanges {
   @Input() strokeWidth?: number | string;
   /** Keep the stroke width constant in px regardless of `size`. */
   @Input({ transform: booleanAttribute }) absoluteStrokeWidth = false;
-  /** Colour of the duotone fill layer. Defaults to the icon's fills, or `color`. */
-  @Input() fillColor?: string;
-  /** Opacity of the duotone fill layer; 0 for pure line icons. Default 1 (0.46 with `color`). */
-  @Input() fillOpacity?: number | string;
   /** Accessible name. Without it the icon is hidden from assistive tech. */
   @Input() label?: string;
 
@@ -61,8 +57,6 @@ export class IconComponent implements OnChanges {
       color: this.color,
       strokeWidth: this.strokeWidth,
       absoluteStrokeWidth: this.absoluteStrokeWidth,
-      fillColor: this.fillColor,
-      fillOpacity: this.fillOpacity,
     });
 
     const host = this.host.nativeElement;
