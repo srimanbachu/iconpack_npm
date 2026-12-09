@@ -16,11 +16,11 @@ import { ICON_SELECTOR } from './generated/config';
  * Renders a signature icon.
  *
  * ```ts
- * import { IconComponent, ChefHat } from 'my-icons-angular';
+ * import { IconComponent, ChefHat } from 'floo-icons-angular';
  *
  * @Component({
  *   imports: [IconComponent],
- *   template: `<mi-icon [icon]="ChefHat" [size]="20" />`,
+ *   template: `<floo-icon [icon]="ChefHat" [size]="20" />`,
  * })
  * export class Example { ChefHat = ChefHat; }
  * ```
