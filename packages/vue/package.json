@@ -1,6 +1,6 @@
 {
   "name": "floo-icons-vue",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Floo Icons as Vue 3 components: 2,181 colourful line icons that follow your light/dark theme.",
   "license": "ISC",
   "type": "module",
@@ -40,7 +40,7 @@
     "test": "tsc --noEmit --strict --module NodeNext --moduleResolution NodeNext --skipLibCheck test/types.ts && node test/ssr.mjs"
   },
   "dependencies": {
-    "floo-icons": "0.1.0"
+    "floo-icons": "0.1.1"
   },
   "peerDependencies": {
     "vue": ">=3.3.0"

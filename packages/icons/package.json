@@ -1,6 +1,6 @@
 {
   "name": "floo-icons",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Floo Icons: 2,181 colourful line icons - framework-agnostic core with icon data, SVG strings, vanilla DOM helpers and raw .svg files (light and dark).",
   "license": "ISC",
   "type": "module",

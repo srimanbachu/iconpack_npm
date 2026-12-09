@@ -1,6 +1,6 @@
 {
   "name": "floo-icons-react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Floo Icons as React components: 2,181 colourful line icons that follow your light/dark theme.",
   "license": "ISC",
   "type": "module",
@@ -43,7 +43,7 @@
     "test": "node test/ssr.mjs"
   },
   "dependencies": {
-    "floo-icons": "0.1.0"
+    "floo-icons": "0.1.1"
   },
   "peerDependencies": {
     "react": ">=16.8.0"
