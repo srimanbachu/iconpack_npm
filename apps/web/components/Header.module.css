@@ -23,7 +23,7 @@
   padding: var(--s-1) var(--s-2);
   font-weight: 600;
   text-decoration: none;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
 }
 
 .nav {
