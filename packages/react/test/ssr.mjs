@@ -11,7 +11,7 @@ assert.match(chef, /class="mi mi-chef-hat extra"/);
 assert.match(chef, /aria-hidden="true"/);
 assert.match(chef, /<svg[^>]*stroke="#a4a4a4"/);
 assert.doesNotMatch(chef, /<g/, 'no fill layer');
-assert.equal((chef.match(/<path /g) ?? []).length, 5);
+assert.equal((chef.match(/<path /g) ?? []).length, 4);
 
 // Default: character colours (a status mark colours the whole icon).
 const alarm = renderToStaticMarkup(h(AlarmClockCheck));

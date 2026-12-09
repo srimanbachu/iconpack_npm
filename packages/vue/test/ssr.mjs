@@ -13,7 +13,7 @@ assert.match(chef, /style="margin:0;"/);
 assert.match(chef, /aria-hidden="true"/);
 assert.match(chef, /<svg[^>]*stroke="#a4a4a4"/);
 assert.doesNotMatch(chef, /<g/, 'no fill layer');
-assert.equal((chef.match(/<path /g) ?? []).length, 5);
+assert.equal((chef.match(/<path /g) ?? []).length, 4);
 
 assert.doesNotMatch(await html(() => h(ChefHat, { 'aria-label': 'Chef' })), /aria-hidden/);
 // Default: character colours (a status mark colours the whole icon).

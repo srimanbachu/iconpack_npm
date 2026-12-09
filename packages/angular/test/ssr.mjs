@@ -44,7 +44,7 @@ assert.match(a, /stroke="#a4a4a4"/);
 assert.match(a, /class="mi mi-chef-hat"/);
 assert.match(a, /aria-hidden="true"/);
 assert.doesNotMatch(a, /<g/, 'no fill layer');
-assert.equal((a.match(/<path /g) ?? []).length, 5);
+assert.equal((a.match(/<path /g) ?? []).length, 4);
 assert.doesNotMatch(b, /<g /);
 assert.match(b, /stroke-width="2"/);
 assert.match(c, /role="img"/);
