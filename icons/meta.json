@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 1929,
+  "count": 2044,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -43742,6 +43742,2283 @@
         "plunger",
         "nozzle",
         "blood"
+      ]
+    },
+    "table": {
+      "component": "Table",
+      "tags": [
+        "spreadsheet",
+        "grid",
+        "csv",
+        "xls",
+        "xlsx",
+        "excel"
+      ]
+    },
+    "table-2": {
+      "component": "Table2",
+      "tags": [
+        "spreadsheet",
+        "grid",
+        "csv",
+        "xls",
+        "xlsx",
+        "excel"
+      ]
+    },
+    "table-cells-merge": {
+      "component": "TableCellsMerge",
+      "tags": [
+        "spreadsheet",
+        "grid",
+        "csv",
+        "xls",
+        "xlsx",
+        "excel",
+        "row"
+      ]
+    },
+    "table-cells-split": {
+      "component": "TableCellsSplit",
+      "tags": [
+        "spreadsheet",
+        "grid",
+        "csv",
+        "xls",
+        "xlsx",
+        "excel",
+        "row"
+      ]
+    },
+    "table-columns-split": {
+      "component": "TableColumnsSplit",
+      "tags": [
+        "spreadsheet",
+        "grid",
+        "csv",
+        "xls",
+        "xlsx",
+        "excel",
+        "cut",
+        "break",
+        "divide",
+        "separate",
+        "segment"
+      ]
+    },
+    "table-of-contents": {
+      "component": "TableOfContents",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "toc",
+        "outline",
+        "navigation",
+        "document structure",
+        "index",
+        "overview",
+        "sections",
+        "chapters",
+        "content",
+        "documentation",
+        "manual",
+        "knowledge base",
+        "faq"
+      ]
+    },
+    "table-properties": {
+      "component": "TableProperties",
+      "tags": [
+        "spreadsheet",
+        "grid",
+        "csv",
+        "xls",
+        "xlsx",
+        "excel",
+        "property list",
+        "plist",
+        "dictionary",
+        "object",
+        "hash"
+      ]
+    },
+    "table-rows-split": {
+      "component": "TableRowsSplit",
+      "tags": [
+        "spreadsheet",
+        "grid",
+        "csv",
+        "xls",
+        "xlsx",
+        "excel",
+        "cut",
+        "break",
+        "divide",
+        "separate",
+        "segment"
+      ]
+    },
+    "table-tennis": {
+      "component": "TableTennis",
+      "tags": [
+        "ping-pong",
+        "bat",
+        "paddle",
+        "racquet",
+        "racket",
+        "net",
+        "bounce",
+        "score"
+      ]
+    },
+    "tablet": {
+      "component": "Tablet",
+      "tags": [
+        "device",
+        "mobile",
+        "screen",
+        "display",
+        "touchscreen",
+        "portable",
+        "responsive"
+      ]
+    },
+    "tablet-smartphone": {
+      "component": "TabletSmartphone",
+      "tags": [
+        "device",
+        "mobile",
+        "screen",
+        "display",
+        "touchscreen",
+        "portable",
+        "responsive",
+        "phone",
+        "cellphone",
+        "screens",
+        "browser",
+        "testing"
+      ]
+    },
+    "tablets": {
+      "component": "Tablets",
+      "tags": [
+        "medicine",
+        "medication",
+        "drug",
+        "prescription",
+        "pills",
+        "pharmacy"
+      ]
+    },
+    "tag": {
+      "component": "Tag",
+      "tags": [
+        "label",
+        "badge",
+        "ticket",
+        "mark",
+        "sell",
+        "selling",
+        "promotion",
+        "promo"
+      ]
+    },
+    "tag-plus": {
+      "component": "TagPlus",
+      "tags": [
+        "label",
+        "badge",
+        "ticket",
+        "mark",
+        "sell",
+        "selling",
+        "promotion",
+        "promo",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added"
+      ]
+    },
+    "tag-x": {
+      "component": "TagX",
+      "tags": [
+        "label",
+        "badge",
+        "ticket",
+        "mark",
+        "sell",
+        "selling",
+        "promotion",
+        "promo",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error"
+      ]
+    },
+    "tags": {
+      "component": "Tags",
+      "tags": [
+        "labels",
+        "badges",
+        "tickets",
+        "marks",
+        "copy",
+        "multiple"
+      ]
+    },
+    "tally-1": {
+      "component": "Tally1",
+      "tags": [
+        "count",
+        "score",
+        "enumerate",
+        "days",
+        "one",
+        "1",
+        "first",
+        "bar",
+        "prison",
+        "cell",
+        "sentence"
+      ]
+    },
+    "tally-2": {
+      "component": "Tally2",
+      "tags": [
+        "count",
+        "score",
+        "enumerate",
+        "days",
+        "two",
+        "2",
+        "second",
+        "double",
+        "bars",
+        "prison",
+        "cell",
+        "sentence"
+      ]
+    },
+    "tally-3": {
+      "component": "Tally3",
+      "tags": [
+        "count",
+        "score",
+        "enumerate",
+        "days",
+        "three",
+        "3",
+        "third",
+        "triple",
+        "bars",
+        "prison",
+        "cell",
+        "sentence"
+      ]
+    },
+    "tally-4": {
+      "component": "Tally4",
+      "tags": [
+        "count",
+        "score",
+        "enumerate",
+        "days",
+        "4",
+        "fourth",
+        "quadruple",
+        "bars",
+        "prison",
+        "cell",
+        "sentence"
+      ]
+    },
+    "tally-5": {
+      "component": "Tally5",
+      "tags": [
+        "count",
+        "score",
+        "enumerate",
+        "days",
+        "five",
+        "5",
+        "fifth",
+        "bars",
+        "prison",
+        "cell",
+        "sentence",
+        "slash",
+        "/"
+      ]
+    },
+    "tangent": {
+      "component": "Tangent",
+      "tags": [
+        "tangential",
+        "shape",
+        "circle",
+        "geometry",
+        "trigonometry",
+        "bezier curve"
+      ]
+    },
+    "target": {
+      "component": "Target",
+      "tags": [
+        "logo",
+        "bullseye",
+        "deadline",
+        "projects",
+        "overview",
+        "work",
+        "productivity",
+        "result",
+        "outcome",
+        "objective",
+        "okr"
+      ]
+    },
+    "telescope": {
+      "component": "Telescope",
+      "tags": [
+        "astronomy",
+        "space",
+        "discovery",
+        "exploration",
+        "explore",
+        "vision",
+        "perspective",
+        "focus",
+        "stargazing",
+        "observe",
+        "view"
+      ]
+    },
+    "tennis-ball": {
+      "component": "TennisBall",
+      "tags": [
+        "court",
+        "racquet",
+        "racket",
+        "net",
+        "deuce",
+        "love",
+        "bounce"
+      ]
+    },
+    "tent": {
+      "component": "Tent",
+      "tags": [
+        "tipi",
+        "teepee",
+        "wigwam",
+        "lodge",
+        "camping",
+        "campsite",
+        "holiday",
+        "retreat",
+        "nomadic",
+        "native american",
+        "indian",
+        "wilderness",
+        "outdoors"
+      ]
+    },
+    "tent-tree": {
+      "component": "TentTree",
+      "tags": [
+        "tipi",
+        "teepee",
+        "wigwam",
+        "lodge",
+        "camping",
+        "campsite",
+        "holiday",
+        "retreat",
+        "nomadic",
+        "native american",
+        "indian",
+        "wilderness",
+        "outdoors"
+      ]
+    },
+    "terminal": {
+      "component": "Terminal",
+      "tags": [
+        "coding",
+        "programming",
+        "development",
+        "developer",
+        "dev",
+        "code",
+        "command line",
+        "prompt",
+        "shell"
+      ]
+    },
+    "test-tube": {
+      "component": "TestTube",
+      "tags": [
+        "tube",
+        "vial",
+        "phial",
+        "flask",
+        "ampoule",
+        "ampule",
+        "lab",
+        "chemistry",
+        "experiment",
+        "test"
+      ]
+    },
+    "test-tube-diagonal": {
+      "component": "TestTubeDiagonal",
+      "tags": [
+        "tube",
+        "vial",
+        "phial",
+        "flask",
+        "ampoule",
+        "ampule",
+        "lab",
+        "chemistry",
+        "experiment",
+        "test"
+      ],
+      "aliases": [
+        "test-tube-2"
+      ]
+    },
+    "test-tubes": {
+      "component": "TestTubes",
+      "tags": [
+        "tubes",
+        "vials",
+        "phials",
+        "flasks",
+        "ampoules",
+        "ampules",
+        "lab",
+        "chemistry",
+        "experiment",
+        "test"
+      ]
+    },
+    "text-align-center": {
+      "component": "TextAlignCenter",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "alignment",
+        "center",
+        "centre",
+        "middle"
+      ],
+      "aliases": [
+        "align-center"
+      ]
+    },
+    "text-align-end": {
+      "component": "TextAlignEnd",
+      "tags": [
+        "position",
+        "placement",
+        "right",
+        "right edge",
+        "rightmost",
+        "right side",
+        "horizontal",
+        "inline",
+        "x",
+        "x-axis",
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "alignment"
+      ],
+      "aliases": [
+        "align-right"
+      ]
+    },
+    "text-align-justify": {
+      "component": "TextAlignJustify",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "alignment",
+        "justified",
+        "menu",
+        "list"
+      ],
+      "aliases": [
+        "align-justify"
+      ]
+    },
+    "text-align-justify-center": {
+      "component": "TextAlignJustifyCenter",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "alignment",
+        "justified",
+        "center",
+        "centre",
+        "middle",
+        "editor",
+        "document"
+      ]
+    },
+    "text-align-justify-end": {
+      "component": "TextAlignJustifyEnd",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "position",
+        "placement",
+        "right",
+        "right edge",
+        "rightmost",
+        "right side",
+        "horizontal",
+        "inline",
+        "x",
+        "x-axis",
+        "alignment",
+        "justified",
+        "end",
+        "editor",
+        "document"
+      ]
+    },
+    "text-align-justify-start": {
+      "component": "TextAlignJustifyStart",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "position",
+        "placement",
+        "left",
+        "left edge",
+        "leftmost",
+        "left side",
+        "horizontal",
+        "inline",
+        "x",
+        "x-axis",
+        "alignment",
+        "justified",
+        "start",
+        "editor",
+        "document"
+      ]
+    },
+    "text-align-start": {
+      "component": "TextAlignStart",
+      "tags": [
+        "position",
+        "placement",
+        "left",
+        "left edge",
+        "leftmost",
+        "left side",
+        "horizontal",
+        "inline",
+        "x",
+        "x-axis",
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "alignment",
+        "list"
+      ],
+      "aliases": [
+        "align-left",
+        "text"
+      ]
+    },
+    "text-cursor": {
+      "component": "TextCursor",
+      "tags": [
+        "select",
+        "caret",
+        "type",
+        "typing",
+        "write",
+        "writing",
+        "edit",
+        "insert",
+        "input",
+        "textarea"
+      ]
+    },
+    "text-cursor-input": {
+      "component": "TextCursorInput",
+      "tags": [
+        "select"
+      ]
+    },
+    "text-initial": {
+      "component": "TextInitial",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "drop cap",
+        "format",
+        "letter",
+        "font size"
+      ],
+      "aliases": [
+        "letter-text"
+      ]
+    },
+    "text-pen": {
+      "component": "TextPen",
+      "tags": [
+        "edit",
+        "modify",
+        "update",
+        "revise",
+        "amend",
+        "create",
+        "change",
+        "write",
+        "writer",
+        "writing",
+        "pencil",
+        "compose",
+        "draft",
+        "author",
+        "annotate",
+        "comment",
+        "note",
+        "draw",
+        "sketch",
+        "doodle",
+        "rename",
+        "customize",
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "lines",
+        "paragraph",
+        "quick",
+        "autosave",
+        "prompt",
+        "scratch",
+        "authoring"
+      ]
+    },
+    "text-quote": {
+      "component": "TextQuote",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "blockquote",
+        "quotation",
+        "indent",
+        "reply",
+        "response"
+      ]
+    },
+    "text-search": {
+      "component": "TextSearch",
+      "tags": [
+        "search",
+        "magnifier",
+        "scan",
+        "scanning",
+        "browsing",
+        "finding",
+        "find",
+        "lookup",
+        "query",
+        "locate",
+        "explore",
+        "discover",
+        "browse",
+        "inspect",
+        "examine",
+        "investigate",
+        "magnifying glass",
+        "lens",
+        "zoom",
+        "inspection",
+        "visual search",
+        "loupe",
+        "data",
+        "copy",
+        "txt",
+        "pdf",
+        "document"
+      ]
+    },
+    "text-wrap": {
+      "component": "TextWrap",
+      "tags": [
+        "text",
+        "typography",
+        "typesetting",
+        "formatting",
+        "writing",
+        "lines",
+        "paragraph",
+        "words",
+        "break"
+      ],
+      "aliases": [
+        "wrap-text"
+      ]
+    },
+    "theater": {
+      "component": "Theater",
+      "tags": [
+        "theater",
+        "theatre",
+        "entertainment",
+        "podium",
+        "stage",
+        "musical"
+      ]
+    },
+    "thermometer": {
+      "component": "Thermometer",
+      "tags": [
+        "temperature",
+        "celsius",
+        "fahrenheit",
+        "weather"
+      ]
+    },
+    "thermometer-snowflake": {
+      "component": "ThermometerSnowflake",
+      "tags": [
+        "temperature",
+        "celsius",
+        "fahrenheit",
+        "weather",
+        "cold",
+        "freeze",
+        "freezing"
+      ]
+    },
+    "thermometer-sun": {
+      "component": "ThermometerSun",
+      "tags": [
+        "temperature",
+        "celsius",
+        "fahrenheit",
+        "weather",
+        "warm",
+        "hot"
+      ]
+    },
+    "thumbs-down": {
+      "component": "ThumbsDown",
+      "tags": [
+        "dislike",
+        "bad",
+        "emotion"
+      ]
+    },
+    "thumbs-up": {
+      "component": "ThumbsUp",
+      "tags": [
+        "like",
+        "good",
+        "emotion",
+        "recommend",
+        "recommendation"
+      ]
+    },
+    "tic-tac-toe": {
+      "component": "TicTacToe",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "game",
+        "board",
+        "grid",
+        "strategy",
+        "noughts and crosses"
+      ]
+    },
+    "ticket": {
+      "component": "Ticket",
+      "tags": [
+        "entry",
+        "pass",
+        "voucher",
+        "event",
+        "concert",
+        "show",
+        "perforated",
+        "dashed",
+        "invite",
+        "invitation"
+      ]
+    },
+    "ticket-check": {
+      "component": "TicketCheck",
+      "tags": [
+        "entry",
+        "pass",
+        "voucher",
+        "event",
+        "concert",
+        "show",
+        "perforated",
+        "dashed",
+        "invite",
+        "invitation",
+        "checkmark",
+        "done",
+        "completed",
+        "finished",
+        "successful",
+        "confirmed",
+        "verified",
+        "validated",
+        "approved",
+        "accepted",
+        "correct",
+        "valid",
+        "ticked",
+        "task",
+        "todo",
+        "selected",
+        "okay",
+        "ok",
+        "enabled",
+        "booked",
+        "purchased",
+        "receipt",
+        "redeemed",
+        "certified",
+        "checked",
+        "used"
+      ]
+    },
+    "ticket-minus": {
+      "component": "TicketMinus",
+      "tags": [
+        "entry",
+        "pass",
+        "voucher",
+        "event",
+        "concert",
+        "show",
+        "perforated",
+        "dashed",
+        "invite",
+        "invitation",
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "unbook",
+        "decrease"
+      ]
+    },
+    "ticket-percent": {
+      "component": "TicketPercent",
+      "tags": [
+        "entry",
+        "pass",
+        "voucher",
+        "event",
+        "concert",
+        "show",
+        "perforated",
+        "dashed",
+        "invite",
+        "invitation",
+        "discount",
+        "sale",
+        "offer",
+        "deal",
+        "markdown",
+        "savings",
+        "reduction",
+        "rate",
+        "interest",
+        "tax",
+        "ratio",
+        "fraction",
+        "proportion",
+        "percentage",
+        "%",
+        "marketing",
+        "reduced",
+        "price tag",
+        "book",
+        "purchase"
+      ]
+    },
+    "ticket-plus": {
+      "component": "TicketPlus",
+      "tags": [
+        "entry",
+        "pass",
+        "voucher",
+        "event",
+        "concert",
+        "show",
+        "perforated",
+        "dashed",
+        "invite",
+        "invitation",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added",
+        "book",
+        "purchase"
+      ]
+    },
+    "ticket-slash": {
+      "component": "TicketSlash",
+      "tags": [
+        "entry",
+        "pass",
+        "voucher",
+        "event",
+        "concert",
+        "show",
+        "perforated",
+        "dashed",
+        "invite",
+        "invitation",
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "redeemed",
+        "used",
+        "marked",
+        "checked",
+        "verified",
+        "spoiled",
+        "invalidated",
+        "void",
+        "denied",
+        "refused",
+        "banned",
+        "barred",
+        "cancellation",
+        "refunded",
+        "error"
+      ]
+    },
+    "ticket-x": {
+      "component": "TicketX",
+      "tags": [
+        "entry",
+        "pass",
+        "voucher",
+        "event",
+        "concert",
+        "show",
+        "perforated",
+        "dashed",
+        "invite",
+        "invitation",
+        "x",
+        "remove",
+        "delete",
+        "cancel",
+        "clear",
+        "close",
+        "discard",
+        "dismiss",
+        "erase",
+        "abort",
+        "reject",
+        "canceled",
+        "cancelled",
+        "cancellation",
+        "cross",
+        "times",
+        "ex",
+        "×",
+        "deny",
+        "decline",
+        "refuse",
+        "disabled",
+        "failed",
+        "unavailable",
+        "error",
+        "refunded",
+        "used",
+        "void",
+        "invalidated",
+        "spoiled",
+        "denied",
+        "refused",
+        "banned",
+        "barred",
+        "forbidden",
+        "prohibited"
+      ]
+    },
+    "tickets": {
+      "component": "Tickets",
+      "tags": [
+        "trip",
+        "travel",
+        "pass",
+        "entry",
+        "voucher",
+        "event",
+        "concert",
+        "show",
+        "perforated",
+        "dashed"
+      ]
+    },
+    "tickets-plane": {
+      "component": "TicketsPlane",
+      "tags": [
+        "plane",
+        "trip",
+        "airplane",
+        "flight",
+        "travel",
+        "fly",
+        "takeoff",
+        "vacation",
+        "passenger",
+        "pass",
+        "check-in",
+        "airport"
+      ]
+    },
+    "timeline": {
+      "component": "Timeline",
+      "tags": [
+        "tags",
+        "history"
+      ]
+    },
+    "timer": {
+      "component": "Timer",
+      "tags": [
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "stopwatch"
+      ]
+    },
+    "timer-off": {
+      "component": "TimerOff",
+      "tags": [
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "stopwatch",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "timer-reset": {
+      "component": "TimerReset",
+      "tags": [
+        "clock",
+        "time",
+        "hour",
+        "minute",
+        "second",
+        "timestamp",
+        "timer",
+        "duration",
+        "interval",
+        "frequency",
+        "schedule",
+        "deadline",
+        "pending",
+        "delayed",
+        "watch",
+        "history",
+        "stopwatch"
+      ]
+    },
+    "toggle-left": {
+      "component": "ToggleLeft",
+      "tags": [
+        "position",
+        "placement",
+        "left",
+        "left edge",
+        "leftmost",
+        "left side",
+        "horizontal",
+        "inline",
+        "x",
+        "x-axis",
+        "on",
+        "off",
+        "switch",
+        "boolean"
+      ]
+    },
+    "toggle-right": {
+      "component": "ToggleRight",
+      "tags": [
+        "position",
+        "placement",
+        "right",
+        "right edge",
+        "rightmost",
+        "right side",
+        "horizontal",
+        "inline",
+        "x",
+        "x-axis",
+        "on",
+        "off",
+        "switch",
+        "boolean"
+      ]
+    },
+    "toilet": {
+      "component": "Toilet",
+      "tags": [
+        "toilet",
+        "potty",
+        "bathroom",
+        "washroom"
+      ]
+    },
+    "tombstone": {
+      "component": "Tombstone",
+      "tags": [
+        "grave",
+        "gravestone",
+        "headstone",
+        "cemetery",
+        "graveyard",
+        "death",
+        "memorial",
+        "funeral",
+        "halloween",
+        "rip",
+        "obituary",
+        "deceased",
+        "epitaph",
+        "mourning",
+        "bereavement",
+        "condolence",
+        "deprecated",
+        "retired",
+        "archived",
+        "decommissioned"
+      ]
+    },
+    "tool-case": {
+      "component": "ToolCase",
+      "tags": [
+        "tools",
+        "maintenance",
+        "repair"
+      ]
+    },
+    "toolbox": {
+      "component": "Toolbox",
+      "tags": [
+        "toolkit",
+        "tools",
+        "trunk",
+        "chest",
+        "box",
+        "storage",
+        "utility",
+        "utilities",
+        "container",
+        "kit",
+        "set",
+        "repair",
+        "fix",
+        "service",
+        "maintenance",
+        "mechanic",
+        "workshop",
+        "construction",
+        "hardware",
+        "equipment",
+        "gear",
+        "handyman",
+        "engineering",
+        "craft",
+        "diy"
+      ]
+    },
+    "toothbrush": {
+      "component": "Toothbrush",
+      "tags": [
+        "dental care",
+        "oral hygiene",
+        "brushing",
+        "teeth",
+        "dentist",
+        "bathroom",
+        "toiletries",
+        "personal care",
+        "cleaning",
+        "bristles",
+        "handle",
+        "plaque",
+        "toothpaste",
+        "self care",
+        "grooming"
+      ]
+    },
+    "toothbrush-sparkles": {
+      "component": "ToothbrushSparkles",
+      "tags": [
+        "dental care",
+        "oral hygiene",
+        "brushing",
+        "teeth",
+        "dentist",
+        "bathroom",
+        "toiletries",
+        "personal care",
+        "cleaning",
+        "bristles",
+        "handle",
+        "plaque",
+        "toothpaste",
+        "self care",
+        "grooming",
+        "sparkle",
+        "magic",
+        "ai",
+        "stars",
+        "glitter",
+        "shimmer",
+        "twinkle",
+        "shine",
+        "shiny",
+        "enchantment",
+        "polish",
+        "sanitize",
+        "artificial intelligence",
+        "smart",
+        "assistant",
+        "automation",
+        "generate",
+        "enhancement",
+        "fresh",
+        "clean"
+      ]
+    },
+    "tornado": {
+      "component": "Tornado",
+      "tags": [
+        "weather",
+        "wind",
+        "storm",
+        "hurricane"
+      ]
+    },
+    "torus": {
+      "component": "Torus",
+      "tags": [
+        "donut",
+        "doughnut",
+        "ring",
+        "hollow",
+        "3d",
+        "fast food",
+        "junk food",
+        "snack",
+        "treat",
+        "sweet",
+        "sugar",
+        "dessert"
+      ]
+    },
+    "touchpad": {
+      "component": "Touchpad",
+      "tags": [
+        "trackpad",
+        "cursor"
+      ]
+    },
+    "touchpad-off": {
+      "component": "TouchpadOff",
+      "tags": [
+        "trackpad",
+        "cursor",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "towel-rack": {
+      "component": "TowelRack",
+      "tags": [
+        "flannel",
+        "bathroom",
+        "toiletries",
+        "sanitation",
+        "clean",
+        "fresh",
+        "dry",
+        "laundry",
+        "laundrette",
+        "hospitality",
+        "housekeeping",
+        "room service",
+        "spa break",
+        "health club",
+        "amenities",
+        "hanging"
+      ]
+    },
+    "tower-control": {
+      "component": "TowerControl",
+      "tags": [
+        "airport",
+        "travel",
+        "tower",
+        "transportation",
+        "lighthouse"
+      ]
+    },
+    "toy-brick": {
+      "component": "ToyBrick",
+      "tags": [
+        "lego",
+        "block",
+        "addon",
+        "plugin",
+        "integration"
+      ]
+    },
+    "tractor": {
+      "component": "Tractor",
+      "tags": [
+        "farming",
+        "farmer",
+        "ranch",
+        "harvest",
+        "equipment",
+        "vehicle"
+      ]
+    },
+    "traffic-cone": {
+      "component": "TrafficCone",
+      "tags": [
+        "roadworks",
+        "tarmac",
+        "safety",
+        "block"
+      ]
+    },
+    "trailer": {
+      "component": "Trailer",
+      "tags": [
+        "tow",
+        "shipping",
+        "delivery",
+        "haulage",
+        "vehicle",
+        "equipment",
+        "freight"
+      ]
+    },
+    "train-front": {
+      "component": "TrainFront",
+      "tags": [
+        "railway",
+        "metro",
+        "subway",
+        "underground",
+        "high-speed",
+        "bullet",
+        "fast",
+        "track",
+        "line",
+        "station",
+        "transportation",
+        "vehicle",
+        "commute",
+        "travel",
+        "rail",
+        "liner",
+        "passenger"
+      ]
+    },
+    "train-front-tunnel": {
+      "component": "TrainFrontTunnel",
+      "tags": [
+        "railway",
+        "metro",
+        "subway",
+        "underground",
+        "high-speed",
+        "bullet",
+        "fast",
+        "track",
+        "line",
+        "station",
+        "transportation",
+        "vehicle",
+        "commute",
+        "travel",
+        "rail",
+        "liner",
+        "passenger",
+        "speed"
+      ]
+    },
+    "train-high-speed": {
+      "component": "TrainHighSpeed",
+      "tags": [
+        "railway",
+        "metro",
+        "subway",
+        "underground",
+        "high-speed",
+        "bullet",
+        "fast",
+        "track",
+        "line",
+        "station",
+        "transportation",
+        "vehicle",
+        "commute",
+        "travel",
+        "rail",
+        "liner",
+        "passenger"
+      ]
+    },
+    "train-track": {
+      "component": "TrainTrack",
+      "tags": [
+        "railway",
+        "line"
+      ]
+    },
+    "tram-front": {
+      "component": "TramFront",
+      "tags": [
+        "railway",
+        "metro",
+        "subway",
+        "underground",
+        "track",
+        "line",
+        "tourism"
+      ],
+      "aliases": [
+        "train"
+      ]
+    },
+    "transgender": {
+      "component": "Transgender",
+      "tags": [
+        "gender",
+        "inclusive"
+      ]
+    },
+    "trash": {
+      "component": "Trash",
+      "tags": [
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "empty",
+        "deletion",
+        "cleanup",
+        "junk",
+        "garbage",
+        "bin",
+        "waste",
+        "recycle",
+        "discard",
+        "rubbish"
+      ],
+      "aliases": [
+        "trash-2"
+      ]
+    },
+    "trash-leaf": {
+      "component": "TrashLeaf",
+      "tags": [
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "empty",
+        "deletion",
+        "cleanup",
+        "junk",
+        "garbage",
+        "bin",
+        "waste",
+        "recycle",
+        "discard",
+        "rubbish",
+        "compost",
+        "organic",
+        "biodegradable",
+        "eco",
+        "green",
+        "environment",
+        "sustainability",
+        "composting",
+        "food waste",
+        "garden waste",
+        "yard waste"
+      ]
+    },
+    "trash-off": {
+      "component": "TrashOff",
+      "tags": [
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "empty",
+        "deletion",
+        "cleanup",
+        "junk",
+        "garbage",
+        "bin",
+        "waste",
+        "recycle",
+        "discard",
+        "rubbish",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "trash",
+        "prevent",
+        "locked",
+        "protected"
+      ]
+    },
+    "tree-deciduous": {
+      "component": "TreeDeciduous",
+      "tags": [
+        "tree",
+        "forest",
+        "park",
+        "nature"
+      ]
+    },
+    "tree-palm": {
+      "component": "TreePalm",
+      "tags": [
+        "vacation",
+        "leisure",
+        "island"
+      ],
+      "aliases": [
+        "palmtree"
+      ]
+    },
+    "tree-pine": {
+      "component": "TreePine",
+      "tags": [
+        "tree",
+        "pine",
+        "forest",
+        "park",
+        "nature"
+      ]
+    },
+    "trees": {
+      "component": "Trees",
+      "tags": [
+        "tree",
+        "forest",
+        "park",
+        "nature"
+      ]
+    },
+    "trending-down": {
+      "component": "TrendingDown",
+      "tags": [
+        "diagram",
+        "graph",
+        "visualization",
+        "data",
+        "analytics",
+        "analysis",
+        "statistics",
+        "presentation",
+        "reporting",
+        "data visualisation",
+        "visualisation",
+        "analyze",
+        "kpi",
+        "metrics",
+        "insights",
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down"
+      ]
+    },
+    "trending-up": {
+      "component": "TrendingUp",
+      "tags": [
+        "diagram",
+        "graph",
+        "visualization",
+        "data",
+        "analytics",
+        "analysis",
+        "statistics",
+        "presentation",
+        "reporting",
+        "data visualisation",
+        "visualisation",
+        "analyze",
+        "kpi",
+        "metrics",
+        "insights",
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up"
+      ]
+    },
+    "trending-up-down": {
+      "component": "TrendingUpDown",
+      "tags": [
+        "diagram",
+        "graph",
+        "visualization",
+        "data",
+        "analytics",
+        "analysis",
+        "statistics",
+        "presentation",
+        "reporting",
+        "data visualisation",
+        "visualisation",
+        "analyze",
+        "kpi",
+        "metrics",
+        "insights",
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "arrows",
+        "estimated",
+        "indeterminate",
+        "data fluctuation",
+        "uncertain",
+        "forecast",
+        "variable",
+        "prediction",
+        "dynamic",
+        "volatile"
+      ]
+    },
+    "triangle": {
+      "component": "Triangle",
+      "tags": [
+        "equilateral",
+        "delta",
+        "shape",
+        "pyramid",
+        "hierarchy"
+      ]
+    },
+    "triangle-dashed": {
+      "component": "TriangleDashed",
+      "tags": [
+        "equilateral",
+        "delta",
+        "shape",
+        "pyramid",
+        "hierarchy",
+        "dashed",
+        "dotted",
+        "broken line"
+      ]
+    },
+    "triangle-exclamation-point": {
+      "component": "TriangleExclamationPoint",
+      "tags": [
+        "alert",
+        "warning",
+        "danger",
+        "caution",
+        "notice",
+        "error",
+        "risk",
+        "concern",
+        "hazard",
+        "exclamation mark",
+        "exclamation point",
+        "!",
+        "critical",
+        "urgent",
+        "severity",
+        "punctuation",
+        "symbol",
+        "linter"
+      ],
+      "aliases": [
+        "alert-triangle",
+        "triangle-alert"
+      ]
+    },
+    "triangle-right": {
+      "component": "TriangleRight",
+      "tags": [
+        "direction",
+        "movement",
+        "horizontal",
+        "rightward",
+        "rightwards",
+        "east",
+        "volume",
+        "controls",
+        "controller",
+        "tv remote",
+        "geometry",
+        "delta",
+        "ramp",
+        "slope",
+        "incline",
+        "increase"
+      ]
+    },
+    "trophy": {
+      "component": "Trophy",
+      "tags": [
+        "prize",
+        "sports",
+        "winner",
+        "achievement",
+        "award",
+        "champion",
+        "celebration",
+        "victory",
+        "competition",
+        "tournament",
+        "leaderboard",
+        "ranking",
+        "success",
+        "reward",
+        "cup",
+        "first",
+        "gold",
+        "result"
+      ]
+    },
+    "truck": {
+      "component": "Truck",
+      "tags": [
+        "delivery",
+        "van",
+        "shipping",
+        "haulage",
+        "lorry"
+      ]
+    },
+    "truck-electric": {
+      "component": "TruckElectric",
+      "tags": [
+        "delivery",
+        "van",
+        "shipping",
+        "haulage",
+        "lorry",
+        "electric"
+      ]
+    },
+    "tube-lotion": {
+      "component": "TubeLotion",
+      "tags": [
+        "sunscreen",
+        "sunblock",
+        "spf",
+        "uv",
+        "cream",
+        "skincare",
+        "toothpaste",
+        "ointment",
+        "bottle",
+        "toiletries",
+        "bathroom",
+        "beach",
+        "summer"
+      ]
+    },
+    "turkish-lira": {
+      "component": "TurkishLira",
+      "tags": [
+        "currency",
+        "money",
+        "cash",
+        "banknote",
+        "funds",
+        "finance",
+        "payment",
+        "balance",
+        "transaction",
+        "bill",
+        "invoice",
+        "receipt",
+        "fee",
+        "subscription",
+        "price",
+        "cost",
+        "amount",
+        "revenue",
+        "income",
+        "expense",
+        "banking",
+        "exchange",
+        "financial",
+        "economy",
+        "pricing",
+        "prices",
+        "monetization"
+      ]
+    },
+    "turntable": {
+      "component": "Turntable",
+      "tags": [
+        "record player",
+        "gramophone",
+        "stereo",
+        "phonograph",
+        "vinyl",
+        "lp",
+        "disc",
+        "platter",
+        "cut",
+        "music",
+        "analog",
+        "retro",
+        "dj deck",
+        "disc jockey",
+        "scratch",
+        "spinning"
+      ]
+    },
+    "turtle": {
+      "component": "Turtle",
+      "tags": [
+        "animal",
+        "pet",
+        "tortoise",
+        "slow",
+        "speed"
+      ]
+    },
+    "tv": {
+      "component": "Tv",
+      "tags": [
+        "television",
+        "stream",
+        "display",
+        "widescreen",
+        "high-definition",
+        "hd",
+        "1080p",
+        "4k",
+        "8k",
+        "smart",
+        "digital",
+        "video",
+        "entertainment",
+        "showtime",
+        "channels",
+        "terrestrial",
+        "satellite",
+        "cable",
+        "broadcast",
+        "live",
+        "frequency",
+        "tune",
+        "scan",
+        "aerial",
+        "receiver",
+        "transmission",
+        "signal",
+        "connection",
+        "connectivity"
+      ]
+    },
+    "tv-minimal": {
+      "component": "TvMinimal",
+      "tags": [
+        "television",
+        "stream",
+        "display",
+        "widescreen",
+        "high-definition",
+        "hd",
+        "1080p",
+        "4k",
+        "8k",
+        "smart",
+        "digital",
+        "video",
+        "entertainment",
+        "showtime",
+        "channels",
+        "terrestrial",
+        "satellite",
+        "cable",
+        "broadcast",
+        "live",
+        "frequency",
+        "tune",
+        "scan",
+        "aerial",
+        "receiver",
+        "transmission",
+        "signal",
+        "connection",
+        "connectivity",
+        "flat screen",
+        "home cinema",
+        "catchup"
+      ],
+      "aliases": [
+        "tv-2"
+      ]
+    },
+    "tv-minimal-play": {
+      "component": "TvMinimalPlay",
+      "tags": [
+        "television",
+        "stream",
+        "display",
+        "widescreen",
+        "high-definition",
+        "hd",
+        "1080p",
+        "4k",
+        "8k",
+        "smart",
+        "digital",
+        "video",
+        "entertainment",
+        "showtime",
+        "channels",
+        "terrestrial",
+        "satellite",
+        "cable",
+        "broadcast",
+        "live",
+        "frequency",
+        "tune",
+        "scan",
+        "aerial",
+        "receiver",
+        "transmission",
+        "signal",
+        "connection",
+        "connectivity",
+        "flat screen",
+        "home cinema",
+        "catchup",
+        "start",
+        "run",
+        "running",
+        "execute",
+        "launch",
+        "resume",
+        "preview",
+        "begin",
+        "continue",
+        "proceed",
+        "activate",
+        "trigger",
+        "initiate",
+        "movie",
+        "ott",
+        "film"
+      ]
+    },
+    "type": {
+      "component": "Type",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography"
+      ]
+    },
+    "type-outline": {
+      "component": "TypeOutline",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "silhouette",
+        "profile",
+        "contour",
+        "stroke",
+        "line"
       ]
     }
   }
