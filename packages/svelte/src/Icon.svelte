@@ -12,13 +12,15 @@
   export let size = undefined;
   /** @type {string | undefined} */
   export let color = undefined;
+  /** @type {'auto' | 'light' | 'dark' | undefined} */
+  export let mode = undefined;
   /** @type {number | string | undefined} */
   export let strokeWidth = undefined;
   export let absoluteStrokeWidth = false;
   let className = '';
   export { className as class };
 
-  $: r = resolveIcon(icon, { size, color, strokeWidth, absoluteStrokeWidth });
+  $: r = resolveIcon(icon, { size, color, mode, strokeWidth, absoluteStrokeWidth });
   $: labelled = 'aria-label' in $$restProps || 'aria-labelledby' in $$restProps || 'role' in $$restProps;
 </script>
 
