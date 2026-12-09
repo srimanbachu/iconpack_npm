@@ -15,11 +15,7 @@ interface Props {
   onContextMenu: (name: string, position: { x: number; y: number }) => void;
 }
 
-/*
- * Grid icons render once with package defaults. Size, colour, stroke and
- * fill are applied through CSS variables set on the container, so dragging
- * a slider restyles 2,000+ icons without re-rendering any of them.
- */
+/* Each icon sits on its own card, in its character colours. */
 const Cell = memo(function Cell({
   entry,
   selected,
@@ -39,7 +35,7 @@ const Cell = memo(function Cell({
       className={styles.cell}
       title={entry.name}
     >
-      <Icon icon={entry.data} className={styles.icon} />
+      <Icon icon={entry.data} size={32} className={styles.icon} />
       <span className={styles.label}>{entry.name}</span>
     </div>
   );
