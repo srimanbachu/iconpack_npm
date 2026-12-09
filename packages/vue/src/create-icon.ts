@@ -4,6 +4,7 @@ import { resolveIcon, type IconData } from './generated/core.js';
 const iconProps = {
   size: { type: [Number, String] as PropType<number | string>, default: undefined },
   color: { type: String, default: undefined },
+  mode: { type: String as PropType<'auto' | 'light' | 'dark'>, default: undefined },
   strokeWidth: { type: [Number, String] as PropType<number | string>, default: undefined },
   absoluteStrokeWidth: { type: Boolean, default: false },
 } as const;
