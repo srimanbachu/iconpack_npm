@@ -1,4 +1,4 @@
-# My Icons
+# Floo Icons
 
 2,181 line icons in colours that suit what they depict, for React, Vue, Svelte, Angular and plain SVG, plus a Next.js site to
 browse and copy them.
@@ -53,11 +53,11 @@ icons/              the signature set - one standalone .svg per icon + meta.json
 overrides/          hand-tuned icons that replace the generated version
 scripts/            sync, codegen, Figma import, tests, release
 packages/
-  icons/            my-icons          core data, toSvg, createElement, raw .svg files
-  react/            my-icons-react
-  vue/              my-icons-vue
-  svelte/           my-icons-svelte
-  angular/          my-icons-angular  (built with ng-packagr; publish from dist/)
+  icons/            floo-icons          core data, toSvg, createElement, raw .svg files
+  react/            floo-icons-react
+  vue/              floo-icons-vue
+  svelte/           floo-icons-svelte
+  angular/          floo-icons-angular  (built with ng-packagr; publish from dist/)
 apps/web/           Next.js site
 ```
 
@@ -90,16 +90,16 @@ sheet for quick visual review.
 Bump `lucide-static` in the root `package.json`, then `npm run icons:sync`.
 New, renamed and removed icons flow through to every package.
 
-## Before publishing
+## Publishing
 
-1. **Pick a name.** `my-icons` is already taken on npm. Change `name`,
-   `displayName`, `classPrefix` and `angularSelector` in `brand.config.json`
-   (a scope like `@yourname/icons` works), then run `npm run build:packages`.
-   Every package name, import, README and the site follow automatically.
-2. Set `repository` and `version` in `brand.config.json`.
-3. `npm test`
-4. `npm run release` does a **dry run** of all five packages. Nothing is
-   uploaded until you run `npm login` and then `npm run release -- --publish`.
+The packages are published on npm as `floo-icons`, `floo-icons-react`,
+`floo-icons-vue`, `floo-icons-svelte` and `floo-icons-angular`. To release a
+new version:
+
+1. Bump `version` in `brand.config.json`.
+2. `npm run build:packages && npm test`
+3. `npm run release` does a **dry run** of all five packages.
+4. `npm run release -- --publish` publishes them, core first.
 
 ## License
 
