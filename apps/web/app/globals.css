@@ -1,28 +1,50 @@
 /*
- * Three base colours, taken from the reference icons and the copy menu:
- *   surface  #1c1d21  - page and panels
- *   neutral  #d5d5d5  - text and icons
- *   accent   #82cbdf  - actions, focus, selection
- * Everything else is mixed from these.
+ * Three base colours per theme:
+ *   surface  - page
+ *   ink      - text and UI icons
+ *   accent   - focus, selection, the one primary action
+ * Cards, hovers and muted text are mixed from these. Nothing has a border:
+ * groups are separated by space, surfaces and soft shadows.
  */
-:root {
-  --c-surface: #1c1d21;
-  --c-neutral: #d5d5d5;
-  --c-accent: #82cbdf;
+:root,
+[data-theme='light'] {
+  --c-surface: #f4f4f2;
+  --c-ink: #1c1d21;
+  --c-accent: #2c7c96; /* 4.8:1 with white text */
 
+  --card: #ffffff;
+  --shadow-card: 0 1px 2px rgb(28 29 33 / 0.04), 0 4px 14px rgb(28 29 33 / 0.06);
+  --shadow-lift: 0 2px 4px rgb(28 29 33 / 0.05), 0 10px 24px rgb(28 29 33 / 0.09);
+  --shadow-float: 0 4px 10px rgb(28 29 33 / 0.06), 0 20px 48px rgb(28 29 33 / 0.14);
+  --scrim: rgb(28 29 33 / 0.32);
+  --accent-ink: #ffffff;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --c-surface: #1c1d21;
+  --c-ink: #d5d5d5;
+  --c-accent: #82cbdf; /* 9.6:1 with surface text */
+
+  --card: color-mix(in srgb, var(--c-ink) 6%, var(--c-surface));
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.28), 0 4px 14px rgb(0 0 0 / 0.22);
+  --shadow-lift: 0 2px 4px rgb(0 0 0 / 0.3), 0 10px 24px rgb(0 0 0 / 0.32);
+  --shadow-float: 0 4px 10px rgb(0 0 0 / 0.3), 0 20px 48px rgb(0 0 0 / 0.5);
+  --scrim: rgb(0 0 0 / 0.55);
+  --accent-ink: var(--c-surface);
+  color-scheme: dark;
+}
+
+:root {
   --bg: var(--c-surface);
-  --surface-1: color-mix(in srgb, var(--c-neutral) 4%, var(--c-surface));
-  --surface-2: color-mix(in srgb, var(--c-neutral) 8%, var(--c-surface));
-  --surface-3: color-mix(in srgb, var(--c-neutral) 13%, var(--c-surface));
-  --text: var(--c-neutral);
-  --text-strong: color-mix(in srgb, var(--c-neutral) 70%, white);
-  --text-muted: color-mix(in srgb, var(--c-neutral) 64%, var(--c-surface)); /* 5.4:1 on --bg */
-  --line: color-mix(in srgb, var(--c-neutral) 12%, transparent);
-  --line-strong: color-mix(in srgb, var(--c-neutral) 22%, transparent);
+  --surface-1: color-mix(in srgb, var(--c-ink) 4%, var(--c-surface));
+  --surface-2: color-mix(in srgb, var(--c-ink) 7%, var(--c-surface));
+  --surface-3: color-mix(in srgb, var(--c-ink) 11%, var(--c-surface));
+  --text: var(--c-ink);
+  --text-muted: color-mix(in srgb, var(--c-ink) 64%, var(--c-surface)); /* >= 4.7:1 in both themes */
   --accent: var(--c-accent);
-  --accent-soft: color-mix(in srgb, var(--c-accent) 14%, transparent);
-  --accent-ink: var(--c-surface); /* text on accent: 9.6:1 */
-  --glass: color-mix(in srgb, var(--c-surface) 78%, transparent);
+  --accent-soft: color-mix(in srgb, var(--c-accent) 16%, transparent);
+  --glass: color-mix(in srgb, var(--c-surface) 82%, transparent);
 
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-mono: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
@@ -33,7 +55,6 @@
   --fs-md: 0.9375rem;
   --fs-lg: 1.125rem;
   --fs-xl: 1.5rem;
-  --fs-2xl: clamp(1.875rem, 1.2rem + 2.6vw, 2.75rem);
 
   /* spacing scale */
   --s-1: 4px;
@@ -49,21 +70,19 @@
   --radius: 12px;
   --radius-lg: 16px;
 
-  --page-max: 1280px;
+  --page-max: 1440px;
   --header-h: 60px;
+  --sidebar-w: 232px;
 
   /* stacking */
   --z-base: 0;
   --z-sticky: 10;
-  --z-panel: 20;
   --z-menu: 30;
   --z-toast: 40;
 
   --ease: cubic-bezier(0.2, 0, 0, 1);
   --t-fast: 150ms;
   --t-menu: 200ms;
-
-  color-scheme: dark;
 }
 
 *,
@@ -77,12 +96,6 @@ html {
   scroll-padding-top: calc(var(--header-h) + var(--s-4));
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
-}
-
 body {
   margin: 0;
   background: var(--bg);
@@ -91,6 +104,9 @@ body {
   font-size: var(--fs-md);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+  transition:
+    background-color var(--t-menu) var(--ease),
+    color var(--t-menu) var(--ease);
 }
 
 h1,
@@ -103,7 +119,6 @@ p {
 h1,
 h2,
 h3 {
-  color: var(--text-strong);
   line-height: 1.2;
   letter-spacing: -0.01em;
 }
@@ -164,7 +179,7 @@ button {
   }
 }
 
-/* Shared button styles */
+/* Shared button styles - filled surfaces, never outlined. */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -172,13 +187,14 @@ button {
   gap: var(--s-2);
   min-height: 40px;
   padding: 0 var(--s-4);
-  border: 1px solid transparent;
+  border: 0;
   border-radius: var(--radius-sm);
   background: var(--surface-2);
-  color: var(--text-strong);
+  color: var(--text);
   font-size: var(--fs-sm);
   font-weight: 500;
   white-space: nowrap;
+  text-decoration: none;
   transition:
     background-color var(--t-fast) var(--ease),
     color var(--t-fast) var(--ease),
@@ -199,12 +215,11 @@ button {
 }
 
 .btn-primary:hover {
-  background: color-mix(in srgb, var(--accent) 86%, white);
+  background: color-mix(in srgb, var(--accent) 88%, var(--c-ink));
 }
 
 .btn-ghost {
   background: transparent;
-  color: var(--text);
 }
 
 .btn-ghost:hover {
