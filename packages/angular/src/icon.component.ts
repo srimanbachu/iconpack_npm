@@ -44,6 +44,8 @@ export class IconComponent implements OnChanges {
   @Input() size?: number | string;
   /** One colour for the whole icon (e.g. `currentColor`). Unset keeps the character colours. */
   @Input() color?: string;
+  /** Light or dark shades; `auto` (default) follows the page's color-scheme. */
+  @Input() mode?: 'auto' | 'light' | 'dark';
   /** Stroke width on the 24px grid. Default 1.25. */
   @Input() strokeWidth?: number | string;
   /** Keep the stroke width constant in px regardless of `size`. */
@@ -55,6 +57,7 @@ export class IconComponent implements OnChanges {
     const r = resolveIcon(this.icon, {
       size: this.size,
       color: this.color,
+      mode: this.mode,
       strokeWidth: this.strokeWidth,
       absoluteStrokeWidth: this.absoluteStrokeWidth,
     });
