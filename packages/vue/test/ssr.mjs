@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import { createSSRApp, h } from 'vue';
 import { renderToString } from 'vue/server-renderer';
-import { ChefHat, ChefHatIcon, Snowflake, Icon, AlarmCheck, AlarmClockCheck } from 'my-icons-vue';
-import { ChefHat as chefData } from 'my-icons';
+import { ChefHat, ChefHatIcon, Snowflake, Icon, AlarmCheck, AlarmClockCheck } from 'floo-icons-vue';
+import { ChefHat as chefData } from 'floo-icons';
 
 const html = async (render) => (await renderToString(createSSRApp({ render }))).replace(/<!--[\s\S]*?-->/g, '');
 
 const chef = await html(() => h(ChefHat, { size: 32, color: '#a4a4a4', class: 'extra', style: 'margin:0' }));
 assert.match(chef, /width="32"/);
-assert.match(chef, /class="mi mi-chef-hat extra"/);
+assert.match(chef, /class="floo floo-chef-hat extra"/);
 assert.match(chef, /style="margin:0;"/);
 assert.match(chef, /aria-hidden="true"/);
 assert.match(chef, /<svg[^>]*stroke="#a4a4a4"/);
