@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 1022,
+  "count": 1048,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -23155,6 +23155,421 @@
         "community",
         "dwellings",
         "architecture"
+      ]
+    },
+    "ice-cream-bowl": {
+      "component": "IceCreamBowl",
+      "tags": [
+        "gelato",
+        "food",
+        "dessert",
+        "dish",
+        "restaurant",
+        "course",
+        "meal"
+      ],
+      "aliases": [
+        "ice-cream-2"
+      ]
+    },
+    "ice-cream-cone": {
+      "component": "IceCreamCone",
+      "tags": [
+        "gelato",
+        "food"
+      ],
+      "aliases": [
+        "ice-cream"
+      ]
+    },
+    "ice-skate": {
+      "component": "IceSkate",
+      "tags": [
+        "skates",
+        "ice rink",
+        "figure skating",
+        "speed skating",
+        "boots",
+        "shoes",
+        "footwear",
+        "winter"
+      ]
+    },
+    "id-card": {
+      "component": "IdCard",
+      "tags": [
+        "card",
+        "badge",
+        "identity",
+        "authentication",
+        "secure"
+      ]
+    },
+    "id-card-lanyard": {
+      "component": "IdCardLanyard",
+      "tags": [
+        "card",
+        "badge",
+        "identity",
+        "authentication",
+        "secure",
+        "id-card",
+        "id-card-lanyard",
+        "employee",
+        "gate-pass",
+        "job",
+        "career",
+        "employment",
+        "hiring",
+        "experience"
+      ]
+    },
+    "image": {
+      "component": "Image",
+      "tags": [
+        "picture",
+        "photo"
+      ]
+    },
+    "image-down": {
+      "component": "ImageDown",
+      "tags": [
+        "picture",
+        "photo",
+        "direction",
+        "movement",
+        "vertical",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "download",
+        "save",
+        "export"
+      ]
+    },
+    "image-exclamation-point": {
+      "component": "ImageExclamationPoint",
+      "tags": [
+        "picture",
+        "photo",
+        "alert",
+        "warning",
+        "danger",
+        "caution",
+        "notice",
+        "error",
+        "risk",
+        "concern",
+        "hazard",
+        "exclamation mark",
+        "exclamation point",
+        "!",
+        "critical",
+        "urgent",
+        "severity",
+        "punctuation",
+        "symbol",
+        "low resolution",
+        "corrupted",
+        "broken",
+        "invalid",
+        "sensitive"
+      ]
+    },
+    "image-minus": {
+      "component": "ImageMinus",
+      "tags": [
+        "picture",
+        "photo",
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-"
+      ]
+    },
+    "image-off": {
+      "component": "ImageOff",
+      "tags": [
+        "picture",
+        "photo",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line"
+      ]
+    },
+    "image-play": {
+      "component": "ImagePlay",
+      "tags": [
+        "picture",
+        "photo",
+        "start",
+        "run",
+        "running",
+        "execute",
+        "launch",
+        "resume",
+        "preview",
+        "begin",
+        "continue",
+        "proceed",
+        "activate",
+        "trigger",
+        "initiate",
+        "gif"
+      ]
+    },
+    "image-plus": {
+      "component": "ImagePlus",
+      "tags": [
+        "picture",
+        "photo",
+        "plus",
+        "add",
+        "new",
+        "create",
+        "+",
+        "increase",
+        "increment",
+        "extra",
+        "insert",
+        "addition",
+        "added"
+      ]
+    },
+    "image-sparkles": {
+      "component": "ImageSparkles",
+      "tags": [
+        "picture",
+        "photo",
+        "sparkle",
+        "magic",
+        "ai",
+        "stars",
+        "glitter",
+        "shimmer",
+        "twinkle",
+        "shine",
+        "shiny",
+        "enchantment",
+        "polish",
+        "sanitize",
+        "artificial intelligence",
+        "smart",
+        "assistant",
+        "automation",
+        "generate",
+        "enhancement",
+        "enhance"
+      ]
+    },
+    "image-up": {
+      "component": "ImageUp",
+      "tags": [
+        "picture",
+        "photo",
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "upload",
+        "import"
+      ]
+    },
+    "image-upscale": {
+      "component": "ImageUpscale",
+      "tags": [
+        "picture",
+        "photo",
+        "resize",
+        "sharpen",
+        "increase"
+      ]
+    },
+    "images": {
+      "component": "Images",
+      "tags": [
+        "picture",
+        "photo",
+        "multiple",
+        "copy",
+        "gallery",
+        "album",
+        "collection",
+        "slideshow",
+        "showcase"
+      ]
+    },
+    "import": {
+      "component": "Import",
+      "tags": [
+        "save"
+      ]
+    },
+    "inbox": {
+      "component": "Inbox",
+      "tags": [
+        "email"
+      ]
+    },
+    "indian-rupee": {
+      "component": "IndianRupee",
+      "tags": [
+        "currency",
+        "money",
+        "cash",
+        "banknote",
+        "funds",
+        "finance",
+        "payment",
+        "balance",
+        "transaction",
+        "bill",
+        "invoice",
+        "receipt",
+        "fee",
+        "subscription",
+        "price",
+        "cost",
+        "amount",
+        "revenue",
+        "income",
+        "expense",
+        "banking",
+        "exchange",
+        "financial",
+        "economy",
+        "pricing",
+        "prices",
+        "monetization"
+      ]
+    },
+    "infinity": {
+      "component": "Infinity",
+      "tags": [
+        "unlimited",
+        "forever",
+        "loop",
+        "math",
+        "ci/cd",
+        "cicd",
+        "devops",
+        "pipeline"
+      ]
+    },
+    "info": {
+      "component": "Info",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "about",
+        "advice",
+        "clue",
+        "details",
+        "help",
+        "hint",
+        "indicator",
+        "information",
+        "knowledge",
+        "notice",
+        "status",
+        "support",
+        "tooltip"
+      ]
+    },
+    "inspection-panel": {
+      "component": "InspectionPanel",
+      "tags": [
+        "access",
+        "cover",
+        "tile",
+        "metal",
+        "materials",
+        "screws"
+      ]
+    },
+    "italic": {
+      "component": "Italic",
+      "tags": [
+        "alphabet",
+        "character",
+        "text",
+        "font",
+        "typography",
+        "oblique",
+        "format"
+      ]
+    },
+    "iteration-ccw": {
+      "component": "IterationCcw",
+      "tags": [
+        "arrow",
+        "right"
+      ]
+    },
+    "iteration-cw": {
+      "component": "IterationCw",
+      "tags": [
+        "arrow",
+        "left"
+      ]
+    },
+    "iv-bag": {
+      "component": "IvBag",
+      "tags": [
+        "intravenous",
+        "therapy",
+        "infusion",
+        "medicine",
+        "medication",
+        "treatment",
+        "healthcare",
+        "hydration",
+        "vitamin",
+        "supplement",
+        "blood",
+        "donation",
+        "chemotherapy",
+        "clinic",
+        "feeding tube",
+        "administration",
+        "health",
+        "regeneration"
       ]
     }
   }
