@@ -2,7 +2,7 @@
   "source": {
     "lucide": "1.89.0"
   },
-  "count": 706,
+  "count": 740,
   "icons": {
     "a-arrow-down": {
       "component": "AArrowDown",
@@ -16807,6 +16807,754 @@
         "weight",
         "workout",
         "gym"
+      ]
+    },
+    "ear": {
+      "component": "Ear",
+      "tags": [
+        "hearing",
+        "noise",
+        "audio",
+        "accessibility"
+      ]
+    },
+    "ear-off": {
+      "component": "EarOff",
+      "tags": [
+        "hearing",
+        "noise",
+        "audio",
+        "accessibility",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "hard of hearing",
+        "hearing loss",
+        "deafness",
+        "silence"
+      ]
+    },
+    "earbuds": {
+      "component": "Earbuds",
+      "tags": [
+        "earphones",
+        "audio",
+        "sound",
+        "bluetooth",
+        "wireless",
+        "music",
+        "noise cancelling",
+        "acoustics",
+        "stereo",
+        "media",
+        "listen",
+        "pairing",
+        "hands-free",
+        "speaker",
+        "volume"
+      ]
+    },
+    "earbuds-off": {
+      "component": "EarbudsOff",
+      "tags": [
+        "earphones",
+        "audio",
+        "sound",
+        "bluetooth",
+        "wireless",
+        "music",
+        "noise cancelling",
+        "acoustics",
+        "stereo",
+        "media",
+        "listen",
+        "pairing",
+        "hands-free",
+        "speaker",
+        "volume",
+        "disconnected",
+        "disabled",
+        "inactive"
+      ]
+    },
+    "earth": {
+      "component": "Earth",
+      "tags": [
+        "world",
+        "browser",
+        "language",
+        "translate",
+        "globe",
+        "www",
+        "http",
+        "https",
+        "website"
+      ],
+      "aliases": [
+        "globe-2"
+      ]
+    },
+    "earth-lock": {
+      "component": "EarthLock",
+      "tags": [
+        "world",
+        "browser",
+        "language",
+        "translate",
+        "globe",
+        "www",
+        "http",
+        "https",
+        "website",
+        "lock",
+        "padlock",
+        "private",
+        "privacy",
+        "protection",
+        "password",
+        "secure",
+        "security",
+        "safety",
+        "protected",
+        "restricted",
+        "encrypted",
+        "authorization",
+        "read-only",
+        "blocked",
+        "locked",
+        "vpn",
+        "network",
+        "encryption",
+        "connection"
+      ]
+    },
+    "eclipse": {
+      "component": "Eclipse",
+      "tags": [
+        "lunar",
+        "solar",
+        "crescent moon",
+        "sun",
+        "earth",
+        "day",
+        "night",
+        "planet",
+        "space",
+        "mode",
+        "dark",
+        "light",
+        "toggle",
+        "switch",
+        "color",
+        "css",
+        "styles",
+        "display",
+        "accessibility",
+        "contrast",
+        "brightness",
+        "blend",
+        "shade"
+      ]
+    },
+    "egg": {
+      "component": "Egg",
+      "tags": [
+        "bird",
+        "chicken",
+        "nest",
+        "hatch",
+        "shell",
+        "incubate",
+        "soft boiled",
+        "hard",
+        "breakfast",
+        "brunch",
+        "morning",
+        "easter"
+      ]
+    },
+    "egg-fried": {
+      "component": "EggFried",
+      "tags": [
+        "food",
+        "breakfast"
+      ]
+    },
+    "egg-off": {
+      "component": "EggOff",
+      "tags": [
+        "bird",
+        "chicken",
+        "nest",
+        "hatch",
+        "shell",
+        "incubate",
+        "soft boiled",
+        "hard",
+        "breakfast",
+        "brunch",
+        "morning",
+        "easter",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "egg free",
+        "vegan",
+        "hatched",
+        "bad egg"
+      ]
+    },
+    "eighth-note": {
+      "component": "EighthNote",
+      "tags": [
+        "audio",
+        "music",
+        "sound",
+        "note",
+        "quaver"
+      ],
+      "aliases": [
+        "music-2"
+      ]
+    },
+    "eighth-notes": {
+      "component": "EighthNotes",
+      "tags": [
+        "audio",
+        "music",
+        "sound",
+        "notes",
+        "quavers"
+      ],
+      "aliases": [
+        "music"
+      ]
+    },
+    "eject": {
+      "component": "Eject",
+      "tags": [
+        "disc",
+        "drive",
+        "dvd",
+        "blu-ray",
+        "cd",
+        "media",
+        "optical",
+        "optical drive",
+        "removable media",
+        "storage",
+        "tray",
+        "unmount",
+        "usb"
+      ]
+    },
+    "elevator": {
+      "component": "Elevator",
+      "tags": [
+        "direction",
+        "movement",
+        "vertical",
+        "upward",
+        "upwards",
+        "north",
+        "ascend",
+        "page up",
+        "downward",
+        "downwards",
+        "south",
+        "descend",
+        "page down",
+        "building",
+        "doors",
+        "floor",
+        "lift",
+        "lobby",
+        "shaft",
+        "transportation"
+      ]
+    },
+    "ellipse": {
+      "component": "Ellipse",
+      "tags": [
+        "shape",
+        "geometry",
+        "rounded",
+        "smooth",
+        "outline",
+        "form",
+        "boundary",
+        "curve",
+        "shapes",
+        "ellipse",
+        "oval"
+      ]
+    },
+    "ellipsis": {
+      "component": "Ellipsis",
+      "tags": [
+        "et cetera",
+        "etc",
+        "loader",
+        "loading",
+        "progress",
+        "pending",
+        "throbber",
+        "menu",
+        "options",
+        "operator",
+        "code",
+        "coding",
+        "spread",
+        "rest",
+        "more",
+        "further",
+        "extra",
+        "overflow",
+        "dots",
+        "…",
+        "...",
+        "meatball menu",
+        "three dots",
+        "3 dots"
+      ],
+      "aliases": [
+        "more-horizontal"
+      ]
+    },
+    "ellipsis-vertical": {
+      "component": "EllipsisVertical",
+      "tags": [
+        "menu",
+        "options",
+        "spread",
+        "more",
+        "further",
+        "extra",
+        "overflow",
+        "dots",
+        "…",
+        "...",
+        "kebab",
+        "kebab menu",
+        "three dots",
+        "3 dots"
+      ],
+      "aliases": [
+        "more-vertical"
+      ]
+    },
+    "emirati-dirham": {
+      "component": "EmiratiDirham",
+      "tags": [
+        "currency",
+        "money",
+        "cash",
+        "banknote",
+        "funds",
+        "finance",
+        "payment",
+        "balance",
+        "transaction",
+        "bill",
+        "invoice",
+        "receipt",
+        "fee",
+        "subscription",
+        "price",
+        "cost",
+        "amount",
+        "revenue",
+        "income",
+        "expense",
+        "banking",
+        "exchange",
+        "financial",
+        "economy",
+        "pricing",
+        "prices",
+        "monetization",
+        "aed",
+        "arab emirates dirham",
+        "uae",
+        "United Arab Emirates",
+        "middle east",
+        "gulf",
+        "exchange rate"
+      ]
+    },
+    "engine": {
+      "component": "Engine",
+      "tags": [
+        "vehicle",
+        "power",
+        "energy",
+        "drive",
+        "repair",
+        "car",
+        "motor",
+        "mechanical",
+        "diagnostics",
+        "maintenance",
+        "warning",
+        "dashboard",
+        "parts"
+      ]
+    },
+    "equal": {
+      "component": "Equal",
+      "tags": [
+        "calculate",
+        "math",
+        "operator",
+        "assignment",
+        "code",
+        "="
+      ]
+    },
+    "equal-approximately": {
+      "component": "EqualApproximately",
+      "tags": [
+        "calculate",
+        "math",
+        "operator",
+        "assignment",
+        "code",
+        "=",
+        "about"
+      ]
+    },
+    "equal-approximately-not": {
+      "component": "EqualApproximatelyNot",
+      "tags": [
+        "calculate",
+        "math",
+        "operator",
+        "assignment",
+        "code",
+        "=",
+        "about",
+        "not",
+        "approximately",
+        "unequal",
+        "≇",
+        "tolerance",
+        "threshold",
+        "mismatch",
+        "comparison",
+        "assertion",
+        "variance"
+      ]
+    },
+    "equal-not": {
+      "component": "EqualNot",
+      "tags": [
+        "calculate",
+        "math",
+        "operator",
+        "assignment",
+        "code",
+        "=",
+        "off",
+        "≠"
+      ]
+    },
+    "eraser": {
+      "component": "Eraser",
+      "tags": [
+        "minus",
+        "remove",
+        "delete",
+        "cancel",
+        "erase",
+        "subtract",
+        "reduce",
+        "clear",
+        "exclude",
+        "-",
+        "pencil",
+        "drawing",
+        "undo",
+        "trash"
+      ]
+    },
+    "ethernet-port": {
+      "component": "EthernetPort",
+      "tags": [
+        "internet",
+        "network",
+        "connection",
+        "cable",
+        "lan",
+        "port",
+        "router",
+        "switch",
+        "hub",
+        "modem",
+        "web",
+        "online",
+        "networking",
+        "communication",
+        "socket",
+        "plug",
+        "slot",
+        "controller",
+        "connector",
+        "interface",
+        "console",
+        "signal",
+        "data",
+        "input",
+        "output"
+      ]
+    },
+    "euro": {
+      "component": "Euro",
+      "tags": [
+        "currency",
+        "money",
+        "cash",
+        "banknote",
+        "funds",
+        "finance",
+        "payment",
+        "balance",
+        "transaction",
+        "bill",
+        "invoice",
+        "receipt",
+        "fee",
+        "subscription",
+        "price",
+        "cost",
+        "amount",
+        "revenue",
+        "income",
+        "expense",
+        "banking",
+        "exchange",
+        "financial",
+        "economy",
+        "pricing",
+        "prices",
+        "monetization"
+      ]
+    },
+    "ev-charger": {
+      "component": "EvCharger",
+      "tags": [
+        "electric",
+        "charger",
+        "station",
+        "vehicle",
+        "fast",
+        "plug",
+        "ev",
+        "power",
+        "electricity",
+        "energy",
+        "accumulator",
+        "charge"
+      ]
+    },
+    "exclamation-mark": {
+      "component": "ExclamationMark",
+      "tags": [
+        "alert",
+        "warning",
+        "danger",
+        "caution",
+        "notice",
+        "error",
+        "risk",
+        "concern",
+        "hazard",
+        "exclamation mark",
+        "exclamation point",
+        "!",
+        "critical",
+        "urgent",
+        "severity",
+        "punctuation",
+        "symbol",
+        "bang",
+        "surprise",
+        "emphasis",
+        "interjection",
+        "factorial",
+        "negation"
+      ]
+    },
+    "expand": {
+      "component": "Expand",
+      "tags": [
+        "expand",
+        "unfold",
+        "scale",
+        "fullscreen",
+        "maximize",
+        "minimize",
+        "contract"
+      ]
+    },
+    "external-link": {
+      "component": "ExternalLink",
+      "tags": [
+        "outbound",
+        "open",
+        "share",
+        "redirect"
+      ]
+    },
+    "eye": {
+      "component": "Eye",
+      "tags": [
+        "view",
+        "watch",
+        "see",
+        "show",
+        "expose",
+        "reveal",
+        "display",
+        "visible",
+        "visibility",
+        "vision",
+        "preview",
+        "read",
+        "eyes"
+      ]
+    },
+    "eye-closed": {
+      "component": "EyeClosed",
+      "tags": [
+        "view",
+        "watch",
+        "see",
+        "show",
+        "expose",
+        "reveal",
+        "display",
+        "visible",
+        "visibility",
+        "vision",
+        "preview",
+        "read",
+        "eyes",
+        "hide",
+        "conceal",
+        "mask",
+        "hidden"
+      ]
+    },
+    "eye-dashed": {
+      "component": "EyeDashed",
+      "tags": [
+        "view",
+        "watch",
+        "see",
+        "show",
+        "expose",
+        "reveal",
+        "display",
+        "visible",
+        "visibility",
+        "vision",
+        "preview",
+        "read",
+        "eyes",
+        "dashed",
+        "dotted",
+        "broken line",
+        "hide",
+        "conceal",
+        "mask",
+        "hidden",
+        "invisible"
+      ]
+    },
+    "eye-off": {
+      "component": "EyeOff",
+      "tags": [
+        "view",
+        "watch",
+        "see",
+        "show",
+        "expose",
+        "reveal",
+        "display",
+        "visible",
+        "visibility",
+        "vision",
+        "preview",
+        "read",
+        "eyes",
+        "off",
+        "disable",
+        "hide",
+        "restricted",
+        "turn off",
+        "block",
+        "/",
+        "cancel",
+        "cancelled",
+        "disabled",
+        "inactive",
+        "unavailable",
+        "deactivated",
+        "slash",
+        "blocked",
+        "ban",
+        "prohibited",
+        "forbidden",
+        "disallowed",
+        "hidden",
+        "invisible",
+        "strikethrough",
+        "crossed out",
+        "diagonal line",
+        "conceal",
+        "mask"
       ]
     }
   }
