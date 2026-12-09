@@ -14,7 +14,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { parseSvg } from './lib/svg.mjs';
-import { renderSvg } from './lib/render.mjs';
+import { renderSvg, toDark } from './lib/render.mjs';
 import { loadSignatureIcon } from './lib/source.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -70,7 +70,8 @@ for (const file of readdirSync(refDir).filter((f) => f.endsWith('.figma.svg'))) 
   const [, , vw, vh] = ref.attrs.viewBox.split(/\s+/).map(Number);
 
   // No colour options: the icon's own character colours must match.
-  const ours = renderSvg(loadSignatureIcon(name), { size: 40 * SCALE, strokeWidth: 1.25 });
+  // The references are drawn in the dark-mode shades (#A4A4A4, #82CBDF).
+  const ours = renderSvg(toDark(loadSignatureIcon(name)), { size: 40 * SCALE, strokeWidth: 1.25 });
 
   const a = await rasterInk(withSize(refSource, vw * SCALE, vh * SCALE));
   const b = await rasterInk(ours);
