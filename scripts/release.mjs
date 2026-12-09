@@ -13,7 +13,7 @@
 // build, so what you tested is exactly what ships.
 
 import { execFileSync } from 'node:child_process';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './lib/source.mjs';
 import { loadBrand } from './lib/brand.mjs';
@@ -44,6 +44,32 @@ const order = [
   ['svelte', 'packages/svelte'],
   ['angular', 'packages/angular/dist'], // ng-packagr output is the publishable package
 ];
+
+// Pre-flight: every package must be built at the version being released.
+const stale = order.filter(([, dir]) => {
+  const file = join(ROOT, dir, 'package.json');
+  return existsSync(file) && JSON.parse(readFileSync(file, 'utf8')).version !== brand.version;
+});
+if (stale.length) {
+  console.error(`✗ ${stale.map(([k]) => brand.packages[k]).join(', ')} not built at ${brand.version}. Run \`npm run build:packages\` first.`);
+  process.exit(1);
+}
+
+if (publish) {
+  // Nothing to do if this version is already out everywhere.
+  if (order.every(([key]) => isPublished(`${brand.packages[key]}@${brand.version}`))) {
+    console.error(`✗ ${brand.version} is already published for every package. Bump it first: npm run version:bump -- patch`);
+    process.exit(1);
+  }
+  // Fail early with a clear message instead of halfway through.
+  try {
+    const user = execFileSync('npm', ['whoami'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    console.log(`Publishing ${brand.version} as ${user}.`);
+  } catch {
+    console.error('✗ Not logged in to npm. Run `npm login` first.');
+    process.exit(1);
+  }
+}
 
 for (const [key, dir] of order) {
   const cwd = join(ROOT, dir);
