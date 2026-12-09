@@ -1,4 +1,4 @@
-# my-icons-svelte
+# floo-icons-svelte
 
 2,181 line icons in colours that suit what they show: a
 1.25 stroke on a 24px grid, a light brown cup, a green leaf, a red alarm.
@@ -9,19 +9,19 @@ ones. By default icons use CSS `light-dark()`, so they follow the page's
 `currentColor`) to draw any icon in one colour.
 
 ```sh
-npm install my-icons-svelte
+npm install floo-icons-svelte
 ```
 
 ```svelte
 <script>
-  import { ChefHat } from 'my-icons-svelte';
+  import { ChefHat } from 'floo-icons-svelte';
 </script>
 
 <ChefHat size={20} color="#82CBDF" />
 ```
 
 Ships `.svelte` sources that run on Svelte 4 and Svelte 5. For the fastest
-dev builds, import single icons: `import ChefHat from 'my-icons-svelte/icons/chef-hat.svelte'`.
+dev builds, import single icons: `import ChefHat from 'floo-icons-svelte/icons/chef-hat.svelte'`.
 
 ## Props
 

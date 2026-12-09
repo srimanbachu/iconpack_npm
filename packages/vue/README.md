@@ -1,4 +1,4 @@
-# my-icons-vue
+# floo-icons-vue
 
 2,181 line icons in colours that suit what they show: a
 1.25 stroke on a 24px grid, a light brown cup, a green leaf, a red alarm.
@@ -9,12 +9,12 @@ ones. By default icons use CSS `light-dark()`, so they follow the page's
 `currentColor`) to draw any icon in one colour.
 
 ```sh
-npm install my-icons-vue
+npm install floo-icons-vue
 ```
 
 ```vue
 <script setup>
-import { ChefHat } from 'my-icons-vue';
+import { ChefHat } from 'floo-icons-vue';
 </script>
 
 <template>

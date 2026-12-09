@@ -1,7 +1,7 @@
 {
-  "name": "my-icons",
+  "name": "floo-icons",
   "version": "0.1.0",
-  "description": "Signature duotone line icons - framework-agnostic core: icon data, SVG strings, vanilla DOM and raw .svg files.",
+  "description": "Floo Icons: 2,181 colourful line icons - framework-agnostic core with icon data, SVG strings, vanilla DOM helpers and raw .svg files (light and dark).",
   "license": "ISC",
   "type": "module",
   "sideEffects": false,
@@ -33,10 +33,23 @@
     "svg",
     "duotone",
     "line-icons",
-    "lucide"
+    "lucide",
+    "floo",
+    "floo-icons",
+    "colorful-icons",
+    "dark-mode"
   ],
   "scripts": {
     "build": "node ../../scripts/fs-tools.mjs clean dist && tsc -p tsconfig.json",
     "test": "node test/core.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/srimanbachu/iconpack_npm",
+    "directory": "packages/icons"
+  },
+  "homepage": "https://github.com/srimanbachu/iconpack_npm#readme",
+  "bugs": {
+    "url": "https://github.com/srimanbachu/iconpack_npm/issues"
   }
 }
