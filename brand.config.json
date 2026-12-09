@@ -4,6 +4,7 @@
   "displayName": "Floo Icons",
   "classPrefix": "floo",
   "angularSelector": "floo-icon",
+  "author": "Sriman",
   "version": "0.1.0",
   "repository": "https://github.com/srimanbachu/iconpack_npm",
   "defaults": {
