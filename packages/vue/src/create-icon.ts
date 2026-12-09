@@ -51,7 +51,9 @@ function defineIcon(icon: IconData, name: string) {
 }
 
 /** The type of every generated icon component. */
-export type IconComponent = ReturnType<typeof defineIcon>;
+// An interface (unlike a type alias) is always emitted by name in .d.ts files.
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type
+export interface IconComponent extends ReturnType<typeof defineIcon> {}
 
 /**
  * Bind icon data to a named component. Used by every generated icon.
