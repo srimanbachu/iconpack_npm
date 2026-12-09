@@ -54,6 +54,11 @@
   background: var(--surface-3);
 }
 
+.item:focus-visible {
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
 .item[aria-current='true'] {
   background: var(--card);
   box-shadow: var(--shadow-card);
