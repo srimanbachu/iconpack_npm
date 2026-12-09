@@ -48,6 +48,7 @@ for (const target of ALL) {
   pkg.name = brand.packages[target];
   pkg.version = brand.version;
   if (brand.repository) pkg.repository = { type: 'git', url: brand.repository, directory: mod.dir };
+  if (brand.author) pkg.author = brand.author;
   writeJson(pkgFile, pkg);
   if (existsSync(join(ROOT, 'LICENSE'))) cpSync(join(ROOT, 'LICENSE'), join(pkgDir, 'LICENSE'));
   writeFileSync(join(pkgDir, 'README.md'), readmeFor(target, brand, set.icons.length));
@@ -89,6 +90,7 @@ if (existsSync(webPkgFile)) {
           angularSelector: brand.angularSelector,
           angularClass: brand.angularClass,
           classPrefix: brand.classPrefix,
+          author: brand.author,
           defaults: brand.defaults,
           packages: brand.packages,
         },
