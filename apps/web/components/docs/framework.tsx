@@ -2,7 +2,6 @@
 
 import { useSyncExternalStore } from 'react';
 import { FRAMEWORKS, type Framework } from '@/lib/install';
-import { CodeBlock } from '../CodeBlock';
 import styles from './Docs.module.css';
 
 const KEY = 'guide-framework';
@@ -51,18 +50,6 @@ export function FrameworkSelect() {
         ))}
       </select>
     </label>
-  );
-}
-
-/** A code sample in the reader's framework. Snippets are built on the server. */
-export function FrameworkCode({ snippets, label }: { snippets: Record<Framework, string>; label: string }) {
-  const [fw] = useFramework();
-  const name = FRAMEWORKS.find((f) => f.id === fw)!.label;
-  return (
-    <div className={styles.example}>
-      <span className={styles.exampleLabel}>{name}</span>
-      <CodeBlock code={snippets[fw]} label={`${name} ${label}`} />
-    </div>
   );
 }
 

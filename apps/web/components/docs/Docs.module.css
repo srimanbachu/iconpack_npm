@@ -234,19 +234,6 @@
   color: var(--text-muted);
 }
 
-/* A code sample with the framework named above it. */
-.example {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--s-2);
-}
-
-.exampleLabel {
-  color: var(--text-muted);
-  font-size: var(--fs-sm);
-  font-weight: 500;
-}
-
 /* Live icons on a card. */
 .preview {
   display: grid;
