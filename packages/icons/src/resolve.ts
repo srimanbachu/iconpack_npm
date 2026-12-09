@@ -1,25 +1,59 @@
 import { CLASS_PREFIX, DEFAULT_FILL_OPACITY, DEFAULT_SIZE, DEFAULT_STROKE_WIDTH } from './defaults.js';
 import type { IconData, IconElement, IconOptions } from './types.js';
 
+type Attrs = Readonly<Record<string, string>>;
+export type ResolvedElement = readonly [tag: string, attrs: Attrs];
+
 export interface ResolvedIcon {
   /** Attributes for the root <svg>. */
   svg: Record<string, string | number>;
   /** Attributes for the fill <g>, or null when the layer is hidden. */
   fillGroup: Record<string, string | number> | null;
-  fill: readonly IconElement[];
-  stroke: readonly IconElement[];
+  /** Fill shapes with their colours applied. */
+  fill: readonly ResolvedElement[];
+  /** Line work with their colours applied. */
+  stroke: readonly ResolvedElement[];
 }
 
 /**
  * Turn options into concrete attributes. Every framework binding renders
  * from this so they all behave identically.
+ *
+ * Without `color` the icon keeps its character colours; with `color` it is
+ * drawn in that one colour (fill layer at `fillOpacity`, default 0.46).
  */
 export function resolveIcon(icon: IconData, options: IconOptions = {}): ResolvedIcon {
   const size = options.size ?? DEFAULT_SIZE;
-  const color = options.color ?? 'currentColor';
+  const mono = options.color !== undefined && options.color !== null && options.color !== '';
+  const palette = icon.palette;
+  const main = mono ? (options.color as string) : (palette[0] ?? 'currentColor');
   const rawStroke = Number(options.strokeWidth ?? DEFAULT_STROKE_WIDTH);
   const strokeWidth = options.absoluteStrokeWidth ? (rawStroke * 24) / Number(size) : rawStroke;
-  const fillOpacity = Number(options.fillOpacity ?? DEFAULT_FILL_OPACITY);
+  const fillOpacity = Number(options.fillOpacity ?? (mono ? DEFAULT_FILL_OPACITY : 1));
+  const pick = (index: number | undefined, fallback: number) => palette[index ?? fallback] ?? main;
+
+  const stroke = icon.stroke.map(([tag, attrs, index]: IconElement): ResolvedElement => {
+    const own = mono ? main : pick(index, 0);
+    const solid = attrs.fill === 'currentColor';
+    if (own === main && !(solid && main !== 'currentColor')) return [tag, attrs];
+    const out: Record<string, string> = { ...attrs };
+    if (own !== main) out.stroke = own;
+    if (solid) out.fill = own;
+    return [tag, out];
+  });
+
+  let fillGroup: ResolvedIcon['fillGroup'] = null;
+  let fill: readonly ResolvedElement[] = [];
+  if (icon.fill.length && fillOpacity > 0) {
+    if (mono || options.fillColor) {
+      fillGroup = { fill: options.fillColor ?? main, stroke: 'none' };
+      fill = icon.fill.map(([tag, attrs]) => [tag, attrs]);
+    } else {
+      fillGroup = { stroke: 'none' };
+      fill = icon.fill.map(([tag, attrs, index]) => [tag, { ...attrs, fill: pick(index, 1) }]);
+    }
+    if (fillOpacity !== 1) fillGroup.opacity = fillOpacity;
+  }
 
   return {
     svg: {
@@ -28,24 +62,14 @@ export function resolveIcon(icon: IconData, options: IconOptions = {}): Resolved
       height: size,
       viewBox: '0 0 24 24',
       fill: 'none',
-      stroke: color,
+      stroke: main,
       'stroke-width': strokeWidth,
       'stroke-linecap': 'round',
       'stroke-linejoin': 'round',
       class: `${CLASS_PREFIX} ${CLASS_PREFIX}-${icon.name}`,
     },
-    fillGroup:
-      icon.fill.length && fillOpacity > 0
-        ? { fill: options.fillColor ?? color, stroke: 'none', opacity: fillOpacity }
-        : null,
-    fill: icon.fill,
-    // A few source elements are solid dots (fill="currentColor"); point them
-    // at the chosen colour so a `color` prop recolours the whole icon.
-    stroke:
-      color === 'currentColor'
-        ? icon.stroke
-        : icon.stroke.map(([tag, attrs]) =>
-            attrs.fill === 'currentColor' ? ([tag, { ...attrs, fill: color }] as const) : ([tag, attrs] as const),
-          ),
+    fillGroup,
+    fill,
+    stroke,
   };
 }
