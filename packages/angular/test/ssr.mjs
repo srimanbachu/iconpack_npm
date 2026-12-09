@@ -37,6 +37,8 @@ const b = icon('b');
 const c = icon('c');
 
 assert.equal(MiIcon, IconComponent, 'brand alias');
+// Default (no color input): the snowflake's reference colour.
+assert.match(b, /<svg[^>]*stroke="#82CBDF"/);
 assert.match(a, /<svg[^>]*width="32"/);
 assert.match(a, /stroke="#a4a4a4"/);
 assert.match(a, /class="mi mi-chef-hat"/);

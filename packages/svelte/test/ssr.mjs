@@ -55,6 +55,11 @@ assert.match(chef, /<g fill="#a4a4a4" stroke="none" opacity="0.46"><path d="M6 1
 assert.match(chef, /aria-hidden="true"/);
 assert.equal((chef.match(/<path /g) ?? []).length, 5, 'chef-hat: 1 fill + 4 stroke paths');
 
+// Default: the chef hat's reference colours.
+const plain = html(ChefHat, {});
+assert.match(plain, /<svg[^>]*stroke="#A4A4A4"/);
+assert.match(plain, /<g stroke="none"><path [^>]*fill="#D5D5D5"/);
+
 const labelled = html(ChefHat, { 'aria-label': 'Chef' });
 assert.doesNotMatch(labelled, /aria-hidden/);
 assert.match(labelled, /aria-label="Chef"/);
