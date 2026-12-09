@@ -12,11 +12,11 @@ const require = createRequire(import.meta.url);
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const OVERRIDES_DIR = join(ROOT, 'overrides');
 
-const sourceDir = dirname(require.resolve('lucide-static/package.json'));
-const sourceNodes = require('lucide-static/icon-nodes.json');
-const sourceTags = require('lucide-static/tags.json');
-export const SOURCE_VERSION = require('lucide-static/package.json').version;
 const categoryData = JSON.parse(readFileSync(join(ROOT, 'data/categories.json'), 'utf8'));
+
+export function sourceVersion() {
+  return require('lucide-static/package.json').version;
+}
 
 /** Category definitions: id -> { title, icon }. */
 export const CATEGORIES = categoryData.categories;
@@ -51,6 +51,7 @@ function overrideNames() {
 
 /** Every icon name in the set, sorted. */
 export function listIcons() {
+  const sourceNodes = require('lucide-static/icon-nodes.json');
   return [...new Set([...Object.keys(sourceNodes), ...overrideNames()])].sort();
 }
 
@@ -103,7 +104,7 @@ export function parseSignatureSvg(source) {
 export function loadSignatureIcon(name) {
   const override = join(OVERRIDES_DIR, `${name}.svg`);
   if (existsSync(override)) return parseSignatureSvg(readFileSync(override, 'utf8'));
-  const node = sourceNodes[name];
+  const node = require('lucide-static/icon-nodes.json')[name];
   if (!node) throw new Error(`Unknown icon "${name}"`);
   const { categories, base } = categoriesFor(name);
   const { tones, main } = elementTones(name, node, { categories, base });
@@ -120,7 +121,7 @@ export function isOverridden(name) {
 }
 
 export function tagsFor(name) {
-  return sourceTags[name] ?? [];
+  return require('lucide-static/tags.json')[name] ?? [];
 }
 
 /**
@@ -130,6 +131,8 @@ export function tagsFor(name) {
  * @returns {Record<string, string>} alias -> canonical
  */
 export function loadAliases() {
+  const sourceDir = dirname(require.resolve('lucide-static/package.json'));
+  const sourceNodes = require('lucide-static/icon-nodes.json');
   const iconsDir = join(sourceDir, 'icons');
   const body = (file) =>
     readFileSync(join(iconsDir, file), 'utf8')

@@ -1,8 +1,8 @@
 // Core package: typed icon data modules + raw SVG files + meta.json.
-import { cpSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ICONS_DIR, literal } from '../lib/icon-set.mjs';
-import { loadSignatureIcon } from '../lib/source.mjs';
+import { parseSignatureSvg } from '../lib/source.mjs';
 import { renderSvg, toDark } from '../lib/render.mjs';
 
 export const dir = 'packages/icons';
@@ -35,9 +35,10 @@ export function generate({ icons, aliases, brand, pkgDir, write }) {
   mkdirSync(join(pkgDir, 'svg'), { recursive: true });
   mkdirSync(join(pkgDir, 'svg/dark'), { recursive: true });
   for (const icon of icons) {
-    cpSync(join(ICONS_DIR, `${icon.name}.svg`), join(pkgDir, 'svg', `${icon.name}.svg`));
-    // svg/dark/: the same icon in dark-mode shades, for dark backgrounds.
-    const source = loadSignatureIcon(icon.name);
+    const filename = `${icon.name}.svg`;
+    const svg = readFileSync(join(ICONS_DIR, filename), 'utf8');
+    writeFileSync(join(pkgDir, 'svg', filename), svg);
+    const source = parseSignatureSvg(svg);
     writeFileSync(join(pkgDir, 'svg/dark', `${icon.name}.svg`), renderSvg(toDark(source), { strokeWidth: brand.defaults.strokeWidth }));
   }
   cpSync(join(ICONS_DIR, 'meta.json'), join(pkgDir, 'meta.json'));

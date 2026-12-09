@@ -10,17 +10,18 @@ import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync, mkdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { ROOT, SOURCE_VERSION } from './lib/source.mjs';
+import { ROOT, sourceVersion } from './lib/source.mjs';
 
+const version = sourceVersion();
 const tmp = mkdtempSync(join(tmpdir(), "icon-source-"));
 try {
   const tgz = join(tmp, "source.tgz");
-  const url = `https://codeload.github.com/lucide-icons/lucide/tar.gz/refs/tags/${SOURCE_VERSION}`;
+  const url = `https://codeload.github.com/lucide-icons/lucide/tar.gz/refs/tags/${version}`;
   console.log(`Downloading ${url}`);
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   writeFileSync(tgz, Buffer.from(await res.arrayBuffer()));
-  const base = `lucide-${SOURCE_VERSION}`;
+  const base = `lucide-${version}`;
   execFileSync('tar', ['xzf', tgz, '-C', tmp, '--include', `${base}/icons/*.json`, '--include', `${base}/categories/*.json`]);
 
   const categories = {};
@@ -35,7 +36,7 @@ try {
   mkdirSync(join(ROOT, 'data'), { recursive: true });
   writeFileSync(
     join(ROOT, 'data/categories.json'),
-    JSON.stringify({ version: SOURCE_VERSION, categories, icons }) + '\n',
+    JSON.stringify({ version, categories, icons }) + '\n',
   );
   console.log(`✓ ${Object.keys(categories).length} categories, ${Object.keys(icons).length} icons`);
 } finally {
