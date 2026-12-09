@@ -15,6 +15,10 @@ assert.match(chef, /<g fill="#a4a4a4" stroke="none" opacity="0.46"><path d="M6 1
 assert.equal((chef.match(/<path /g) ?? []).length, 5);
 
 assert.doesNotMatch(await html(() => h(ChefHat, { 'aria-label': 'Chef' })), /aria-hidden/);
+// Default: character colours (alarm red, check badge green).
+const alarm = await html(() => h(AlarmClockCheck));
+assert.match(alarm, /<svg[^>]*stroke="#E8787A"/);
+assert.match(alarm, /stroke="#7CC08A"/);
 assert.doesNotMatch(await html(() => h(Snowflake, { fillOpacity: 0 })), /<g /);
 assert.match(await html(() => h(ChefHat, { size: 48, absoluteStrokeWidth: true })), /stroke-width="0.625"/);
 assert.equal(await html(() => h(Icon, { icon: chefData })), await html(() => h(ChefHat)));
