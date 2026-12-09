@@ -1,12 +1,13 @@
 #!/usr/bin/env node
-// Golden test: the automatic signature transform must reproduce the
-// hand-made Figma references pixel-for-pixel (within anti-aliasing noise).
+// Golden test: the default render (character colours, no options) must
+// reproduce the hand-made Figma references pixel-for-pixel (within
+// anti-aliasing noise) - geometry, stroke weight and colours.
 //
 //   node scripts/verify-references.mjs
 //
-// Each reference is rasterised next to our generated icon, rendered with the
-// same colours, both are cropped to their ink bounds (the Figma exports are
-// cropped/offset differently) and compared.
+// Each reference is rasterised next to our generated icon, both are cropped
+// to their ink bounds (the Figma exports are cropped/offset differently) and
+// compared.
 
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -66,20 +67,8 @@ for (const file of readdirSync(refDir).filter((f) => f.endsWith('.figma.svg'))) 
   const ref = parseSvg(refSource);
   const [, , vw, vh] = ref.attrs.viewBox.split(/\s+/).map(Number);
 
-  // Pull the colours straight out of the reference.
-  const strokes = [...refSource.matchAll(/stroke="(#[0-9a-fA-F]{3,8})"/g)].map((m) => m[1]);
-  const fills = [...refSource.matchAll(/fill="(#[0-9a-fA-F]{3,8})"/g)].map((m) => m[1]);
-  const color = strokes[0] ?? '#000000';
-  const fillColor = fills[0];
-
-  const icon = loadSignatureIcon(name);
-  const ours = renderSvg(icon, {
-    size: 40 * SCALE,
-    strokeWidth: 1.25,
-    color,
-    fillColor: fillColor ?? color,
-    fillOpacity: fillColor ? 1 : 0.46,
-  });
+  // No colour options: the icon's own character colours must match.
+  const ours = renderSvg(loadSignatureIcon(name), { size: 40 * SCALE, strokeWidth: 1.25 });
 
   const a = await rasterInk(withSize(refSource, vw * SCALE, vh * SCALE));
   const b = await rasterInk(ours);
