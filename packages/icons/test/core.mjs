@@ -18,39 +18,55 @@ for (const icon of unique) {
     assert.ok(drawable.has(tag), `${icon.name}: <${tag}>`);
     assert.ok(c === undefined || icon.palette[c], `${icon.name}: colour index ${c}`);
   }
+  assert.equal(icon.dark.length, icon.palette.length, `${icon.name}: dark palette`);
+  assert.ok(icon.dark.every((c) => /^#[0-9A-F]{6}$/.test(c)), `${icon.name}: dark palette hex`);
   assert.equal(meta.icons[icon.name].color, icon.palette[0], `${icon.name}: meta colour`);
 }
 
-// The packaged data renders exactly the colours of the committed SVG files.
+// The packaged data renders exactly the colours of the shipped SVG files:
+// light shades in svg/, dark shades in svg/dark/.
 const colours = (svg) => [...svg.matchAll(/(?:fill|stroke)="(#[0-9A-Fa-f]{6})"/g)].map((m) => m[1].toUpperCase()).sort();
 for (const icon of unique) {
-  const file = readFileSync(new URL(`../svg/${icon.name}.svg`, import.meta.url), 'utf8');
-  assert.deepEqual(colours(toSvg(icon)), colours(file), `${icon.name}: colours match svg/${icon.name}.svg`);
+  for (const [mode, dir] of [['light', ''], ['dark', 'dark/']]) {
+    const file = readFileSync(new URL(`../svg/${dir}${icon.name}.svg`, import.meta.url), 'utf8');
+    assert.deepEqual(colours(toSvg(icon, { mode })), colours(file), `${icon.name}: colours match svg/${dir}${icon.name}.svg`);
+  }
 }
 
-// Raw SVG files ship for every icon.
+// Raw SVG files ship for every icon, in both shades.
 const svgs = readdirSync(new URL('../svg/', import.meta.url)).filter((f) => f.endsWith('.svg'));
 assert.equal(svgs.length, meta.count);
+assert.equal(readdirSync(new URL('../svg/dark/', import.meta.url)).filter((f) => f.endsWith('.svg')).length, meta.count);
 
 // The two reference designs.
 assert.equal(ChefHat.stroke.length, 4);
 assert.equal(Snowflake.fill.length, 0);
 assert.equal(DEFAULT_STROKE_WIDTH, 1.25);
 
-// Character colours (default).
-assert.equal(ChefHat.palette[0], '#A4A4A4', 'chef hat reference colour');
-assert.equal(Snowflake.palette[0], '#82CBDF', 'snowflake reference colour');
-assert.equal(Leaf.palette[0], '#4FA561', 'leaf is green');
-assert.equal(Coffee.palette[0], '#BD8D5A', 'coffee is light brown');
-assert.equal(Brain.palette[0], '#DE7A5C', 'brain is peach');
-const apple = toSvg(Apple);
-assert.match(apple, /stroke="#E76F71"/, 'apple is red');
-assert.match(apple, /stroke="#BD8D5A"/, 'apple stem is brown');
+// Character colours. The references are the dark shades.
+assert.equal(ChefHat.dark[0], '#A4A4A4', 'chef hat reference colour');
+assert.equal(Snowflake.dark[0], '#82CBDF', 'snowflake reference colour');
+assert.equal(ChefHat.palette[0], '#7B7B7B', 'chef hat light shade');
+assert.equal(Leaf.palette[0], '#3C8A4C', 'leaf is green');
+assert.equal(Coffee.palette[0], '#A37039', 'coffee is light brown');
+assert.equal(Brain.palette[0], '#D84A20', 'brain is peach');
+const apple = toSvg(Apple, { mode: 'light' });
+assert.match(apple, /stroke="#E83336"/, 'apple is red');
+assert.match(apple, /stroke="#A37039"/, 'apple stem is brown');
+assert.match(toSvg(Apple, { mode: 'dark' }), /stroke="#E76F71"[^]*stroke="#BD8D5A"/, 'dark shades');
 assert.doesNotMatch(apple, /<g|fill="#/, 'no fill layer');
 // Status marks colour the whole icon: one colour, no clashing parts.
 const single = (icon) => icon.stroke.every(([, , c]) => c === undefined) && icon.fill.every(([, , c]) => c === undefined);
-assert.ok(single(AlarmClockCheck) && AlarmClockCheck.palette[0] === '#4FA561', 'alarm-clock-check is all green');
-assert.ok(single(UserRoundMinus) && UserRoundMinus.palette[0] === '#E76F71', 'user-round-minus is all red');
+assert.ok(single(AlarmClockCheck) && AlarmClockCheck.palette[0] === '#3C8A4C', 'alarm-clock-check is all green');
+assert.ok(single(UserRoundMinus) && UserRoundMinus.palette[0] === '#E83336', 'user-round-minus is all red');
+
+// Default mode follows the page: every colour is a CSS light-dark() pair.
+const auto = toSvg(Apple);
+assert.match(auto, /<svg[^>]*stroke="light-dark\(#E83336, #E76F71\)"/, 'auto: root colour pair');
+assert.match(auto, /stroke="light-dark\(#A37039, #BD8D5A\)"/, 'auto: stem colour pair');
+assert.doesNotMatch(toSvg(Apple, { mode: 'light' }), /light-dark/);
+// Data without a dark palette still renders (custom icons).
+assert.match(toSvg({ ...Leaf, dark: undefined }), /stroke="#3C8A4C"/);
 const multicolour = [...unique].filter((i) => !single(i)).map((i) => i.name);
 assert.ok(multicolour.length < 60, `only hand-coloured icons have several colours (${multicolour.length})`);
 
