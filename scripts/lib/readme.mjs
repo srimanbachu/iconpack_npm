@@ -4,23 +4,22 @@
 const props = (b, extra = '') => `| Prop | Type | Default | |
 | --- | --- | --- | --- |
 | \`size\` | \`number \\| string\` | \`${b.defaults.size}\` | Width and height in px |
-| \`color\` | \`string\` | character colours | One colour for the whole icon (e.g. \`currentColor\`); the fill follows it |
+| \`color\` | \`string\` | character colours | One colour for the whole icon (e.g. \`currentColor\`) |
 | \`strokeWidth\` | \`number \\| string\` | \`${b.defaults.strokeWidth}\` | Stroke width on the 24px grid |
 | \`absoluteStrokeWidth\` | \`boolean\` | \`false\` | Same stroke width in px at any size |
-| \`fillColor\` | \`string\` | icon / \`color\` | Colour of the duotone fill |
-| \`fillOpacity\` | \`number\` | \`1\` (\`${b.defaults.fillOpacity}\` with \`color\`) | Strength of the duotone fill; \`0\` for pure line icons |
 ${extra}`;
 
 const footer = (b) => `## License
 
 ISC. Icon geometry is derived from [Lucide](https://lucide.dev) (ISC), redrawn
-with a ${b.defaults.strokeWidth} stroke, duotone fills and character colours. See \`LICENSE\`.
+with a ${b.defaults.strokeWidth} stroke and character colours. See \`LICENSE\`.
 `;
 
 const intro = (b, count, what) => `# ${what}
 
-${count.toLocaleString('en-US')} line icons with a soft duotone body: a ${b.defaults.strokeWidth} stroke on a
-24px grid, and every closed shape filled with a ${Math.round(b.defaults.fillOpacity * 100)}% tint of its colour.
+${count.toLocaleString('en-US')} line icons in colours that suit what they show: a
+${b.defaults.strokeWidth} stroke on a 24px grid, a light brown cup, a green leaf, a red alarm.
+Pass \`color\` (e.g. \`currentColor\`) to draw any icon in one colour.
 `;
 
 export function readmeFor(target, b, count) {
