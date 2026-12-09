@@ -19,6 +19,8 @@
   display: inline-flex;
   align-items: center;
   gap: var(--s-2);
+  margin-left: calc(var(--s-2) * -1);
+  padding: var(--s-1) var(--s-2);
   font-weight: 600;
   text-decoration: none;
   border-radius: var(--radius-sm);
@@ -48,6 +50,11 @@
 
 .link:hover {
   background: var(--surface-2);
+  color: var(--text);
+}
+
+.link:focus-visible {
+  background: var(--accent-soft);
   color: var(--text);
 }
 
