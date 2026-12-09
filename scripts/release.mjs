@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // Publish every package to npm in dependency order (core first).
 //
-//   npm run release -- --dry-run          # check what would be published
-//   npm run release                       # publish for real (npm login first)
-//   npm run release -- --tag next         # any extra flags go to npm publish
+//   npm run release                       # DRY RUN (default) - nothing is uploaded
+//   npm run release -- --publish          # publish for real (npm login first)
+//   npm run release -- --publish --tag next   # extra flags go to npm publish
 //
 // Run `npm run build:packages && npm test` beforehand - this script does not
 // build, so what you tested is exactly what ships.
@@ -15,7 +15,14 @@ import { ROOT } from './lib/source.mjs';
 import { loadBrand } from './lib/brand.mjs';
 
 const brand = loadBrand();
-const extra = process.argv.slice(2);
+const argv = process.argv.slice(2);
+// Safety: never publish unless explicitly asked to.
+const publish = argv.includes('--publish');
+const extra = argv.filter((a) => a !== '--publish' && a !== '--dry-run');
+if (!publish) {
+  extra.push('--dry-run');
+  console.log('Dry run - nothing will be uploaded. Pass --publish to publish for real.');
+}
 const isScoped = brand.name.startsWith('@');
 
 const order = [
@@ -37,4 +44,4 @@ for (const [key, dir] of order) {
   console.log(`\n→ ${brand.packages[key]}@${brand.version}  (npm ${args.join(' ')})`);
   execFileSync('npm', args, { cwd, stdio: 'inherit' });
 }
-console.log('\n✓ done');
+console.log(publish ? '\n✓ published' : '\n✓ dry run complete (nothing was published)');
