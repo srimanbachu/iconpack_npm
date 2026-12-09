@@ -33,7 +33,7 @@
     "line-icons"
   ],
   "scripts": {
-    "build": "rm -rf dist && cp -R src dist",
+    "build": "node ../../scripts/fs-tools.mjs copy src dist",
     "test": "node test/ssr.mjs"
   },
   "dependencies": {
