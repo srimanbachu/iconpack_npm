@@ -15,5 +15,5 @@ export function UiIcon({
 }: { name: string; size?: number } & Omit<SVGProps<SVGSVGElement>, 'ref'>) {
   const data = set[name];
   if (!data) throw new Error(`Unknown icon ${name}`);
-  return <Icon icon={data} size={size} color="currentColor" fillOpacity={0.2} {...rest} />;
+  return <Icon icon={data} size={size} color="currentColor" {...rest} />;
 }
