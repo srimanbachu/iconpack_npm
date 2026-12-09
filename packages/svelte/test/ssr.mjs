@@ -55,17 +55,18 @@ assert.doesNotMatch(chef, /<g/, 'no fill layer');
 assert.match(chef, /aria-hidden="true"/);
 assert.equal((chef.match(/<path /g) ?? []).length, 4, 'chef-hat: 4 stroke paths');
 
-// Default: the chef hat's reference colours.
+// Default: light and dark shades together; mode pins one.
 const plain = html(ChefHat, {});
-assert.match(plain, /<svg[^>]*stroke="#A4A4A4"/);
+assert.match(plain, /<svg[^>]*stroke="light-dark\(#7B7B7B, #A4A4A4\)"/);
+assert.match(html(ChefHat, { mode: 'dark' }), /<svg[^>]*stroke="#A4A4A4"/);
 assert.doesNotMatch(plain, /fill="#/);
 
 const labelled = html(ChefHat, { 'aria-label': 'Chef' });
 assert.doesNotMatch(labelled, /aria-hidden/);
 assert.match(labelled, /aria-label="Chef"/);
 
-const snow = html(Snowflake, { strokeWidth: 2 });
-assert.match(snow, /stroke="#82CBDF"/);
+const snow = html(Snowflake, { strokeWidth: 2, mode: 'light' });
+assert.match(snow, /stroke="#2186A2"/);
 assert.match(snow, /stroke-width="2"/);
 
 const abs = html(ChefHat, { size: 48, absoluteStrokeWidth: true });
