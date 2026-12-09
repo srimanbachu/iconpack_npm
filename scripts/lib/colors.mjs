@@ -16,29 +16,44 @@
 // icon (user-round-minus red, bookmark-check green), any other mark keeps the
 // base colour (file-heart is a slate file).
 
-// Strokes are dark enough that details drawn over their own fill (a face's
-// eyes, a tick inside a bookmark) keep >= 1.85:1 contrast with that fill,
-// like the chef-hat reference (1.7:1).
-export const TONES = {
-  stone: '#A4A4A4', // neutral; white/grey things (reference: chef hat)
-  ice: '#82CBDF', // cold, snow, ice (reference: snowflake)
-  sky: '#529BDE', // weather, air, water, messages
-  blue: '#6595E7', // tech, transport, info, people
-  indigo: '#8B90E7', // night, time, code, maths
-  violet: '#AA87DE', // magic, games, science
-  pink: '#E76798', // sweets, music, love, brains
-  peach: '#DE7A5C', // skin: hands, ears, brains
-  red: '#E76F71', // alarms, apples, danger, removal
-  orange: '#E57316', // fire, carrots, food, sport
-  amber: '#BF8D17', // sun, stars, gold, light, faces
-  brown: '#BD8D5A', // coffee, wood, bread, animals (light brown)
-  green: '#4FA561', // leaves, plants, money, success
-  teal: '#42A493', // maps, travel, health, security
-  slate: '#8898B0', // files, tools, devices, buildings
+// Every tone has a light-mode and a dark-mode shade. Light shades are deep
+// and rich (>= 4.2:1 on white); dark shades are the softer, brighter
+// originals (>= 6.8:1 on black), which is where the references live (chef
+// hat #A4A4A4, snowflake #82CBDF).
+export const TONE_SHADES = {
+  stone: { light: '#7B7B7B', dark: '#A4A4A4' }, // neutral; white/grey things (reference: chef hat)
+  ice: { light: '#2186A2', dark: '#82CBDF' }, // cold, snow, ice (reference: snowflake)
+  sky: { light: '#1D7DD6', dark: '#529BDE' }, // weather, air, water, messages
+  blue: { light: '#3377EB', dark: '#6595E7' }, // tech, transport, info, people
+  indigo: { light: '#666EE8', dark: '#8B90E7' }, // night, time, code, maths
+  violet: { light: '#9260DC', dark: '#AA87DE' }, // magic, games, science
+  pink: { light: '#E92570', dark: '#E76798' }, // sweets, music, love
+  peach: { light: '#D84A20', dark: '#DE7A5C' }, // skin: hands, ears, brains
+  red: { light: '#E83336', dark: '#E76F71' }, // alarms, apples, danger, removal
+  orange: { light: '#C55D08', dark: '#E57316' }, // fire, carrots, food, sport
+  amber: { light: '#A0740A', dark: '#BF8D17' }, // sun, stars, gold, light, faces
+  brown: { light: '#A37039', dark: '#BD8D5A' }, // coffee, wood, bread, animals
+  green: { light: '#3C8A4C', dark: '#4FA561' }, // leaves, plants, money, success
+  teal: { light: '#308879', dark: '#42A493' }, // maps, travel, health, security
+  slate: { light: '#667D9F', dark: '#8898B0' }, // files, tools, devices, buildings
 };
 
+/** Light shades: what the icon files and the default palette carry. */
+export const TONES = Object.fromEntries(Object.entries(TONE_SHADES).map(([k, v]) => [k, v.light]));
+
+const DARK_BY_LIGHT = new Map(Object.values(TONE_SHADES).map((v) => [v.light, v.dark]));
+
+/**
+ * The dark-mode shade of a light colour: the tone's dark shade, or, for a
+ * custom colour, the colour lifted 30% toward white.
+ */
+export function darkOf(hex) {
+  const key = hex.toUpperCase();
+  return DARK_BY_LIGHT.get(key) ?? tint(key, 0.3);
+}
+
 /** How far each fill is tinted toward white (ice is light, so its fill is paler). */
-const TINT = { [TONES.ice]: 0.78 };
+const TINT = { [TONES.ice]: 0.78, [TONE_SHADES.ice.dark]: 0.78 };
 
 /** The fill colour that goes with a stroke colour. */
 export const fillFor = (hex) => tint(hex, TINT[hex] ?? 0.54);
