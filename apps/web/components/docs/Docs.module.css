@@ -144,6 +144,15 @@
   line-height: 1.75;
 }
 
+.lede code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+}
+
 .section {
   margin-top: var(--s-8);
 }
@@ -181,6 +190,7 @@
 /* Long-form text: a comfortable measure and rhythm. */
 .prose {
   display: grid;
+  grid-template-columns: minmax(0, 1fr); /* long code scrolls instead of widening the page */
   gap: var(--s-4);
   color: color-mix(in srgb, var(--c-ink) 84%, var(--c-surface));
   font-size: 1.0625rem;
@@ -209,6 +219,7 @@
   color: var(--text);
   font-family: var(--font-mono);
   font-size: 0.875em;
+  overflow-wrap: anywhere;
 }
 
 .prose ul,
@@ -226,6 +237,7 @@
 /* A code sample with the framework named above it. */
 .example {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--s-2);
 }
 
