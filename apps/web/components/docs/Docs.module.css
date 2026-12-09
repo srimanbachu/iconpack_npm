@@ -343,6 +343,7 @@
 }
 
 /* A list of packages as soft cards. */
+.prose .cards,
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -378,7 +379,9 @@
   transform: translateY(-2px);
 }
 
-.card code {
+.prose .card code {
+  padding: 0;
+  background: none;
   color: var(--accent);
   font-family: var(--font-mono);
   font-size: var(--fs-sm);

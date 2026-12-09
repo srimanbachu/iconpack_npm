@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Code, CodeTabs } from '@/components/docs/Code';
+import { Credit } from '@/components/Credit';
 import { FrameworkName, FrameworkNoteText } from '@/components/docs/framework';
 import { Preview, Tip, type Doc } from '@/components/docs/DocPage';
 import styles from '@/components/docs/Docs.module.css';
@@ -8,7 +9,6 @@ import { FRAMEWORKS, PROPS, USAGE, type Framework } from '../install';
 import { exampleCode } from './examples';
 
 const count = meta.count.toLocaleString('en-US');
-const aliasCount = Object.keys(icons).length - meta.count;
 const p = brand.packages;
 const sel = brand.angularSelector;
 
@@ -76,15 +76,6 @@ button.setAttribute('aria-label', 'Delete file');
 button.append(createElement(Trash2, { color: 'currentColor' }));`,
 };
 
-/** Lucide package -> Floo package, per framework. */
-const FROM_LUCIDE: Record<Framework, string> = {
-  react: `- import { Coffee, Leaf } from 'lucide-react';\n+ import { Coffee, Leaf } from '${p.react}';`,
-  vue: `- import { Coffee, Leaf } from 'lucide-vue-next';\n+ import { Coffee, Leaf } from '${p.vue}';`,
-  svelte: `- import { Coffee, Leaf } from 'lucide-svelte';\n+ import { Coffee, Leaf } from '${p.svelte}';`,
-  angular: `- import { LucideAngularModule, Coffee, Leaf } from 'lucide-angular';\n+ import { IconComponent, Coffee, Leaf } from '${p.angular}';\n\n- <lucide-icon [img]="Coffee" />\n+ <${sel} [icon]="Coffee" />`,
-  vanilla: `- import { createIcons, Coffee, Leaf } from 'lucide';\n+ import { replaceIcons, icons } from '${p.core}';\n\n- createIcons({ icons: { Coffee, Leaf } });\n+ replaceIcons(icons); // <i data-icon="coffee"></i>`,
-};
-
 const FOOD = ['Coffee', 'Leaf', 'AlarmClock', 'Apple', 'CloudSun', 'Snowflake', 'Heart', 'Flame'];
 
 export const DOCS: Doc[] = [
@@ -106,10 +97,9 @@ export const DOCS: Doc[] = [
         body: (
           <>
             <p>
-              The set covers every icon in <a href="https://lucide.dev">Lucide</a> {meta.source.lucide}, redrawn in one
-              consistent style: arrows and devices, food and weather, charts, files, people and more, sorted into{' '}
-              {Object.keys(meta.categories).length} categories. Browse and copy them on the{' '}
-              <Link href="/">icons page</Link>.
+              The set has {count} icons, all drawn in one consistent style: arrows and devices, food and weather, charts,
+              files, people and more, sorted into {Object.keys(meta.categories).length} categories. Browse and copy them
+              on the <Link href="/">icons page</Link>.
             </p>
             <Preview caption="A few icons at 32px">
               <Row names={FOOD} />
@@ -178,10 +168,13 @@ export const DOCS: Doc[] = [
         id: 'credits',
         title: 'Credits',
         body: (
-          <p>
-            {brand.displayName} is ISC licensed. Icon geometry comes from <a href="https://lucide.dev">Lucide</a> (ISC)
-            and, for some icons, Feather (MIT).
-          </p>
+          <>
+            <p>
+              {brand.displayName} is made by {brand.author} and released under the ISC license. The source code, the
+              icon pipeline and this site live in one repository.
+            </p>
+            <Credit />
+          </>
         ),
       },
     ],
@@ -673,58 +666,6 @@ export const DOCS: Doc[] = [
               design tools as plain colours.
             </Tip>
           </>
-        ),
-      },
-    ],
-  },
-  {
-    slug: 'migration',
-    title: 'Migrating from Lucide',
-    description: 'Switch from Lucide with minimal changes.',
-    lede: (
-      <p>
-        {brand.displayName} uses Lucide&apos;s icon names and the same props, so switching is mostly a change of
-        import.
-      </p>
-    ),
-    sections: [
-      {
-        id: 'change-imports',
-        title: 'Change the imports',
-        body: (
-          <CodeTabs snippets={FROM_LUCIDE} label="import change" lang="diff" />
-        ),
-      },
-      {
-        id: 'renamed-icons',
-        title: 'Renamed icons',
-        body: (
-          <p>
-            Lucide has renamed icons over time. {brand.displayName} keeps {aliasCount} older names as aliases, so
-            imports like <code>AlarmCheck</code> keep working and point to the current icon.
-          </p>
-        ),
-      },
-      {
-        id: 'differences',
-        title: 'What changes',
-        body: (
-          <ul>
-            <li>
-              Icons are coloured by default. Add <code>color=&quot;currentColor&quot;</code> to keep Lucide&apos;s
-              one-colour look.
-            </li>
-            <li>
-              The default stroke is {brand.defaults.strokeWidth} instead of 2. Set <code>strokeWidth</code> to change it.
-            </li>
-            <li>
-              Class names are <code>{brand.classPrefix}</code> and{' '}
-              <code>
-                {brand.classPrefix}-{'{name}'}
-              </code>{' '}
-              instead of <code>lucide</code> and <code>lucide-{'{name}'}</code>.
-            </li>
-          </ul>
         ),
       },
     ],
