@@ -1,7 +1,7 @@
 // Core package checks: data integrity across the whole set + renderers.
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { ChefHat, Snowflake, Apple, AlarmClockCheck, Leaf, Coffee, toSvg, resolveIcon, icons, DEFAULT_STROKE_WIDTH } from 'my-icons';
+import { ChefHat, Snowflake, Apple, AlarmClockCheck, UserRoundMinus, Brain, Leaf, Coffee, toSvg, resolveIcon, icons, DEFAULT_STROKE_WIDTH } from 'my-icons';
 
 const meta = JSON.parse(readFileSync(new URL('../meta.json', import.meta.url), 'utf8'));
 const unique = new Set(Object.values(icons));
@@ -40,15 +40,19 @@ assert.equal(DEFAULT_STROKE_WIDTH, 1.25);
 // Character colours (default).
 assert.deepEqual(ChefHat.palette.slice(0, 2), ['#A4A4A4', '#D5D5D5'], 'chef hat reference colours');
 assert.equal(Snowflake.palette[0], '#82CBDF', 'snowflake reference colour');
-assert.equal(Leaf.palette[0], '#7CC08A', 'leaf is green');
-assert.equal(Coffee.palette[0], '#C49A6C', 'coffee is light brown');
+assert.equal(Leaf.palette[0], '#4FA561', 'leaf is green');
+assert.equal(Coffee.palette[0], '#BD8D5A', 'coffee is light brown');
+assert.equal(Brain.palette[0], '#DE7A5C', 'brain is peach');
 const apple = toSvg(Apple);
-assert.match(apple, /stroke="#E8787A"/, 'apple is red');
-assert.match(apple, /stroke="#C49A6C"/, 'apple stem is brown');
-assert.match(apple, /<g stroke="none"><path [^>]*fill="#F4C1C2"/, 'apple body fill');
-const alarm = resolveIcon(AlarmClockCheck);
-assert.equal(alarm.svg.stroke, '#E8787A', 'alarm is red');
-assert.ok(alarm.stroke.some(([, a]) => a.stroke === '#7CC08A'), 'check badge is green');
+assert.match(apple, /stroke="#E76F71"/, 'apple is red');
+assert.match(apple, /stroke="#BD8D5A"/, 'apple stem is brown');
+assert.match(apple, /<g stroke="none"><path [^>]*fill="#F4BDBE"/, 'apple body fill');
+// Status marks colour the whole icon, so marks never sit on a clashing fill.
+const single = (icon) => icon.stroke.every(([, , c]) => c === undefined) && icon.fill.every(([, , c]) => c === undefined);
+assert.ok(single(AlarmClockCheck) && AlarmClockCheck.palette[0] === '#4FA561', 'alarm-clock-check is all green');
+assert.ok(single(UserRoundMinus) && UserRoundMinus.palette[0] === '#E76F71', 'user-round-minus is all red');
+const multicolour = [...unique].filter((i) => !single(i)).map((i) => i.name);
+assert.ok(multicolour.length < 60, `only hand-coloured icons have several colours (${multicolour.length})`);
 
 // One colour: `color` overrides every element.
 const mono = toSvg(Apple, { color: 'currentColor' });

@@ -12,10 +12,10 @@ assert.match(chef, /aria-hidden="true"/);
 assert.match(chef, /<g fill="#a4a4a4" stroke="none" opacity="0.46"><path d="M6 12.65/);
 assert.equal((chef.match(/<path /g) ?? []).length, 5);
 
-// Default: character colours (alarm red, check badge green).
+// Default: character colours (a status mark colours the whole icon).
 const alarm = renderToStaticMarkup(h(AlarmClockCheck));
-assert.match(alarm, /<svg[^>]*stroke="#E8787A"/);
-assert.match(alarm, /stroke="#7CC08A"/);
+assert.match(alarm, /<svg[^>]*stroke="#4FA561"/);
+assert.doesNotMatch(alarm, /stroke="#(?!4FA561)/);
 assert.match(renderToStaticMarkup(h(ChefHat)), /<g stroke="none"><path [^>]*fill="#D5D5D5"/);
 
 const labelled = renderToStaticMarkup(h(ChefHat, { 'aria-label': 'Chef' }));
