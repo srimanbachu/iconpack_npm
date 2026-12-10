@@ -38,9 +38,12 @@
   font-size: var(--fs-md);
   font-weight: 500;
   cursor: pointer;
-  transition:
-    color var(--t-fast) var(--ease),
-    background-color var(--t-fast) var(--ease);
+  transition: var(--control-transition);
+}
+
+.tab:active {
+  transform: var(--press);
+  transition-duration: var(--t-press);
 }
 
 .tab:hover {
