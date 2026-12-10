@@ -499,9 +499,7 @@ a.card:active {
   font-weight: 500;
   line-height: 1.25;
   text-decoration: none;
-  transition:
-    background-color var(--t-fast) var(--ease),
-    transform var(--t-fast) var(--ease);
+  transition: var(--control-transition);
 }
 
 .pagerNext {
@@ -527,7 +525,8 @@ a.card:active {
 
 .pagerLink:active {
   background: color-mix(in srgb, var(--c-accent) 30%, transparent);
-  transform: scale(0.98);
+  transform: var(--press);
+  transition-duration: var(--t-press);
 }
 
 .pagerLink[rel='prev']:hover .pagerArrow {
