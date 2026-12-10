@@ -50,9 +50,12 @@
   color: var(--text-muted);
   font-size: var(--fs-md);
   text-decoration: none;
-  transition:
-    background-color var(--t-fast) var(--ease),
-    color var(--t-fast) var(--ease);
+  transition: var(--control-transition);
+}
+
+.navLink:active {
+  transform: var(--press);
+  transition-duration: var(--t-press);
 }
 
 .navLink:hover {
