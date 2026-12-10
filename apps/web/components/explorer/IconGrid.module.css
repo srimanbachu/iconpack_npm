@@ -20,9 +20,7 @@
   box-shadow: var(--shadow-card);
   cursor: pointer;
   scroll-margin: calc(var(--header-h) + 72px) 0 var(--s-6);
-  transition:
-    box-shadow var(--t-fast) var(--ease),
-    transform var(--t-fast) var(--ease);
+  transition: var(--control-transition);
   /* Skip layout/paint for off-screen cards. */
   content-visibility: auto;
   contain-intrinsic-size: auto 120px;
@@ -30,7 +28,6 @@
 
 .cell:hover {
   box-shadow: var(--shadow-lift);
-  transform: translateY(-2px);
 }
 
 .cell:active {
@@ -42,7 +39,6 @@
 .cell[aria-selected='true'] {
   background: color-mix(in srgb, var(--accent) 12%, var(--card));
   box-shadow: var(--shadow-lift);
-  transform: translateY(-2px);
 }
 
 .icon {
