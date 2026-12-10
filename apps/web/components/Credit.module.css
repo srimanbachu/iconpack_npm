@@ -26,15 +26,12 @@
   box-shadow: var(--shadow-card);
   color: var(--text);
   text-decoration: none;
-  transition:
-    box-shadow var(--t-fast) var(--ease),
-    transform var(--t-fast) var(--ease);
+  transition: var(--control-transition);
 }
 
 .credit .repo:hover,
 .credit .repo:focus-visible {
   box-shadow: var(--shadow-lift);
-  transform: translateY(-1px);
 }
 
 .icon {
