@@ -88,8 +88,7 @@
     transition: none;
   }
 
-  .credit .repo:hover,
-  .credit .repo:focus-visible {
+  .credit .repo:active {
     transform: none;
   }
 }
