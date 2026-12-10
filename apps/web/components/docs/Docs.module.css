@@ -571,9 +571,7 @@
   color: var(--text-muted);
   font-size: var(--fs-sm);
   text-decoration: none;
-  transition:
-    background-color var(--t-fast) var(--ease),
-    color var(--t-fast) var(--ease);
+  transition: var(--control-transition);
 }
 
 .tocLink:hover {
