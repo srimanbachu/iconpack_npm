@@ -58,6 +58,17 @@ export function FrameworkSelect() {
     if (open) options().find((o) => o.getAttribute('aria-selected') === 'true')?.focus({ preventScroll: true });
   }, [open]);
 
+  // A click anywhere else closes it.
+  const rootRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onPointer = (e: PointerEvent) => {
+      if (!rootRef.current?.contains(e.target as Node)) setOpen(false);
+    };
+    document.addEventListener('pointerdown', onPointer);
+    return () => document.removeEventListener('pointerdown', onPointer);
+  }, [open]);
+
   const close = (refocus = true) => {
     setOpen(false);
     if (refocus) buttonRef.current?.focus();
@@ -102,7 +113,7 @@ export function FrameworkSelect() {
   };
 
   return (
-    <div className={styles.framework} data-open={open || undefined}>
+    <div ref={rootRef} className={styles.framework} data-open={open || undefined}>
       <button
         ref={buttonRef}
         type="button"
