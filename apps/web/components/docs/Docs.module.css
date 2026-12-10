@@ -570,24 +570,28 @@
   }
 
   .pager {
-    grid-template-columns: minmax(0, 1fr);
+    flex-direction: column;
+    align-items: stretch;
   }
 
   .pagerNext {
-    grid-column: 1;
+    justify-content: flex-end;
+    margin-left: 0;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .card,
-  .pagerLink {
+  .pagerLink,
+  .pagerArrow {
     transition: none;
   }
 
   .card:hover,
   .card:focus-visible,
   .pagerLink:hover,
-  .pagerLink:focus-visible {
+  .pagerLink:active,
+  .pagerLink:hover .pagerArrow {
     transform: none;
   }
 }
