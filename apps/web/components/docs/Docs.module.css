@@ -78,14 +78,28 @@
 }
 
 .pickerReveal {
+  /* A soft spring: overshoots a little and settles, like a drop of liquid. */
+  --liquid: linear(
+    0, 0.013 0.6%, 0.05 1.2%, 0.2 2.5%, 0.4 3.9%, 0.75 6.7%, 0.94 8.9%, 1.06 11%,
+    1.12 13.2%, 1.13 14.4%, 1.11 17.2%, 1.04 21.4%, 0.99 25.6%, 0.97 29.4%,
+    0.98 35.6%, 1.01 46%, 1 61%, 1
+  );
+  --t-liquid: 900ms;
+
   display: grid;
   grid-template-rows: 0fr;
   visibility: hidden;
+  transition:
+    grid-template-rows 320ms var(--ease),
+    visibility 0s linear 320ms;
 }
 
 .pickerReveal[data-open] {
   grid-template-rows: 1fr;
   visibility: visible;
+  transition:
+    grid-template-rows 420ms var(--ease),
+    visibility 0s;
 }
 
 .pickerClip {
@@ -94,6 +108,42 @@
 
 .pickerPad {
   padding: var(--s-2) 0 var(--s-1);
+}
+
+/* The pill itself: starts as a small, blurred blob tucked under the link,
+   then stretches down and springs into shape. */
+.pickerReveal .framework {
+  transform: translateY(-12px) scale(0.5, 0.25);
+  transform-origin: 50% 0;
+  opacity: 0;
+  filter: blur(6px);
+  transition:
+    transform 260ms var(--ease),
+    opacity 180ms var(--ease),
+    filter 260ms var(--ease);
+}
+
+.pickerReveal[data-open] .framework {
+  transform: none;
+  opacity: 1;
+  filter: none;
+  transition:
+    transform var(--t-liquid) var(--liquid),
+    opacity 240ms var(--ease),
+    filter 420ms var(--ease);
+}
+
+/* Also play it when the page first opens on Getting started. */
+@starting-style {
+  .pickerReveal[data-open] {
+    grid-template-rows: 0fr;
+  }
+
+  .pickerReveal[data-open] .framework {
+    transform: translateY(-12px) scale(0.5, 0.25);
+    opacity: 0;
+    filter: blur(6px);
+  }
 }
 
 /* Framework picker: a pill with a chevron. */
