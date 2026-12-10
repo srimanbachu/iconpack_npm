@@ -40,9 +40,7 @@
   color: var(--text-muted);
   font-size: var(--fs-sm);
   text-align: left;
-  transition:
-    background-color var(--t-fast) var(--ease),
-    color var(--t-fast) var(--ease);
+  transition: var(--control-transition);
 }
 
 .item:hover {
@@ -52,6 +50,8 @@
 
 .item:active {
   background: var(--surface-3);
+  transform: var(--press);
+  transition-duration: var(--t-press);
 }
 
 .item:focus-visible {
