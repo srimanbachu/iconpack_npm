@@ -468,6 +468,12 @@
   transform: translateX(3px);
 }
 
+/* Focus is a tint, like the rest of the site. */
+.pagerLink:focus-visible {
+  background: color-mix(in srgb, var(--accent-soft), var(--card));
+  box-shadow: var(--shadow-lift);
+}
+
 /* ---------- On this page ---------- */
 
 .aside {
