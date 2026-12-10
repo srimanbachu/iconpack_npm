@@ -670,9 +670,7 @@ a.card:active {
     transition: none;
   }
 
-  .card:hover,
-  .card:focus-visible,
-  .pagerLink:hover,
+  a.card:active,
   .pagerLink:active,
   .pagerLink:hover .pagerArrow {
     transform: none;
