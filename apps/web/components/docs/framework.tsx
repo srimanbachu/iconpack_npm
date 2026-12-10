@@ -1,6 +1,6 @@
 'use client';
 
-import { useId, useState, useSyncExternalStore } from 'react';
+import { useEffect, useId, useRef, useState, useSyncExternalStore, type KeyboardEvent } from 'react';
 import { FRAMEWORKS, type Framework } from '@/lib/install';
 import { UiIcon } from '../UiIcon';
 import styles from './Docs.module.css';
@@ -48,20 +48,75 @@ export function FrameworkSelect() {
   const listId = useId();
   const current = FRAMEWORKS.find((f) => f.id === fw)!;
 
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
+
+  const options = () => Array.from(listRef.current?.querySelectorAll<HTMLElement>('[role="option"]') ?? []);
+
+  // Opening moves focus to the current option, like a native select.
+  useEffect(() => {
+    if (open) options().find((o) => o.getAttribute('aria-selected') === 'true')?.focus({ preventScroll: true });
+  }, [open]);
+
+  const close = (refocus = true) => {
+    setOpen(false);
+    if (refocus) buttonRef.current?.focus();
+  };
+
   const choose = (next: Framework) => {
     setFw(next);
-    setOpen(false);
+    close();
+  };
+
+  const onListKey = (e: KeyboardEvent<HTMLUListElement>) => {
+    const list = options();
+    const i = list.indexOf(document.activeElement as HTMLElement);
+    const move = (to: number) => list[(to + list.length) % list.length]?.focus();
+    switch (e.key) {
+      case 'ArrowDown':
+        move(i + 1);
+        break;
+      case 'ArrowUp':
+        move(i - 1);
+        break;
+      case 'Home':
+        move(0);
+        break;
+      case 'End':
+        move(list.length - 1);
+        break;
+      case 'Enter':
+      case ' ':
+        if (i >= 0) choose(FRAMEWORKS[i].id);
+        break;
+      case 'Escape':
+        close();
+        break;
+      case 'Tab':
+        close(false);
+        return;
+      default:
+        return;
+    }
+    e.preventDefault();
   };
 
   return (
     <div className={styles.framework} data-open={open || undefined}>
       <button
+        ref={buttonRef}
         type="button"
         className={styles.frameworkButton}
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-controls={listId}
         onClick={() => setOpen((o) => !o)}
+        onKeyDown={(e) => {
+          if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+            e.preventDefault();
+            setOpen(true);
+          }
+        }}
       >
         <span className="visually-hidden">Framework: </span>
         {current.label}
@@ -69,7 +124,14 @@ export function FrameworkSelect() {
       </button>
       <div className={styles.frameworkPanel} inert={!open}>
         <div className={styles.frameworkClip}>
-          <ul role="listbox" id={listId} aria-label="Framework" className={styles.frameworkList}>
+          <ul
+            ref={listRef}
+            role="listbox"
+            id={listId}
+            aria-label="Framework"
+            className={styles.frameworkList}
+            onKeyDown={onListKey}
+          >
             {FRAMEWORKS.map((f) => (
               <li
                 key={f.id}
