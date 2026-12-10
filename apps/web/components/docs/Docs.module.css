@@ -194,6 +194,49 @@
   transform: rotate(180deg);
 }
 
+/* Opens downward and pushes the sidebar below it: the row grows from 0
+   while the list fades in and settles from a few pixels above. */
+.frameworkPanel {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition:
+    grid-template-rows 200ms var(--ease),
+    visibility 0s linear 200ms;
+}
+
+.framework[data-open] .frameworkPanel {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition:
+    grid-template-rows 280ms var(--ease),
+    visibility 0s;
+}
+
+.frameworkClip {
+  min-height: 0;
+  overflow: hidden;
+  /* Room for the list's shadow inside the clip. */
+  margin-inline: -8px;
+  padding: 0 8px 8px;
+}
+
+.frameworkList {
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    opacity 160ms var(--ease),
+    transform 200ms var(--ease);
+}
+
+.framework[data-open] .frameworkList {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 220ms var(--ease) 40ms,
+    transform 280ms var(--ease);
+}
+
 /* The option list. */
 .frameworkList {
   display: grid;
