@@ -71,6 +71,31 @@
   font-weight: 500;
 }
 
+/* The picker sits under "Getting started" and is only open on that page.
+   The row collapses to 0 when closed; inert keeps it out of the tab order. */
+.withPicker {
+  display: grid;
+}
+
+.pickerReveal {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+}
+
+.pickerReveal[data-open] {
+  grid-template-rows: 1fr;
+  visibility: visible;
+}
+
+.pickerClip {
+  min-height: 0;
+}
+
+.pickerPad {
+  padding: var(--s-2) 0 var(--s-1);
+}
+
 /* Framework picker: a pill with a chevron. */
 .framework {
   position: relative;
