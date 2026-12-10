@@ -32,7 +32,7 @@
   color: var(--text);
   font-size: var(--fs-md);
   text-align: left;
-  transition: background-color var(--t-fast) var(--ease);
+  transition: var(--control-transition);
 }
 
 .item:hover,
@@ -47,6 +47,7 @@
 
 .item:active {
   background: var(--surface-3);
+  transition-duration: var(--t-press);
 }
 
 .item[data-separated] {
