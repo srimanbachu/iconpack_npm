@@ -626,6 +626,16 @@
     font-size: var(--fs-sm);
   }
 
+  /* Give the open picker the full row so it isn't squeezed to the link's width. */
+  .withPicker {
+    flex: 1 1 100%;
+    justify-items: start;
+  }
+
+  .withPicker .pickerReveal {
+    justify-self: stretch;
+  }
+
   .article {
     padding-top: var(--s-6);
   }
@@ -642,6 +652,13 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .pickerReveal,
+  .pickerReveal[data-open],
+  .pickerReveal .framework,
+  .pickerReveal[data-open] .framework {
+    transition: none;
+  }
+
   .card,
   .pagerLink,
   .pagerArrow {
