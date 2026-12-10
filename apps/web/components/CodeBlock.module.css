@@ -36,11 +36,3 @@
 .copy:hover {
   color: var(--text);
 }
-
-.copy svg {
-  transition: transform var(--t-fast) var(--ease);
-}
-
-.copy:active svg {
-  transform: scale(0.85);
-}
