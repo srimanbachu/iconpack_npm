@@ -31,7 +31,8 @@
 }
 
 .cell:active {
-  transform: scale(0.97);
+  transform: var(--press);
+  transition-duration: var(--t-press);
 }
 
 /* Focused and selected cards are tinted and lifted - no ring. */
