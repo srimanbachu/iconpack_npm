@@ -75,9 +75,8 @@
   background: var(--accent);
   opacity: 0;
   transform: scaleX(0.4);
-  transition:
-    opacity var(--t-fast) var(--ease),
-    transform var(--t-menu) var(--ease);
+  transition: opacity var(--t-menu) var(--ease),
+    transform 260ms var(--ease);
 }
 
 .tab[aria-selected='true']::after {
