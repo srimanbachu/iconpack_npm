@@ -1,7 +1,8 @@
 'use client';
 
-import { useSyncExternalStore } from 'react';
+import { useId, useState, useSyncExternalStore } from 'react';
 import { FRAMEWORKS, type Framework } from '@/lib/install';
+import { UiIcon } from '../UiIcon';
 import styles from './Docs.module.css';
 
 const KEY = 'guide-framework';
@@ -37,19 +38,55 @@ export function useFramework(): [Framework, (fw: Framework) => void] {
   return [fw, set];
 }
 
+/**
+ * The framework picker: a pill button whose options open in place, just
+ * below it, instead of the browser's floating select menu.
+ */
 export function FrameworkSelect() {
   const [fw, setFw] = useFramework();
+  const [open, setOpen] = useState(false);
+  const listId = useId();
+  const current = FRAMEWORKS.find((f) => f.id === fw)!;
+
+  const choose = (next: Framework) => {
+    setFw(next);
+    setOpen(false);
+  };
+
   return (
-    <label className={styles.framework}>
-      <span className="visually-hidden">Framework</span>
-      <select value={fw} onChange={(e) => setFw(e.target.value as Framework)}>
-        {FRAMEWORKS.map((f) => (
-          <option key={f.id} value={f.id}>
-            {f.label}
-          </option>
-        ))}
-      </select>
-    </label>
+    <div className={styles.framework} data-open={open || undefined}>
+      <button
+        type="button"
+        className={styles.frameworkButton}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-controls={listId}
+        onClick={() => setOpen((o) => !o)}
+      >
+        <span className="visually-hidden">Framework: </span>
+        {current.label}
+        <UiIcon name="ChevronDown" size={16} className={styles.frameworkChevron} aria-hidden="true" />
+      </button>
+      <div className={styles.frameworkPanel} inert={!open}>
+        <div className={styles.frameworkClip}>
+          <ul role="listbox" id={listId} aria-label="Framework" className={styles.frameworkList}>
+            {FRAMEWORKS.map((f) => (
+              <li
+                key={f.id}
+                role="option"
+                aria-selected={f.id === fw}
+                tabIndex={-1}
+                className={styles.frameworkOption}
+                onClick={() => choose(f.id)}
+              >
+                {f.label}
+                {f.id === fw && <UiIcon name="Check" size={16} aria-hidden="true" />}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
   );
 }
 
