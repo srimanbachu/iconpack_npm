@@ -29,6 +29,10 @@
   color: var(--text);
 }
 
+.option:not(:has(input:checked)):hover {
+  background: color-mix(in srgb, var(--card) 50%, transparent);
+}
+
 .option:has(input:checked) {
   background: var(--card);
   box-shadow: var(--shadow-card);
