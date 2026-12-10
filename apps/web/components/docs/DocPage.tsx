@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { docHref, neighbours } from '@/lib/docs/nav';
 import { DocsSidebar } from './DocsSidebar';
 import { Toc } from './Toc';
+import { UiIcon } from '../UiIcon';
 import styles from './Docs.module.css';
 
 export type DocSection = { id: string; title: string; body: ReactNode };
@@ -34,16 +35,22 @@ export function DocPage({ doc }: { doc: Doc }) {
         <nav aria-label="Previous and next pages" className={styles.pager}>
           {prev ? (
             <Link href={docHref(prev.slug)} className={styles.pagerLink} rel="prev">
-              <span className={styles.pagerHint}>Previous</span>
-              {prev.title}
+              <UiIcon name="ArrowLeft" size={18} className={styles.pagerArrow} aria-hidden="true" />
+              <span className={styles.pagerText}>
+                <span className={styles.pagerHint}>Previous</span>
+                {prev.title}
+              </span>
             </Link>
           ) : (
             <span />
           )}
           {next && (
             <Link href={docHref(next.slug)} className={`${styles.pagerLink} ${styles.pagerNext}`} rel="next">
-              <span className={styles.pagerHint}>Next</span>
-              {next.title}
+              <span className={styles.pagerText}>
+                <span className={styles.pagerHint}>Next</span>
+                {next.title}
+              </span>
+              <UiIcon name="ArrowRight" size={18} className={styles.pagerArrow} aria-hidden="true" />
             </Link>
           )}
         </nav>
