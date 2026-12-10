@@ -34,22 +34,26 @@ export function DocPage({ doc }: { doc: Doc }) {
         ))}
         <nav aria-label="Previous and next pages" className={styles.pager}>
           {prev ? (
-            <Link href={docHref(prev.slug)} className={styles.pagerLink} rel="prev">
+            <Link
+              href={docHref(prev.slug)}
+              className={styles.pagerLink}
+              rel="prev"
+              aria-label={`Previous: ${prev.title}`}
+            >
               <UiIcon name="ArrowLeft" size={18} className={styles.pagerArrow} aria-hidden="true" />
-              <span className={styles.pagerText}>
-                <span className={styles.pagerHint}>Previous</span>
-                {prev.title}
-              </span>
+              <span className={styles.pagerText}>{prev.title}</span>
             </Link>
           ) : (
             <span />
           )}
           {next && (
-            <Link href={docHref(next.slug)} className={`${styles.pagerLink} ${styles.pagerNext}`} rel="next">
-              <span className={styles.pagerText}>
-                <span className={styles.pagerHint}>Next</span>
-                {next.title}
-              </span>
+            <Link
+              href={docHref(next.slug)}
+              className={`${styles.pagerLink} ${styles.pagerNext}`}
+              rel="next"
+              aria-label={`Next: ${next.title}`}
+            >
+              <span className={styles.pagerText}>{next.title}</span>
               <UiIcon name="ArrowRight" size={18} className={styles.pagerArrow} aria-hidden="true" />
             </Link>
           )}

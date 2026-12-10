@@ -428,14 +428,10 @@
 }
 
 .pagerText {
-  display: grid;
   min-width: 0;
-}
-
-.pagerHint {
-  color: var(--text-muted);
-  font-size: var(--fs-xs);
-  font-weight: 400;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .pagerArrow {
