@@ -440,9 +440,7 @@
   box-shadow: var(--shadow-card);
   color: var(--text);
   text-decoration: none;
-  transition:
-    box-shadow var(--t-fast) var(--ease),
-    transform var(--t-fast) var(--ease);
+  transition: var(--control-transition);
 }
 
 .prose a.card {
@@ -453,7 +451,15 @@
 .card:hover,
 .card:focus-visible {
   box-shadow: var(--shadow-lift);
-  transform: translateY(-2px);
+}
+
+.card:focus-visible {
+  background: color-mix(in srgb, var(--accent) 10%, var(--card));
+}
+
+a.card:active {
+  transform: var(--press);
+  transition-duration: var(--t-press);
 }
 
 .prose .card code {
