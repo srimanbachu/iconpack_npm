@@ -43,11 +43,11 @@
 }
 
 .icon {
-  transition: transform var(--t-fast) var(--ease);
+  transition: transform 220ms var(--ease);
 }
 
 .cell:hover .icon {
-  transform: scale(1.08);
+  transform: scale(1.04);
 }
 
 .label {
