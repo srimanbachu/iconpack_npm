@@ -50,6 +50,10 @@
   color: var(--text);
 }
 
+.tab:not([aria-selected='true']):hover {
+  background: var(--surface-1);
+}
+
 .tab:focus-visible {
   background: var(--accent-soft);
   color: var(--text);
