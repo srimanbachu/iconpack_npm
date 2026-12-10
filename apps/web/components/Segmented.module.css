@@ -17,9 +17,12 @@
   font-size: var(--fs-sm);
   font-weight: 500;
   cursor: pointer;
-  transition:
-    background-color var(--t-fast) var(--ease),
-    color var(--t-fast) var(--ease);
+  transition: var(--control-transition);
+}
+
+.option:active {
+  transform: var(--press);
+  transition-duration: var(--t-press);
 }
 
 .option:hover {
