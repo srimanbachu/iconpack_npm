@@ -249,6 +249,14 @@ a:focus-visible {
   background: var(--surface-2);
 }
 
+.btn-ghost:focus-visible {
+  background: var(--accent-soft);
+}
+
+.btn-primary:active {
+  background: color-mix(in srgb, var(--accent) 80%, var(--c-ink));
+}
+
 .btn-icon {
   width: 40px;
   padding: 0;
