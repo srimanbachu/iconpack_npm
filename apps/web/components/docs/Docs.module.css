@@ -80,11 +80,10 @@
 .pickerReveal {
   /* A soft spring: overshoots a little and settles, like a drop of liquid. */
   --liquid: linear(
-    0, 0.013 0.6%, 0.05 1.2%, 0.2 2.5%, 0.4 3.9%, 0.75 6.7%, 0.94 8.9%, 1.06 11%,
-    1.12 13.2%, 1.13 14.4%, 1.11 17.2%, 1.04 21.4%, 0.99 25.6%, 0.97 29.4%,
-    0.98 35.6%, 1.01 46%, 1 61%, 1
+    0, 0.06 4%, 0.22 9%, 0.47 14%, 0.72 19%, 0.9 24%, 1.02 29%, 1.08 34%,
+    1.09 38%, 1.07 43%, 1.02 50%, 0.985 58%, 0.98 64%, 0.99 74%, 1 86%, 1
   );
-  --t-liquid: 900ms;
+  --t-liquid: 820ms;
 
   display: grid;
   grid-template-rows: 0fr;
@@ -98,7 +97,7 @@
   grid-template-rows: 1fr;
   visibility: visible;
   transition:
-    grid-template-rows 420ms var(--ease),
+    grid-template-rows 360ms var(--ease) 40ms,
     visibility 0s;
 }
 
