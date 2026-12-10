@@ -218,7 +218,13 @@
   overflow: hidden;
   /* Room for the list's shadow inside the clip. */
   margin-inline: -8px;
-  padding: 0 8px 8px;
+  padding: 0 8px;
+  transition: padding-bottom 200ms var(--ease);
+}
+
+.framework[data-open] .frameworkClip {
+  padding-bottom: 8px;
+  transition-duration: 280ms;
 }
 
 .frameworkList {
