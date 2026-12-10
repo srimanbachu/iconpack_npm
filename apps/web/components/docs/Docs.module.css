@@ -441,6 +441,31 @@
 .pagerArrow {
   flex: none;
   color: var(--text-muted);
+  transition:
+    color var(--t-fast) var(--ease),
+    transform var(--t-fast) var(--ease);
+}
+
+.pagerLink:hover {
+  box-shadow: var(--shadow-lift);
+  transform: translateY(-1px);
+}
+
+.pagerLink:active {
+  box-shadow: var(--shadow-card);
+  transform: translateY(0) scale(0.98);
+}
+
+.pagerLink:hover .pagerArrow {
+  color: var(--text);
+}
+
+.pagerLink[rel='prev']:hover .pagerArrow {
+  transform: translateX(-3px);
+}
+
+.pagerNext:hover .pagerArrow {
+  transform: translateX(3px);
 }
 
 /* ---------- On this page ---------- */
