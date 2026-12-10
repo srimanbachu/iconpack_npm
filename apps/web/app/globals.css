@@ -86,6 +86,17 @@
   --ease: cubic-bezier(0.2, 0, 0, 1);
   --t-fast: 150ms;
   --t-menu: 200ms;
+
+  /* One motion language for every control: colours ease over --t-fast,
+     a press squeezes in quickly (--t-press) and releases at --t-fast. */
+  --t-press: 80ms;
+  --press: scale(0.97);
+  --control-transition:
+    background-color var(--t-fast) var(--ease),
+    color var(--t-fast) var(--ease),
+    box-shadow var(--t-fast) var(--ease),
+    opacity var(--t-fast) var(--ease),
+    transform var(--t-fast) var(--ease);
 }
 
 *,
