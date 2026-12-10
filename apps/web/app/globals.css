@@ -214,10 +214,7 @@ a:focus-visible {
   font-weight: 500;
   white-space: nowrap;
   text-decoration: none;
-  transition:
-    background-color var(--t-fast) var(--ease),
-    color var(--t-fast) var(--ease),
-    transform var(--t-fast) var(--ease);
+  transition: var(--control-transition);
 }
 
 .btn:hover {
@@ -230,7 +227,8 @@ a:focus-visible {
 }
 
 .btn:active {
-  transform: scale(0.97);
+  transform: var(--press);
+  transition-duration: var(--t-press);
 }
 
 .btn-primary {
